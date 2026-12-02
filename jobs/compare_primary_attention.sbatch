@@ -13,6 +13,9 @@
 
 set -euo pipefail
 
+echo "This legacy launcher targets the retired DL3DV protocol. See BRANCH_README.md for current DL3DV commands and jobs/compare_hypersim_*.sbatch for Hypersim." >&2
+exit 2
+
 module load cuda/12.4
 
 PROJECT=/home/3274075/DepthSplat_view_selection

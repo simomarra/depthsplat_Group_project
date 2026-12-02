@@ -280,7 +280,7 @@ def main():
         'warmups_per_condition': args.warmups, 'render_chunk': args.render_chunk,
         'memory_scope': 'absolute PyTorch peaks for encoder plus decoder including resident model/input tensors; excludes scoring and exports',
         'timing_scope': 'synchronized single measured pass after warmup; preprocessing and shared selection reported separately',
-        'prototype': 'all-view depth prediction; primary-only Gaussian branch; global depth-regressor attention retained',
+        'prototype': 'primary-only joint depth-regressor attention; secondary per-image regression retained; primary-only Gaussians',
         'evaluated_dataset': 'hypersim' if is_hypersim else 'dl3dv',
     })
 

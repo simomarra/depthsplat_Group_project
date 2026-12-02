@@ -11,6 +11,9 @@
 #SBATCH --output=/home/3274075/DepthSplat_view_selection/logs/compare-%j.log
 
 set -euo pipefail
+
+echo "This legacy launcher targets the retired DL3DV protocol. See BRANCH_README.md for current DL3DV commands and jobs/compare_hypersim_*.sbatch for Hypersim." >&2
+exit 2
 module load miniconda3 cuda/12.4
 source /software/miniconda3/etc/profile.d/conda.sh
 conda activate /home/3274075/DepthSplat_baseline/envs/depthsplat
