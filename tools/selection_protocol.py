@@ -30,7 +30,7 @@ def fps_numpy(positions, count):
 
 def make_plan(
     positions,
-    baseline_indices,
+    baseline_indices=None,
     count=6,
     target_count=10,
     offset=0.25,
@@ -41,7 +41,7 @@ def make_plan(
 
     All indices are rows of positions. input_indices defines one chronological
     camera trajectory; targets are sampled across all released scene frames.
-    baseline_indices contains every input frame used by the separate baseline.
+    baseline_indices is optional; supply it only when a separate baseline is run.
     """
     positions = np.asarray(positions, dtype=np.float64)
     n = len(positions)
@@ -50,12 +50,12 @@ def make_plan(
     if count != 6 or target_count != 10:
         raise ValueError("This experiment requires 6 primaries and 10 targets.")
 
-    baseline = np.asarray(baseline_indices)
+    baseline = (np.empty(0, dtype=np.int64) if baseline_indices is None
+                else np.asarray(baseline_indices))
     if (baseline.ndim != 1 or not np.issubdtype(baseline.dtype, np.integer)
-            or len(baseline) == 0
             or np.any(baseline < 0) or np.any(baseline >= n)
             or len(np.unique(baseline)) != len(baseline)):
-        raise ValueError("baseline_indices must be unique, valid frame rows.")
+        raise ValueError("baseline_indices must be unique, valid frame rows if supplied.")
 
     input_rows = np.arange(n, dtype=np.int64) if input_indices is None else np.asarray(input_indices)
     if (input_rows.ndim != 1 or not np.issubdtype(input_rows.dtype, np.integer)
@@ -90,7 +90,7 @@ def make_plan(
         "support_offset": offset,
         "target_seed": seed,
         "input_trajectory_indices": input_rows.tolist(),
-        "target_rule": "seeded random sample from all frames unused by any condition",
+        "target_rule": "seeded random sample from all frames unused by the evaluated conditions",
         "methods": {
             "trajectory": {
                 "primary": primary.tolist(),

@@ -20,7 +20,7 @@ export PYTHONUNBUFFERED=1
 
 PROJECT=/home/3274075/DepthSplat_view_selection
 BASELINE=/home/3274075/DepthSplat_baseline
-cd "$PROJECT/code_primary_attention"
+cd "${CODE:?Set CODE to the checkout to evaluate}"
 RUN_ROOT="$PROJECT/outputs/hypersim_ai_007_005_${SLURM_JOB_ID}"
 mkdir -p "$RUN_ROOT/provenance"
 cp jobs/compare_hypersim_first_scene.sbatch "$RUN_ROOT/provenance/"

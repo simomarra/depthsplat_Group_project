@@ -1,0 +1,20 @@
+{
+  "dataset": "RealEstate10K",
+  "source": "HyebinKim/RE10K-test",
+  "revision": "a3d00577a9ccd06038d31cde8a0094bc9330111d",
+  "scene_list_sha256": "1e1ca3847cc475d69a1d483dfc825bae2a3188012fa0acd6dd8f3a69f3091c76",
+  "selection_seed": 2026,
+  "eligible_scene_count": 1582,
+  "scene_ids": [
+    "test_247bc2e47eb7f6fa",
+    "test_6b5dfd943f483c8e",
+    "test_a688088d3921c03f",
+    "test_a91f8206a1953cbe",
+    "test_d63597aeceeebf11",
+    "test_2064e46352532375",
+    "test_49d5b942442449b4",
+    "test_c71fa7a8db8bbec8",
+    "test_ceb96c3270860122",
+    "test_b91e07540d99553d"
+  ]
+}

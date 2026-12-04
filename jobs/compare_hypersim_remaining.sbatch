@@ -21,7 +21,7 @@ export PYTHONUNBUFFERED=1
 
 PROJECT=/home/3274075/DepthSplat_view_selection
 BASELINE=/home/3274075/DepthSplat_baseline
-cd "$PROJECT/code_primary_attention"
+cd "${CODE:?Set CODE to the checkout to evaluate}"
 SCENE=$(python - "$SLURM_ARRAY_TASK_ID" <<'PY'
 import json
 import sys
