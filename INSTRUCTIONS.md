@@ -1,6 +1,6 @@
 # Instructions: prepare data, run comparisons and understand the code
 
-For `experiment/primary-only-depth-attention`, reviewed at `fe09f82` on 2026-12-05.
+For `experiment/primary-only-depth-attention`,
 See [BRANCH_README.md](BRANCH_README.md) for the experiment and
 [results/POSTER_METRICS_CHECK.md](results/POSTER_METRICS_CHECK.md) for the poster audit.
 
