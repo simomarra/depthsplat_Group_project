@@ -3,7 +3,7 @@
 Branch: `feature/focused-secondary-diagnostics`.
 
 [Experiment](#1-understand-the-experiment) · [Results](#3-what-the-recorded-results-say) ·
-[Run it](#5-run-the-code) · [Code map](#6-code-map) · [Validation](#8-validation-and-limits)
+[Run it](#4-run-the-code) · [Code map](#5-code-map) · [Validation](#7-validation-and-limits)
 
 This branch asks: **when twelve support images change a reconstruction, is the
 change coming from depth, matching confidence, or image features?** It keeps the
@@ -30,8 +30,8 @@ There are always 688,128 Gaussians (6 × 256 × 448), but support still increase
 computation. FPS and Uniform are separate paired experiments with different primaries.
 
 The two committed plans use exact inspected selections **within a saved first
-loop**, mapped by source filename ID. Their FPS control is FPS within that loop;
-it is not the poster's first-51-frame bounded FPS baseline. Do not mix those labels.
+loop**, mapped by source filename ID. Their FPS control samples within that
+saved loop rather than a fixed first-51-frame window.
 
 ## 2. What the six conditions mean
 
@@ -91,9 +91,8 @@ Higher PSNR/SSIM and lower LPIPS are better.
 | 2 | Uniform | 6 primaries | 19.30195 | 0.61776 | 0.28560 |
 | 2 | Uniform | 6 primaries + 12 supports | 13.37574 | 0.53193 | 0.37025 |
 
-In all four pairs, adding supports lowers PSNR/SSIM and raises LPIPS. This
-supports the poster's qualitative concern that support images can harm quality.
-It does not establish that Uniform always beats FPS on these two scenes.
+In all four pairs, adding supports lowers PSNR/SSIM and raises LPIPS.
+These two scenes do not establish that Uniform always beats FPS.
 
 ### Scene 1 Uniform: measured component substitutions
 
@@ -134,24 +133,7 @@ in [provenance.json](diagnostics/results/legacy/provenance.json). Baselines and
 controls repeated across runs are retained separately; do not average all 22
 rows as though they were independent scenes.
 
-## 4. How this relates to the poster
-
-The supplied poster's **Hybrid 1: Secondary depth + confidence** matches
-`secondary_depth_confidence`. Its **Hybrid 2: Secondary-enhanced features**
-uses baseline depth/confidence and matches `secondary_features_only`, whose
-measurement is still pending here. The measured `hybrid_support_features` row
-is a different combination because it also uses support depth.
-
-The poster's numerical evaluation charts average ten scenes per dataset across
-DL3DV, Hypersim and RealEstate10K. This branch stores two exploratory DL3DV
-scenes with eight targets each and all-view attention. Its tables cannot be
-used to reproduce or numerically validate those poster means. The poster has
-no printed diagnostic-hybrid metric table to compare directly.
-
-See [diagnostics/REVIEW.md](diagnostics/REVIEW.md) for the numerical checks,
-poster mapping, code review and remaining GPU-validation requirements.
-
-## 5. Run the code
+## 4. Run the code
 
 ### Environment and data
 
@@ -258,7 +240,7 @@ python -m diagnostics.plot_legacy --out outputs/legacy_per_target.png
 
 That figure is not a completed six-condition result.
 
-## 6. Code map
+## 5. Code map
 
 | File(s) | What they do |
 | --- | --- |
@@ -290,7 +272,7 @@ That figure is not a completed six-condition result.
 | `tools/test_*.py` | Existing sampler, saved-plan, role-routing and plotting checks. |
 | `config/`, `src/main.py`, `scripts/`, `README.md`, `DATASETS.md`, `MODEL_ZOO.md` | Retained upstream model/training/inference configuration and general usage; the controlled diagnostic workflow uses the commands above. |
 
-## 7. Read the diagnostics carefully
+## 6. Read the diagnostics carefully
 
 - **RGB error maps:** channel-mean absolute errors from saved, quantized PNGs.
   Tabulated PSNR/SSIM/LPIPS use unquantized model tensors.
@@ -306,7 +288,7 @@ That figure is not a completed six-condition result.
   There is no target-depth visibility test; occlusion, sparse sampling and
   viewpoint-dependent appearance limit interpretation as a depth-quality proxy.
 
-## 8. Validation and limits
+## 7. Validation and limits
 
 ```bash
 python -m unittest discover -s diagnostics/tests -v
@@ -314,7 +296,7 @@ python -m unittest discover -s tools -p 'test_*.py' -v
 ```
 
 The review reconciled all 160 available per-target scores with their 20 scene
-means and confirmed the poster-condition mapping. CPU tests and plotting checks
+means and checked the recorded condition names. CPU tests and plotting checks
 are described in [REVIEW.md](diagnostics/REVIEW.md). The report writer now uses
 UTF-8 so arrows work on Windows, and the inherited missing selection-plot helper
 has been restored.
