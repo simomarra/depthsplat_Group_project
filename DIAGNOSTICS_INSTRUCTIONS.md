@@ -15,4 +15,4 @@ Follow the dataset setup instructions on main for the DepthSplat environment, DL
 
 Change the account-specific `/home/3274075/...` paths in `jobs/run_dl3dv_focused_ten.sbatch` if using another account. Submit the job from this repository's root with `sbatch jobs/run_dl3dv_focused_ten.sbatch`.
 
-The job writes `all_scenes_metrics.json` under `DepthSplat_view_selection/outputs/dl3dv_focused_two_JOBID/`. Results and provenance from completed job 788125 are included in `results/dl3dv_focused_two_788125/`.
+The job writes `all_scenes_metrics.json` under `DepthSplat_view_selection/outputs/dl3dv_focused_two_JOBID/`. Recorded scene-level results from job 788125 are in results/all_scenes_metrics.json, and their unweighted means are in results/condition_means.csv. Full provenance remains in the HPC job output.
