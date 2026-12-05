@@ -1,5 +1,9 @@
 # Validation status — 20 November 2026
 
+> Historical validation record. For the current review, corrected tooling and
+> poster/results comparison, see [REVIEW.md](REVIEW.md). The main guide now lives
+> at [BRANCH_README.md](../BRANCH_README.md).
+
 ## Completed in the review environment
 
 * Inspected the actual uploaded HPC sources, model routing, saved plans, configurations, launchers and small measured results. Original HPC working directories were not accessed or changed.

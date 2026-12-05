@@ -89,7 +89,7 @@ def main():
     write_csv(args.out/'scene_averages.csv',summary)
     lines=['| Condition | PSNR ↑ | SSIM ↑ | LPIPS ↓ |','|---|---:|---:|---:|']
     lines += [f"| {r['condition']} | {r['psnr']:.5f} | {r['ssim']:.5f} | {r['lpips']:.5f} |" for r in summary]
-    (args.out/'scene_averages.md').write_text('\n'.join(lines)+'\n')
+    (args.out/'scene_averages.md').write_text('\n'.join(lines)+'\n', encoding='utf-8')
     print('Wrote:',args.out.resolve())
 
 

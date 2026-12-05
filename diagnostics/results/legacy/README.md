@@ -1,5 +1,9 @@
 # Historical results, not a fresh evaluation
 
+See the root [branch guide](../../../BRANCH_README.md) for the condition tables,
+recorded results and code usage, and [current review](../../REVIEW.md) for the
+poster comparison and numerical checks.
+
 These are measured scores from the uploaded HPC review archive. `provenance.json` hashes the source JSON files. `import_legacy.py` verifies scene averages against the per-target scores where available. The two ordinary-secondary controls have aggregate scores only in those ablation directories; their absent per-target files are explicitly listed, not fabricated.
 
 * `support_diag_771900_0` / `_1`: two scenes, FPS and trajectory, ordinary baseline and full secondary.

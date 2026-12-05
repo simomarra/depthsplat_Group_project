@@ -1,3 +1,5 @@
+> **This branch:** [Simple code and results guide](BRANCH_README.md) · [Diagnostics/poster review](diagnostics/REVIEW.md)
+
 <p align="center">
   <h1 align="center">DepthSplat: Connecting Gaussian Splatting and Depth</h1>
   <p align="center">
