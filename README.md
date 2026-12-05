@@ -1,18 +1,23 @@
 # Primary-only depth attention: trajectory and support-view experiment
 
-Branch: `experiment/primary-only-depth-attention`. Reviewed against source/results
-snapshot `fe09f82` on 2026-12-05.
+This experiment is included in `main`. Its earlier development branch was `experiment/primary-only-depth-attention`
 
-This branch compares the original bounded FPS input selection with six primary
+This project compares the original bounded FPS input selection with six primary
 views spaced along the camera trajectory, and tests whether twelve nearby support
 views help those same primaries reconstruct held-out images. It evaluates a frozen
 DepthSplat checkpoint; the experiment does not train new parameters.
+We hypothesized that spreading primary views across the full camera trajectory would capture viewpoints outside the original sampler’s window, while two nearby supports per primary could improve local depth evidence without generating additional Gaussians.
 
 - [INSTRUCTIONS.md](INSTRUCTIONS.md): environment, data preparation, commands,
   every project-specific tool/job, model changes and output files.
 - [Poster metrics check](results/POSTER_METRICS_CHECK.md): numerical reconciliation
   of the supplied poster, JSON results and CSV tables.
 - [Upstream README](UPSTREAM_README.md), [datasets](DATASETS.md), [model zoo](MODEL_ZOO.md).
+
+## Experiments in this repository
+
+- **This branch (`main`):** original bounded FPS, uniform primaries, and uniform primaries with twelve supports across three datasets.
+- **[Focused secondary diagnostics](https://github.com/simomarra/depthsplat_Group_project/tree/feature/focused-secondary-diagnostics):** two hybrids on ten DL3DV scenes that separate the effects of secondary depth and confidence from secondary-enhanced features. Its internal reference uses six uniform primaries.
 
 ## The three reported conditions
 
