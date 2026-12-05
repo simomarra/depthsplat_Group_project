@@ -1,7 +1,7 @@
 # Instructions: prepare data, run comparisons and understand the code
 
 For `experiment/primary-only-depth-attention`,
-See [BRANCH_README.md](BRANCH_README.md) for the experiment and
+See [BRANCH_README.md](README.md) for the experiment and
 [results/POSTER_METRICS_CHECK.md](results/POSTER_METRICS_CHECK.md) for the poster audit.
 
 ## 1. Choose your task
@@ -34,7 +34,7 @@ pip install h5py scipy
 `h5py` and `scipy` support Hypersim preparation and are not explicitly pinned in
 `requirements.txt`. Rendering also needs the compiled Gaussian rasterizer in the
 requirements; a working PyTorch import does not establish that rendering works.
-See [README.md](README.md#installation) and [MODEL_ZOO.md](MODEL_ZOO.md).
+See [README.md](UPSTREAM_README.md#installation) and [MODEL_ZOO.md](MODEL_ZOO.md).
 
 Supply the full **Gaussian reconstruction** checkpoint, not a depth-only model.
 The jobs name `depthsplat-gs-base-dl3dv-256x448-randview2-6-02c7b19d.pth`. Loading
