@@ -65,13 +65,13 @@ runner needs converted data:
 ```
 
 The downloader uses the pinned plan and inventory at the actual repository path
-`reproducibility/reproducibility/dl3dv_inventory/` (note the doubled directory).
+`reproducibility/dl3dv_inventory/` (note the doubled directory).
 It reuses complete raw scenes through symlinks and verifies sizes/checksums:
 
 ```bash
 python tools/download_dl3dv_selected.py \
   --plan plans/dl3dv_scenes_seed2026.json \
-  --inventory reproducibility/reproducibility/dl3dv_inventory \
+  --inventory reproducibility/dl3dv_inventory \
   --previous-raw /data/existing_dl3dv_raw --output /data/dl3dv_seed2026_raw \
   --token-file /private/huggingface_token.txt --dry-run
 ```
