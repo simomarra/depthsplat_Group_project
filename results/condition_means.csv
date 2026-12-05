@@ -1,0 +1,4 @@
+condition,scenes,psnr_db,ssim,lpips
+baseline_internal,10,17.347123,0.526447,0.370513
+secondary_depth_confidence,10,16.579568,0.532043,0.374898
+secondary_features_only,10,16.906727,0.515343,0.380559
