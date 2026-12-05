@@ -80,6 +80,15 @@ Replace `--dry-run` with `--download` to transfer. The script requires the token
 argument, rejects over 2 GiB of missing downloads and refuses invalid existing
 files. Keep token contents outside source code/logs.
 
+If using the Slurm download job, first place the inventory where that job expects it. Run from the repository root:
+
+```bash
+BASE=/home/3274075/DepthSplat_baseline
+mkdir -p "$BASE/provenance/benchmark_inventory"
+cp -a reproducibility/dl3dv_inventory/. \
+  "$BASE/provenance/benchmark_inventory/"
+```
+
 [jobs/convert_dl3dv_selected.sbatch](jobs/convert_dl3dv_selected.sbatch) wraps
 `src/scripts/convert_dl3dv_test.py`, verifies all ten scenes and builds
 `test/index.json` plus `conversion_report.json`. Adapt all paths, including its
