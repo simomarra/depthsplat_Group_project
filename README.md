@@ -12,7 +12,7 @@ DepthSplat checkpoint; the experiment does not train new parameters.
   every project-specific tool/job, model changes and output files.
 - [Poster metrics check](results/POSTER_METRICS_CHECK.md): numerical reconciliation
   of the supplied poster, JSON results and CSV tables.
-- [Upstream README](README.md), [datasets](DATASETS.md), [model zoo](MODEL_ZOO.md).
+- [Upstream README](UPSTREAM_README.md), [datasets](DATASETS.md), [model zoo](MODEL_ZOO.md).
 
 ## The three reported conditions
 
