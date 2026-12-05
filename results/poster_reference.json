@@ -1,0 +1,73 @@
+{
+  "source_file": "DepthSplat_Poster_85x120_No_CVPR_Updated.pptx",
+  "source_sha256": "ca685f898d33d575622fbaded1fda26691f24024733f7e0d47c7e2088da75da7",
+  "inspected_on": "2026-12-05",
+  "extraction_method": "Mean labels visually transcribed from the embedded Experimental Evaluation charts, not from the results CSVs. The poster has raster charts rather than native PowerPoint tables.",
+  "chart_members": {
+    "ppt/media/image7.png": "64176eceaea4be0ffaf6186b89b4bb1eacbbe5cd93d2beb475f4f255977f69b2",
+    "ppt/media/image8.png": "9c490dee0f24a2b07fa172a3bd08d6caf1d9f5f5ff1ee443857842d990f17a6d"
+  },
+  "condition_order": [
+    "Bounded FPS",
+    "Uniform",
+    "Uniform + 12 support"
+  ],
+  "precision": {
+    "psnr": 2,
+    "ssim": 3,
+    "lpips": 3
+  },
+  "means": {
+    "DL3DV": {
+      "psnr": [
+        "14.72",
+        "17.35",
+        "16.00"
+      ],
+      "ssim": [
+        "0.460",
+        "0.527",
+        "0.516"
+      ],
+      "lpips": [
+        "0.434",
+        "0.370",
+        "0.389"
+      ]
+    },
+    "Hypersim": {
+      "psnr": [
+        "15.88",
+        "16.38",
+        "15.23"
+      ],
+      "ssim": [
+        "0.553",
+        "0.581",
+        "0.555"
+      ],
+      "lpips": [
+        "0.434",
+        "0.406",
+        "0.426"
+      ]
+    },
+    "RealEstate10K": {
+      "psnr": [
+        "19.34",
+        "23.85",
+        "20.20"
+      ],
+      "ssim": [
+        "0.675",
+        "0.855",
+        "0.768"
+      ],
+      "lpips": [
+        "0.346",
+        "0.164",
+        "0.268"
+      ]
+    }
+  }
+}
