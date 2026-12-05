@@ -1,0 +1,332 @@
+[
+  {
+    "scene": "341b4ff3dfd3d377d7167bd81f443bedafbff003bf04881b99760fc0aeb69510",
+    "baseline_internal": {
+      "scene": "341b4ff3dfd3d377d7167bd81f443bedafbff003bf04881b99760fc0aeb69510",
+      "method": "trajectory",
+      "condition": "baseline",
+      "psnr": 17.616094970703124,
+      "ssim": 0.5740532606840134,
+      "lpips": 0.3493882268667221,
+      "gaussian_count": 688128,
+      "targets": 10
+    },
+    "secondary_depth_confidence": {
+      "scene": "341b4ff3dfd3d377d7167bd81f443bedafbff003bf04881b99760fc0aeb69510",
+      "method": "trajectory",
+      "condition": "secondary_depth_confidence",
+      "psnr": 16.74285955429077,
+      "ssim": 0.5909165382385254,
+      "lpips": 0.34466367959976196,
+      "gaussian_count": 688128,
+      "targets": 10
+    },
+    "secondary_features_only": {
+      "scene": "341b4ff3dfd3d377d7167bd81f443bedafbff003bf04881b99760fc0aeb69510",
+      "method": "trajectory",
+      "condition": "secondary_features_only",
+      "psnr": 16.66763925552368,
+      "ssim": 0.5484446257352829,
+      "lpips": 0.3684856504201889,
+      "gaussian_count": 688128,
+      "targets": 10
+    }
+  },
+  {
+    "scene": "9641a1ed7963ce5ca734cff3e6ccea3dfa8bcb0b0a3ff78f65d32a080de2d71e",
+    "baseline_internal": {
+      "scene": "9641a1ed7963ce5ca734cff3e6ccea3dfa8bcb0b0a3ff78f65d32a080de2d71e",
+      "method": "trajectory",
+      "condition": "baseline",
+      "psnr": 18.25173568725586,
+      "ssim": 0.5465974867343902,
+      "lpips": 0.4400476157665253,
+      "gaussian_count": 688128,
+      "targets": 10
+    },
+    "secondary_depth_confidence": {
+      "scene": "9641a1ed7963ce5ca734cff3e6ccea3dfa8bcb0b0a3ff78f65d32a080de2d71e",
+      "method": "trajectory",
+      "condition": "secondary_depth_confidence",
+      "psnr": 16.49244318008423,
+      "ssim": 0.5474250942468644,
+      "lpips": 0.4350785881280899,
+      "gaussian_count": 688128,
+      "targets": 10
+    },
+    "secondary_features_only": {
+      "scene": "9641a1ed7963ce5ca734cff3e6ccea3dfa8bcb0b0a3ff78f65d32a080de2d71e",
+      "method": "trajectory",
+      "condition": "secondary_features_only",
+      "psnr": 17.822829151153563,
+      "ssim": 0.5331720679998397,
+      "lpips": 0.4474782824516296,
+      "gaussian_count": 688128,
+      "targets": 10
+    }
+  },
+  {
+    "scene": "eb4cf52988f805e6fce11d1b239fa9de32eb157364cff06ebac0aa50e0a46567",
+    "baseline_internal": {
+      "scene": "eb4cf52988f805e6fce11d1b239fa9de32eb157364cff06ebac0aa50e0a46567",
+      "method": "trajectory",
+      "condition": "baseline",
+      "psnr": 16.979218864440917,
+      "ssim": 0.5008953928947448,
+      "lpips": 0.48152405619621275,
+      "gaussian_count": 688128,
+      "targets": 10
+    },
+    "secondary_depth_confidence": {
+      "scene": "eb4cf52988f805e6fce11d1b239fa9de32eb157364cff06ebac0aa50e0a46567",
+      "method": "trajectory",
+      "condition": "secondary_depth_confidence",
+      "psnr": 15.965199279785157,
+      "ssim": 0.5014144390821457,
+      "lpips": 0.48497824370861053,
+      "gaussian_count": 688128,
+      "targets": 10
+    },
+    "secondary_features_only": {
+      "scene": "eb4cf52988f805e6fce11d1b239fa9de32eb157364cff06ebac0aa50e0a46567",
+      "method": "trajectory",
+      "condition": "secondary_features_only",
+      "psnr": 16.517964458465578,
+      "ssim": 0.48693880438804626,
+      "lpips": 0.48713516592979433,
+      "gaussian_count": 688128,
+      "targets": 10
+    }
+  },
+  {
+    "scene": "ed16328235c610f15405ff08711eaf15d88a0503884f3a9ccb5a0ee69cb4acb5",
+    "baseline_internal": {
+      "scene": "ed16328235c610f15405ff08711eaf15d88a0503884f3a9ccb5a0ee69cb4acb5",
+      "method": "trajectory",
+      "condition": "baseline",
+      "psnr": 18.230097103118897,
+      "ssim": 0.43195191472768785,
+      "lpips": 0.375377944111824,
+      "gaussian_count": 688128,
+      "targets": 10
+    },
+    "secondary_depth_confidence": {
+      "scene": "ed16328235c610f15405ff08711eaf15d88a0503884f3a9ccb5a0ee69cb4acb5",
+      "method": "trajectory",
+      "condition": "secondary_depth_confidence",
+      "psnr": 17.624606895446778,
+      "ssim": 0.42626338005065917,
+      "lpips": 0.3935595154762268,
+      "gaussian_count": 688128,
+      "targets": 10
+    },
+    "secondary_features_only": {
+      "scene": "ed16328235c610f15405ff08711eaf15d88a0503884f3a9ccb5a0ee69cb4acb5",
+      "method": "trajectory",
+      "condition": "secondary_features_only",
+      "psnr": 18.316626834869385,
+      "ssim": 0.43298270404338834,
+      "lpips": 0.3770446002483368,
+      "gaussian_count": 688128,
+      "targets": 10
+    }
+  },
+  {
+    "scene": "2beaca318994c25409dcbb6d0bdd96c3620f2f18aec44ea3f20edd302f18ca78",
+    "baseline_internal": {
+      "scene": "2beaca318994c25409dcbb6d0bdd96c3620f2f18aec44ea3f20edd302f18ca78",
+      "method": "trajectory",
+      "condition": "baseline",
+      "psnr": 18.1679967880249,
+      "ssim": 0.6295071929693222,
+      "lpips": 0.2632258623838425,
+      "gaussian_count": 688128,
+      "targets": 10
+    },
+    "secondary_depth_confidence": {
+      "scene": "2beaca318994c25409dcbb6d0bdd96c3620f2f18aec44ea3f20edd302f18ca78",
+      "method": "trajectory",
+      "condition": "secondary_depth_confidence",
+      "psnr": 17.588186931610107,
+      "ssim": 0.6421621680259705,
+      "lpips": 0.2630800575017929,
+      "gaussian_count": 688128,
+      "targets": 10
+    },
+    "secondary_features_only": {
+      "scene": "2beaca318994c25409dcbb6d0bdd96c3620f2f18aec44ea3f20edd302f18ca78",
+      "method": "trajectory",
+      "condition": "secondary_features_only",
+      "psnr": 17.573291301727295,
+      "ssim": 0.6182119399309158,
+      "lpips": 0.275413379073143,
+      "gaussian_count": 688128,
+      "targets": 10
+    }
+  },
+  {
+    "scene": "5f0041e53d59d67c3ca25db97b269db183a532c4566a6bc46ca0e69cfa4234ad",
+    "baseline_internal": {
+      "scene": "5f0041e53d59d67c3ca25db97b269db183a532c4566a6bc46ca0e69cfa4234ad",
+      "method": "trajectory",
+      "condition": "baseline",
+      "psnr": 20.995081901550293,
+      "ssim": 0.7521434962749481,
+      "lpips": 0.21791329830884934,
+      "gaussian_count": 688128,
+      "targets": 10
+    },
+    "secondary_depth_confidence": {
+      "scene": "5f0041e53d59d67c3ca25db97b269db183a532c4566a6bc46ca0e69cfa4234ad",
+      "method": "trajectory",
+      "condition": "secondary_depth_confidence",
+      "psnr": 20.109646034240722,
+      "ssim": 0.7453805387020112,
+      "lpips": 0.23668710738420487,
+      "gaussian_count": 688128,
+      "targets": 10
+    },
+    "secondary_features_only": {
+      "scene": "5f0041e53d59d67c3ca25db97b269db183a532c4566a6bc46ca0e69cfa4234ad",
+      "method": "trajectory",
+      "condition": "secondary_features_only",
+      "psnr": 20.082169342041016,
+      "ssim": 0.7348319113254547,
+      "lpips": 0.24460908621549607,
+      "gaussian_count": 688128,
+      "targets": 10
+    }
+  },
+  {
+    "scene": "cd9c981eeb4a9091547af19181b382698e9d9eee0a838c7c9783a8a268af6aee",
+    "baseline_internal": {
+      "scene": "cd9c981eeb4a9091547af19181b382698e9d9eee0a838c7c9783a8a268af6aee",
+      "method": "trajectory",
+      "condition": "baseline",
+      "psnr": 14.681424808502197,
+      "ssim": 0.47647191882133483,
+      "lpips": 0.37139815986156466,
+      "gaussian_count": 688128,
+      "targets": 10
+    },
+    "secondary_depth_confidence": {
+      "scene": "cd9c981eeb4a9091547af19181b382698e9d9eee0a838c7c9783a8a268af6aee",
+      "method": "trajectory",
+      "condition": "secondary_depth_confidence",
+      "psnr": 14.150637531280518,
+      "ssim": 0.49269725382328033,
+      "lpips": 0.38202283680439,
+      "gaussian_count": 688128,
+      "targets": 10
+    },
+    "secondary_features_only": {
+      "scene": "cd9c981eeb4a9091547af19181b382698e9d9eee0a838c7c9783a8a268af6aee",
+      "method": "trajectory",
+      "condition": "secondary_features_only",
+      "psnr": 14.34126558303833,
+      "ssim": 0.46332072019577025,
+      "lpips": 0.3796598896384239,
+      "gaussian_count": 688128,
+      "targets": 10
+    }
+  },
+  {
+    "scene": "e78f8cebd2bd93d960bfaeac18fac0bb2524f15c44288903cd20b73e599e8a81",
+    "baseline_internal": {
+      "scene": "e78f8cebd2bd93d960bfaeac18fac0bb2524f15c44288903cd20b73e599e8a81",
+      "method": "trajectory",
+      "condition": "baseline",
+      "psnr": 17.811475372314455,
+      "ssim": 0.5422418534755706,
+      "lpips": 0.29121057093143465,
+      "gaussian_count": 688128,
+      "targets": 10
+    },
+    "secondary_depth_confidence": {
+      "scene": "e78f8cebd2bd93d960bfaeac18fac0bb2524f15c44288903cd20b73e599e8a81",
+      "method": "trajectory",
+      "condition": "secondary_depth_confidence",
+      "psnr": 16.958143329620363,
+      "ssim": 0.5513938188552856,
+      "lpips": 0.30050276666879655,
+      "gaussian_count": 688128,
+      "targets": 10
+    },
+    "secondary_features_only": {
+      "scene": "e78f8cebd2bd93d960bfaeac18fac0bb2524f15c44288903cd20b73e599e8a81",
+      "method": "trajectory",
+      "condition": "secondary_features_only",
+      "psnr": 17.498011589050293,
+      "ssim": 0.5394532889127731,
+      "lpips": 0.2941370353102684,
+      "gaussian_count": 688128,
+      "targets": 10
+    }
+  },
+  {
+    "scene": "d4fbeba0168af8fddb2fc695881787aedcd62f477c7dcec9ebca7b8594bbd95b",
+    "baseline_internal": {
+      "scene": "d4fbeba0168af8fddb2fc695881787aedcd62f477c7dcec9ebca7b8594bbd95b",
+      "method": "trajectory",
+      "condition": "baseline",
+      "psnr": 15.847818374633789,
+      "ssim": 0.35047435462474824,
+      "lpips": 0.4272995054721832,
+      "gaussian_count": 688128,
+      "targets": 10
+    },
+    "secondary_depth_confidence": {
+      "scene": "d4fbeba0168af8fddb2fc695881787aedcd62f477c7dcec9ebca7b8594bbd95b",
+      "method": "trajectory",
+      "condition": "secondary_depth_confidence",
+      "psnr": 15.774780464172363,
+      "ssim": 0.3603320062160492,
+      "lpips": 0.4459504097700119,
+      "gaussian_count": 688128,
+      "targets": 10
+    },
+    "secondary_features_only": {
+      "scene": "d4fbeba0168af8fddb2fc695881787aedcd62f477c7dcec9ebca7b8594bbd95b",
+      "method": "trajectory",
+      "condition": "secondary_features_only",
+      "psnr": 15.65707368850708,
+      "ssim": 0.343344447016716,
+      "lpips": 0.437919607758522,
+      "gaussian_count": 688128,
+      "targets": 10
+    }
+  },
+  {
+    "scene": "6d221625614d0515fa44d59a8797a49b64f86bc775e66be22f07a66aa0a0cb3a",
+    "baseline_internal": {
+      "scene": "6d221625614d0515fa44d59a8797a49b64f86bc775e66be22f07a66aa0a0cb3a",
+      "method": "trajectory",
+      "condition": "baseline",
+      "psnr": 14.890286636352538,
+      "ssim": 0.46013192236423495,
+      "lpips": 0.4877417594194412,
+      "gaussian_count": 688128,
+      "targets": 10
+    },
+    "secondary_depth_confidence": {
+      "scene": "6d221625614d0515fa44d59a8797a49b64f86bc775e66be22f07a66aa0a0cb3a",
+      "method": "trajectory",
+      "condition": "secondary_depth_confidence",
+      "psnr": 14.38917932510376,
+      "ssim": 0.46244336366653443,
+      "lpips": 0.4624614119529724,
+      "gaussian_count": 688128,
+      "targets": 10
+    },
+    "secondary_features_only": {
+      "scene": "6d221625614d0515fa44d59a8797a49b64f86bc775e66be22f07a66aa0a0cb3a",
+      "method": "trajectory",
+      "condition": "secondary_features_only",
+      "psnr": 14.590400981903077,
+      "ssim": 0.452733713388443,
+      "lpips": 0.49370637238025666,
+      "gaussian_count": 688128,
+      "targets": 10
+    }
+  }
+]
