@@ -1,0 +1,4586 @@
+{
+  "scene": "9641a1ed7963ce5ca734cff3e6ccea3dfa8bcb0b0a3ff78f65d32a080de2d71e",
+  "revision": "9684e8382278c5e18173c1e72bd246daf2874539",
+  "image_count": 381,
+  "download_bytes": 101581892,
+  "files": [
+    {
+      "type": "file",
+      "oid": "3d4ef57472a8ce8626fad92301644fc7621ad225",
+      "size": 337975,
+      "path": "9641a1ed7963ce5ca734cff3e6ccea3dfa8bcb0b0a3ff78f65d32a080de2d71e/nerfstudio/transforms.json"
+    },
+    {
+      "type": "file",
+      "oid": "6b2913963463f032dbefbee45e38fa5e7414e670",
+      "size": 259863,
+      "lfs": {
+        "oid": "e40680bc725e613a9b10025b85e7f5101fc0b30ed7a654e7f1f141e8c5d112f1",
+        "size": 259863,
+        "pointerSize": 131
+      },
+      "xetHash": "4323595a1ae0478f18e03e088f2992bf43bc7d01693f6cc19874afd464a01db2",
+      "path": "9641a1ed7963ce5ca734cff3e6ccea3dfa8bcb0b0a3ff78f65d32a080de2d71e/nerfstudio/images_8/frame_00001.png"
+    },
+    {
+      "type": "file",
+      "oid": "7ddbd5306e96a442667001b25961f33ac15a7501",
+      "size": 268341,
+      "lfs": {
+        "oid": "f1a4fb3ba7f903800809b20da94c00c72cc1e24da645e615fca87712ccd8e4b9",
+        "size": 268341,
+        "pointerSize": 131
+      },
+      "xetHash": "60cebb6fe9aa9f0259230ca01e5a60a7290d663395a6c73e2ccc4b123220a53a",
+      "path": "9641a1ed7963ce5ca734cff3e6ccea3dfa8bcb0b0a3ff78f65d32a080de2d71e/nerfstudio/images_8/frame_00002.png"
+    },
+    {
+      "type": "file",
+      "oid": "bc24f9b1ab94bcf9cd3804ffbc6c1ea0ef3109f4",
+      "size": 267944,
+      "lfs": {
+        "oid": "6d1aa10f01f8703624bdeb7d289a03872a1c15732eed4750ee0b2f54dca914b1",
+        "size": 267944,
+        "pointerSize": 131
+      },
+      "xetHash": "be2ab8cf6473ca3632ea526a206a40c3a57349f352b90bdff1e13b7308921d4b",
+      "path": "9641a1ed7963ce5ca734cff3e6ccea3dfa8bcb0b0a3ff78f65d32a080de2d71e/nerfstudio/images_8/frame_00003.png"
+    },
+    {
+      "type": "file",
+      "oid": "c90bc586b3f4304490281a11145e58f6d4eb0765",
+      "size": 267777,
+      "lfs": {
+        "oid": "dfccbe8606e32867a2febe3bc96d6652c93a9992d615fbe0f5b2b1d9b58fdea4",
+        "size": 267777,
+        "pointerSize": 131
+      },
+      "xetHash": "55e04853907b4230ef3095029608749f4bd784aac7d25b493d421afbfa8e5a70",
+      "path": "9641a1ed7963ce5ca734cff3e6ccea3dfa8bcb0b0a3ff78f65d32a080de2d71e/nerfstudio/images_8/frame_00004.png"
+    },
+    {
+      "type": "file",
+      "oid": "ff49c61a67f100b4d54a0356dd9a3ad976a53467",
+      "size": 268316,
+      "lfs": {
+        "oid": "33fabf021edd9ccb346a6f3efbd5cda78085e2b858d3e137a19b2248a2f467d7",
+        "size": 268316,
+        "pointerSize": 131
+      },
+      "xetHash": "021250c31d84fe59f67aa8bfd2dadff5198743470378640c1724984a078f4373",
+      "path": "9641a1ed7963ce5ca734cff3e6ccea3dfa8bcb0b0a3ff78f65d32a080de2d71e/nerfstudio/images_8/frame_00005.png"
+    },
+    {
+      "type": "file",
+      "oid": "992a80c15b81f2a2f7f253cd05f7b6eaabf3bedb",
+      "size": 277352,
+      "lfs": {
+        "oid": "8330009e96b8c6e688c50b2329c89e36e09f89c8e5ee560f7286350dcd31f856",
+        "size": 277352,
+        "pointerSize": 131
+      },
+      "xetHash": "eb30fbe485dfcd4f92b41c68fc82f90c801f32d2a8369cb203813feb760ffe44",
+      "path": "9641a1ed7963ce5ca734cff3e6ccea3dfa8bcb0b0a3ff78f65d32a080de2d71e/nerfstudio/images_8/frame_00006.png"
+    },
+    {
+      "type": "file",
+      "oid": "c86bd2c1610d7bab1c0e67df3149f3a4afa0ef83",
+      "size": 277241,
+      "lfs": {
+        "oid": "3208d7482a1d51130234d2fb293e1758a1ed4b1feeba7e44e42b055272ca9e03",
+        "size": 277241,
+        "pointerSize": 131
+      },
+      "xetHash": "bec4584cdb348060d7f8cd745e9f96d6e33ea8ea92094451b7f8ae2de8d317b2",
+      "path": "9641a1ed7963ce5ca734cff3e6ccea3dfa8bcb0b0a3ff78f65d32a080de2d71e/nerfstudio/images_8/frame_00007.png"
+    },
+    {
+      "type": "file",
+      "oid": "01b2d3757a5d554bac57d99665c38c67885c98df",
+      "size": 277530,
+      "lfs": {
+        "oid": "04518fcedf1f20e5370219d226b89cce52c0077481ce90786fe6355d73a4724b",
+        "size": 277530,
+        "pointerSize": 131
+      },
+      "xetHash": "a9a33435f04d6bda22d8e35b9abf40be8a41d03d57270108d153ebcbe3f2fddb",
+      "path": "9641a1ed7963ce5ca734cff3e6ccea3dfa8bcb0b0a3ff78f65d32a080de2d71e/nerfstudio/images_8/frame_00008.png"
+    },
+    {
+      "type": "file",
+      "oid": "9bc16d1ea85fd10db2a86125d0f151d30276b886",
+      "size": 274750,
+      "lfs": {
+        "oid": "f5df5d1c1eda4250012d25fee84e61e3f3887e6947bf650601c8824b1a2c778f",
+        "size": 274750,
+        "pointerSize": 131
+      },
+      "xetHash": "4723e17ae5cc3beada58b3e650aaa65eef33e4a4831a5da78ec9d408dfe2fca9",
+      "path": "9641a1ed7963ce5ca734cff3e6ccea3dfa8bcb0b0a3ff78f65d32a080de2d71e/nerfstudio/images_8/frame_00009.png"
+    },
+    {
+      "type": "file",
+      "oid": "52a561ce8c6f4db4369d2ea4cf90af2f84ea2b77",
+      "size": 272218,
+      "lfs": {
+        "oid": "ae7a7bce89fc320b4daacc50188dc2f44bff63d2b3f436170ad844d8cfb020d8",
+        "size": 272218,
+        "pointerSize": 131
+      },
+      "xetHash": "ef4c2df87c64c36b53a0fbf10029dbc7172e7b771c371d9446138a5bf4619836",
+      "path": "9641a1ed7963ce5ca734cff3e6ccea3dfa8bcb0b0a3ff78f65d32a080de2d71e/nerfstudio/images_8/frame_00010.png"
+    },
+    {
+      "type": "file",
+      "oid": "3d3f3f4950ac4b6cff9a82b2f7c3b6c13bb868be",
+      "size": 269339,
+      "lfs": {
+        "oid": "dd1897a5d8089fd090caf40eacd9331eb3d247843600bd9d062fcc7cd877a67f",
+        "size": 269339,
+        "pointerSize": 131
+      },
+      "xetHash": "51d0ad90603ddab8898c5347267cc09c6c239515069d5da3071ce399f0441ce3",
+      "path": "9641a1ed7963ce5ca734cff3e6ccea3dfa8bcb0b0a3ff78f65d32a080de2d71e/nerfstudio/images_8/frame_00011.png"
+    },
+    {
+      "type": "file",
+      "oid": "6ae3f30f6a5c01637fa807dfcecf64933a7d1f92",
+      "size": 261856,
+      "lfs": {
+        "oid": "9ae8c00efbaf34f9221f5f71c663d0f81bcda23fb3a6afc9318ff9c2c22aeb4c",
+        "size": 261856,
+        "pointerSize": 131
+      },
+      "xetHash": "4938087d2df754a34a69ff7a8cb3d5c0b74ad945343f7e4cf254992009a761fe",
+      "path": "9641a1ed7963ce5ca734cff3e6ccea3dfa8bcb0b0a3ff78f65d32a080de2d71e/nerfstudio/images_8/frame_00012.png"
+    },
+    {
+      "type": "file",
+      "oid": "1fcfefe657229b67179db0af7be49573115a1bd2",
+      "size": 263311,
+      "lfs": {
+        "oid": "dadde6888caba7eae4ecc538eea99b933beb448f83da3398458a4070fe348fbd",
+        "size": 263311,
+        "pointerSize": 131
+      },
+      "xetHash": "a76bea84be4c82654d4a397a258750d6f3791303abcd6f881ff062cde2d0f52d",
+      "path": "9641a1ed7963ce5ca734cff3e6ccea3dfa8bcb0b0a3ff78f65d32a080de2d71e/nerfstudio/images_8/frame_00013.png"
+    },
+    {
+      "type": "file",
+      "oid": "8cec1f4898246fe8f150c7368e81bc51fc51d3a8",
+      "size": 264265,
+      "lfs": {
+        "oid": "480d17f713d80fb49d2b7b6e735bc1ec9623f17705abbf503b96306df0e7f602",
+        "size": 264265,
+        "pointerSize": 131
+      },
+      "xetHash": "4fb85f9d5f68e0d7431c7e4bdf8c9044c592bfb0060638286a311198deae68ae",
+      "path": "9641a1ed7963ce5ca734cff3e6ccea3dfa8bcb0b0a3ff78f65d32a080de2d71e/nerfstudio/images_8/frame_00014.png"
+    },
+    {
+      "type": "file",
+      "oid": "bdac6036c35b756db2e2240ac0a7e8570163b644",
+      "size": 266402,
+      "lfs": {
+        "oid": "bc655e8fe3b9007fae58b54b3e9028ea14dff9311d55108bbba3c0002e1c6248",
+        "size": 266402,
+        "pointerSize": 131
+      },
+      "xetHash": "c1477b358e80bf51d26d5f6b9f88d2bf1efaf6ef892d7393390d658a154b48e2",
+      "path": "9641a1ed7963ce5ca734cff3e6ccea3dfa8bcb0b0a3ff78f65d32a080de2d71e/nerfstudio/images_8/frame_00015.png"
+    },
+    {
+      "type": "file",
+      "oid": "57cc0fc7e632c69eaf80c201513055b940c2094a",
+      "size": 267853,
+      "lfs": {
+        "oid": "0583e115a4715faec2d73a71ba271d69fd50e76a40be602038b20327c7f0ae55",
+        "size": 267853,
+        "pointerSize": 131
+      },
+      "xetHash": "3152e9b3b9ad38f4fd701f11912320c8214af4d85761777226480f76c4e56653",
+      "path": "9641a1ed7963ce5ca734cff3e6ccea3dfa8bcb0b0a3ff78f65d32a080de2d71e/nerfstudio/images_8/frame_00016.png"
+    },
+    {
+      "type": "file",
+      "oid": "d8cdbfc346e7305112481f74e5484d71c47372fa",
+      "size": 270789,
+      "lfs": {
+        "oid": "337e686472dec5493171c9028dbe760f882e917602adcbdda82723f3d92c58f3",
+        "size": 270789,
+        "pointerSize": 131
+      },
+      "xetHash": "d93e5c5b9622fc93640a0be39e33b2f9f18f16fed863d710be45e491e5712a4c",
+      "path": "9641a1ed7963ce5ca734cff3e6ccea3dfa8bcb0b0a3ff78f65d32a080de2d71e/nerfstudio/images_8/frame_00017.png"
+    },
+    {
+      "type": "file",
+      "oid": "2e4733af9b6743cb0ce3126fd0a73e6a10a364e9",
+      "size": 270140,
+      "lfs": {
+        "oid": "b6638c7f59de2ecf2c7e1dd62666ed445f171935703c24ca930204205977834f",
+        "size": 270140,
+        "pointerSize": 131
+      },
+      "xetHash": "7e8dfbfdbd25ffcc2f07618093930943bb395430e660bf4ea5e15ab93a72b7d9",
+      "path": "9641a1ed7963ce5ca734cff3e6ccea3dfa8bcb0b0a3ff78f65d32a080de2d71e/nerfstudio/images_8/frame_00018.png"
+    },
+    {
+      "type": "file",
+      "oid": "4ed24870bc0d0246aeb275cdd7b6a6f3ee2bd6cc",
+      "size": 268638,
+      "lfs": {
+        "oid": "2498bc557276ce6a24e76b75e227ff57dc53e8f2151b8ccde0332f2293c6b288",
+        "size": 268638,
+        "pointerSize": 131
+      },
+      "xetHash": "15274c7a70f0b91c4a3fed8899f779225f66a614dedf38986ac40b1d91d84c13",
+      "path": "9641a1ed7963ce5ca734cff3e6ccea3dfa8bcb0b0a3ff78f65d32a080de2d71e/nerfstudio/images_8/frame_00019.png"
+    },
+    {
+      "type": "file",
+      "oid": "2e536f77e6f4ce6fd025ea11ebbe2193ba82cd4b",
+      "size": 268486,
+      "lfs": {
+        "oid": "0821ae02bf887f9b484c8f5a53862e9d7dec0810368cf658acd705d8b5c74520",
+        "size": 268486,
+        "pointerSize": 131
+      },
+      "xetHash": "9cbe93396fa5d7fa272161b0e6d8dce8c87637cc66e9f123d9f01a8233fcddc6",
+      "path": "9641a1ed7963ce5ca734cff3e6ccea3dfa8bcb0b0a3ff78f65d32a080de2d71e/nerfstudio/images_8/frame_00020.png"
+    },
+    {
+      "type": "file",
+      "oid": "be0989c280ad140b2851a804658e9e6181cd778b",
+      "size": 268637,
+      "lfs": {
+        "oid": "17b048d608f50bf6dac15ee0c1acac2f88b945c554b1439673df79775976ee81",
+        "size": 268637,
+        "pointerSize": 131
+      },
+      "xetHash": "e478698dd25b167b9a5caf95cb38f8f5e3e91b424d2f9a392a8260e7ccc4c4d5",
+      "path": "9641a1ed7963ce5ca734cff3e6ccea3dfa8bcb0b0a3ff78f65d32a080de2d71e/nerfstudio/images_8/frame_00021.png"
+    },
+    {
+      "type": "file",
+      "oid": "defe65ba3c67d0f363c2662419023607c55585bb",
+      "size": 267401,
+      "lfs": {
+        "oid": "98d50ae8bef5c5fe7ff8f749724c41de134c95e07ab6dcb01091ae8c57abb37b",
+        "size": 267401,
+        "pointerSize": 131
+      },
+      "xetHash": "595a5ed8624dac93b84f948439e215f1d0eed25a260a243aaecc6db4e4873d61",
+      "path": "9641a1ed7963ce5ca734cff3e6ccea3dfa8bcb0b0a3ff78f65d32a080de2d71e/nerfstudio/images_8/frame_00022.png"
+    },
+    {
+      "type": "file",
+      "oid": "693468d95101cd50577b61e12602f3bd7ddfd895",
+      "size": 269368,
+      "lfs": {
+        "oid": "8226d034679271ed5f51cf68769dbdf5a619f47ea4ac44d29d1b38c713c4b078",
+        "size": 269368,
+        "pointerSize": 131
+      },
+      "xetHash": "f9e7d030127b82eb5a253e30e37a4d8ac2c758697a522c08eea3ba5c30bc75a2",
+      "path": "9641a1ed7963ce5ca734cff3e6ccea3dfa8bcb0b0a3ff78f65d32a080de2d71e/nerfstudio/images_8/frame_00023.png"
+    },
+    {
+      "type": "file",
+      "oid": "3a2c96e26e5d214dcc7b3e2d5d99133f7b13b418",
+      "size": 267455,
+      "lfs": {
+        "oid": "be3616e5674607bde829fe311f2abc493990b624a11e9e517fe50a1bef9a4a00",
+        "size": 267455,
+        "pointerSize": 131
+      },
+      "xetHash": "4ee5e90a6b5724e867eab5c81089764dc88c4557ce8c327cb00b58fb704598ad",
+      "path": "9641a1ed7963ce5ca734cff3e6ccea3dfa8bcb0b0a3ff78f65d32a080de2d71e/nerfstudio/images_8/frame_00024.png"
+    },
+    {
+      "type": "file",
+      "oid": "d47799af6441251c16a1859efddc1a357d4a5a96",
+      "size": 267856,
+      "lfs": {
+        "oid": "6e9e8c46361e6331f32ab0b09a33d747dc5aed475715e21cc3bb5c1a35300a04",
+        "size": 267856,
+        "pointerSize": 131
+      },
+      "xetHash": "26048abf9dd33caacc955179c956e2ab9645de3c060ab7aa847b56f735e70c23",
+      "path": "9641a1ed7963ce5ca734cff3e6ccea3dfa8bcb0b0a3ff78f65d32a080de2d71e/nerfstudio/images_8/frame_00025.png"
+    },
+    {
+      "type": "file",
+      "oid": "d0ccee45f8c41169982d25b1726c15aecae9ffc8",
+      "size": 266968,
+      "lfs": {
+        "oid": "0468d58342770c65bf3e5745eafa1391ca6e0e62f515aa1eb86bfbbd21e5dc28",
+        "size": 266968,
+        "pointerSize": 131
+      },
+      "xetHash": "564c1785f0886d10df3f7cbcbe44720b34e7ad189cdadf110dbc602e3b0cc1be",
+      "path": "9641a1ed7963ce5ca734cff3e6ccea3dfa8bcb0b0a3ff78f65d32a080de2d71e/nerfstudio/images_8/frame_00026.png"
+    },
+    {
+      "type": "file",
+      "oid": "9615b52ea8b3fa6627d39c9c1ca8e1cc1d55e22e",
+      "size": 264253,
+      "lfs": {
+        "oid": "c355891998c92e8af44226262a904a0216d9765b757e4c9c64b30f2b57b0ad00",
+        "size": 264253,
+        "pointerSize": 131
+      },
+      "xetHash": "6dd458f4f702e306e3ba12ef29c0bab3d2dbaa5185754ffa6115ea63b6d3d98f",
+      "path": "9641a1ed7963ce5ca734cff3e6ccea3dfa8bcb0b0a3ff78f65d32a080de2d71e/nerfstudio/images_8/frame_00027.png"
+    },
+    {
+      "type": "file",
+      "oid": "4caa457afdcf8b47ddc80bd838ba0f43549dbdf9",
+      "size": 266280,
+      "lfs": {
+        "oid": "f9c1bbcb2ab6e957b3587171754f6e5cdaeb17f7493e9585f6041489619e4993",
+        "size": 266280,
+        "pointerSize": 131
+      },
+      "xetHash": "5adb81728e07317308878f9ae8fc5aa5142236a8014bf8ff5b5d3ad47252381a",
+      "path": "9641a1ed7963ce5ca734cff3e6ccea3dfa8bcb0b0a3ff78f65d32a080de2d71e/nerfstudio/images_8/frame_00028.png"
+    },
+    {
+      "type": "file",
+      "oid": "bf5ec1c24dc264c21cb9af801c1a40b3293b00d5",
+      "size": 265617,
+      "lfs": {
+        "oid": "6f8b65abab10bea407d657426846480b563afc8eae81287bee99120db38ee3a9",
+        "size": 265617,
+        "pointerSize": 131
+      },
+      "xetHash": "95092d30f3d8c781138d27194b9eb528b332952b68f5b56229765cd11d010e32",
+      "path": "9641a1ed7963ce5ca734cff3e6ccea3dfa8bcb0b0a3ff78f65d32a080de2d71e/nerfstudio/images_8/frame_00029.png"
+    },
+    {
+      "type": "file",
+      "oid": "015c6dc363624fac8b73c705741d36f899f8ddd0",
+      "size": 265924,
+      "lfs": {
+        "oid": "0be93d40e10f22e6d61f6ee8e4df3356d7ca96a43216c3a691f9740747268866",
+        "size": 265924,
+        "pointerSize": 131
+      },
+      "xetHash": "9a9165f0e51f426180b72f8e6ed25608582d9bd75aeeed9d4523d3ba40caf3f3",
+      "path": "9641a1ed7963ce5ca734cff3e6ccea3dfa8bcb0b0a3ff78f65d32a080de2d71e/nerfstudio/images_8/frame_00030.png"
+    },
+    {
+      "type": "file",
+      "oid": "4a829160a551b0037748a2569b1e939f23551f64",
+      "size": 263772,
+      "lfs": {
+        "oid": "6a22a0b3e07de8f9df0016b5d8fb6e7264276e04dbfca40eee05ecfb32562708",
+        "size": 263772,
+        "pointerSize": 131
+      },
+      "xetHash": "643144248007dbb4289a325fcf954b3feac3d4ca271390c899fdc687beb8e351",
+      "path": "9641a1ed7963ce5ca734cff3e6ccea3dfa8bcb0b0a3ff78f65d32a080de2d71e/nerfstudio/images_8/frame_00031.png"
+    },
+    {
+      "type": "file",
+      "oid": "9e9c0853b36f51f4fd7a64cf4b3adf20616a83a3",
+      "size": 263100,
+      "lfs": {
+        "oid": "7db90c41e036d19d7f1b5f7e4a652092cae72f126a7ef57be30395116f60f8a5",
+        "size": 263100,
+        "pointerSize": 131
+      },
+      "xetHash": "f7d4deb8fd9b317631f0de008c501759df7c107aae9f8f9d170e99f95f1be2b5",
+      "path": "9641a1ed7963ce5ca734cff3e6ccea3dfa8bcb0b0a3ff78f65d32a080de2d71e/nerfstudio/images_8/frame_00032.png"
+    },
+    {
+      "type": "file",
+      "oid": "3a99d95ccb80cc4a754728fe3ad4e89c6de39eb3",
+      "size": 260546,
+      "lfs": {
+        "oid": "521d4e921f184752cf5edbdf519fbafafce14f566bf04333dc20f04d6130a4c1",
+        "size": 260546,
+        "pointerSize": 131
+      },
+      "xetHash": "c351a0eee9190ee68486805c72662d186f2c95d8949d3db6a6bf632fe5ef1821",
+      "path": "9641a1ed7963ce5ca734cff3e6ccea3dfa8bcb0b0a3ff78f65d32a080de2d71e/nerfstudio/images_8/frame_00033.png"
+    },
+    {
+      "type": "file",
+      "oid": "6ba3a9ba113688817027c3148e517e766af8af6f",
+      "size": 256145,
+      "lfs": {
+        "oid": "0cf659c34819381af6c751f520e96e1159d16732a5c8e172a4ee66049d1fd63f",
+        "size": 256145,
+        "pointerSize": 131
+      },
+      "xetHash": "b1351b6bca24ab26885c85e562273d995cd0b2f104f97316eca8b1eb044287dd",
+      "path": "9641a1ed7963ce5ca734cff3e6ccea3dfa8bcb0b0a3ff78f65d32a080de2d71e/nerfstudio/images_8/frame_00034.png"
+    },
+    {
+      "type": "file",
+      "oid": "85b995675049d47b249f4e5b570ef7d04ad8b48f",
+      "size": 254507,
+      "lfs": {
+        "oid": "e1ad4718cf5cab449fa22f8ed600577bf3b0b0d3cd9f9936bddd444afb587c4b",
+        "size": 254507,
+        "pointerSize": 131
+      },
+      "xetHash": "873b8b74d12efd117c2831de2ccbfc6152e3bb1d17f8fa0d483a317200c1bf63",
+      "path": "9641a1ed7963ce5ca734cff3e6ccea3dfa8bcb0b0a3ff78f65d32a080de2d71e/nerfstudio/images_8/frame_00035.png"
+    },
+    {
+      "type": "file",
+      "oid": "1023f27667634d231b3b10b63a06ad72c6ab8bb0",
+      "size": 254424,
+      "lfs": {
+        "oid": "9b404d90b183d00d82e8d8b9c82ce7a6a4126bf536402cab7130584231803098",
+        "size": 254424,
+        "pointerSize": 131
+      },
+      "xetHash": "a044c66435d5d53a02d4e8f16192280bc345c437b1bd440ae1a01b558eb58d0a",
+      "path": "9641a1ed7963ce5ca734cff3e6ccea3dfa8bcb0b0a3ff78f65d32a080de2d71e/nerfstudio/images_8/frame_00036.png"
+    },
+    {
+      "type": "file",
+      "oid": "044e9dd1accc80776da14823b1826459bb22313c",
+      "size": 252344,
+      "lfs": {
+        "oid": "68df0b2bebcb3ac8374f0b4e285d88d19527c4d7abb49065d6cdefd1dfffd80a",
+        "size": 252344,
+        "pointerSize": 131
+      },
+      "xetHash": "f8486eee2c464a575af18acf2a4756a019b9b3590346ac37570356fea233deb9",
+      "path": "9641a1ed7963ce5ca734cff3e6ccea3dfa8bcb0b0a3ff78f65d32a080de2d71e/nerfstudio/images_8/frame_00037.png"
+    },
+    {
+      "type": "file",
+      "oid": "2067c32e440e9d05e3e2ac4a8fb57a06c6f858db",
+      "size": 253070,
+      "lfs": {
+        "oid": "2873cefd70e91e5676dee8e411470d118e0ef5665a68de3c573a74fcb5f8aad9",
+        "size": 253070,
+        "pointerSize": 131
+      },
+      "xetHash": "8f7213e6e6cd0c6a0e8b8c63bbca5d88ea80e7dc2c4d56cbb36f6065ca8acbe4",
+      "path": "9641a1ed7963ce5ca734cff3e6ccea3dfa8bcb0b0a3ff78f65d32a080de2d71e/nerfstudio/images_8/frame_00038.png"
+    },
+    {
+      "type": "file",
+      "oid": "e4c495207163c426f22b91234e4f013667a07810",
+      "size": 251734,
+      "lfs": {
+        "oid": "0e2f6b1c94dcd77283b607d9b39c147dba595a23498495b224b51d27634e7212",
+        "size": 251734,
+        "pointerSize": 131
+      },
+      "xetHash": "9ab89bec2d87da0ac40bc7615465396f34e999fff9de211442ba71e91261be23",
+      "path": "9641a1ed7963ce5ca734cff3e6ccea3dfa8bcb0b0a3ff78f65d32a080de2d71e/nerfstudio/images_8/frame_00039.png"
+    },
+    {
+      "type": "file",
+      "oid": "74cb500aff8e98b3c72235086257c64d53f74e05",
+      "size": 253295,
+      "lfs": {
+        "oid": "0632d7d9cb18658b7dc2e00cf45a565c12347bced1c863ac77b71b74c216f1af",
+        "size": 253295,
+        "pointerSize": 131
+      },
+      "xetHash": "e70fae15c4839922a7509457f28d8b6c587bcb4555ee957c72dae0c136fa8899",
+      "path": "9641a1ed7963ce5ca734cff3e6ccea3dfa8bcb0b0a3ff78f65d32a080de2d71e/nerfstudio/images_8/frame_00040.png"
+    },
+    {
+      "type": "file",
+      "oid": "12284320c23f6ba904579c344448b34932b92460",
+      "size": 250572,
+      "lfs": {
+        "oid": "9921ea1d137352dd05f67fe94ed77c58694f0acd3583c8062cc729f57ba953f8",
+        "size": 250572,
+        "pointerSize": 131
+      },
+      "xetHash": "e37e17b145f03647427a508244b2cd55ac4fbe13448b288ac74cb571fa96fa37",
+      "path": "9641a1ed7963ce5ca734cff3e6ccea3dfa8bcb0b0a3ff78f65d32a080de2d71e/nerfstudio/images_8/frame_00041.png"
+    },
+    {
+      "type": "file",
+      "oid": "562e0d49a080378596cadf9e8fa02af80774b1b7",
+      "size": 248963,
+      "lfs": {
+        "oid": "029713f2dc1f2d374798686f078bf351d1ec310cda393b8a2fecd0b02be8231f",
+        "size": 248963,
+        "pointerSize": 131
+      },
+      "xetHash": "762b35338cc487cebddec55a1d718b490da1008510b4872f2a1324334f95cedf",
+      "path": "9641a1ed7963ce5ca734cff3e6ccea3dfa8bcb0b0a3ff78f65d32a080de2d71e/nerfstudio/images_8/frame_00042.png"
+    },
+    {
+      "type": "file",
+      "oid": "c06a3717f7795efc790d3e3879f2e92021f51b9e",
+      "size": 252504,
+      "lfs": {
+        "oid": "384887c73b3edb9b5c9d4cd72568269fc6fb4f55a996db65678084c67c1354c5",
+        "size": 252504,
+        "pointerSize": 131
+      },
+      "xetHash": "06eb65e87210fe0756d085a044b49f82c8247303a8182b5752755141af8dcf7b",
+      "path": "9641a1ed7963ce5ca734cff3e6ccea3dfa8bcb0b0a3ff78f65d32a080de2d71e/nerfstudio/images_8/frame_00043.png"
+    },
+    {
+      "type": "file",
+      "oid": "fa28f8b6a44fc39660e974a471c45ddebbaf6f00",
+      "size": 252505,
+      "lfs": {
+        "oid": "a67191794334ede847872bb9f12f6e52596e9151477ead45814007f35aa16165",
+        "size": 252505,
+        "pointerSize": 131
+      },
+      "xetHash": "1f12da96cbdd9d9457d41b3193a73995f313a2d55e9855bfb0a8c6d5dac7d8bb",
+      "path": "9641a1ed7963ce5ca734cff3e6ccea3dfa8bcb0b0a3ff78f65d32a080de2d71e/nerfstudio/images_8/frame_00044.png"
+    },
+    {
+      "type": "file",
+      "oid": "aaf24ebf8c26813abd94b42c6928e0a6d7875645",
+      "size": 249074,
+      "lfs": {
+        "oid": "8fe9ed73253bde3072d33da0905266ba8931f952a46a07075200dfde65c537f5",
+        "size": 249074,
+        "pointerSize": 131
+      },
+      "xetHash": "0725ba83ee21482ef4e4532725d1d733c4fb0111aa10ae1718c2691134e1fd8e",
+      "path": "9641a1ed7963ce5ca734cff3e6ccea3dfa8bcb0b0a3ff78f65d32a080de2d71e/nerfstudio/images_8/frame_00045.png"
+    },
+    {
+      "type": "file",
+      "oid": "bfa7e18b62041d29b37eb227046f72e3d3ba5409",
+      "size": 248048,
+      "lfs": {
+        "oid": "6c70fb157f9b6a7efab4addacdea18a5a7ee8d9f4c8c76cc724c57e2047f0138",
+        "size": 248048,
+        "pointerSize": 131
+      },
+      "xetHash": "156cd5543226a290fd7f67700e60d0169692534319aec7f585a142c3ecea214e",
+      "path": "9641a1ed7963ce5ca734cff3e6ccea3dfa8bcb0b0a3ff78f65d32a080de2d71e/nerfstudio/images_8/frame_00046.png"
+    },
+    {
+      "type": "file",
+      "oid": "af6fa33a440688b3f248a4eb90dbef8e9ab44c28",
+      "size": 248384,
+      "lfs": {
+        "oid": "d0783d53ffe49dc1b5e3aa15678fb677502d1cb03ea10c8b4fb5d46af797e248",
+        "size": 248384,
+        "pointerSize": 131
+      },
+      "xetHash": "f50f3e6c48f529af1b5331190a454315f2319d55f060025a0a3cfe0b3e2ad4a3",
+      "path": "9641a1ed7963ce5ca734cff3e6ccea3dfa8bcb0b0a3ff78f65d32a080de2d71e/nerfstudio/images_8/frame_00047.png"
+    },
+    {
+      "type": "file",
+      "oid": "ed3cfc4979875475d4fcce550709d3708f35ad1a",
+      "size": 247977,
+      "lfs": {
+        "oid": "218428de7f025affb09672f06ec36949aee2612c27306b59a2441897bde98495",
+        "size": 247977,
+        "pointerSize": 131
+      },
+      "xetHash": "1a558a6dee18a269adfd6b4244f6b6f1ca290efbb4ffb5e1579c0a44dc6f45cc",
+      "path": "9641a1ed7963ce5ca734cff3e6ccea3dfa8bcb0b0a3ff78f65d32a080de2d71e/nerfstudio/images_8/frame_00048.png"
+    },
+    {
+      "type": "file",
+      "oid": "41bc28673dcdb8e536fa2634f0d337ad0a33293d",
+      "size": 248281,
+      "lfs": {
+        "oid": "32066974812b2976bee1a383f95f9379fb4c5569c13e9411cff6dcd08086ca99",
+        "size": 248281,
+        "pointerSize": 131
+      },
+      "xetHash": "c27ceebf2203906440e75da1d33e18f5f51b4559814d0b8a54fb705fce996eb2",
+      "path": "9641a1ed7963ce5ca734cff3e6ccea3dfa8bcb0b0a3ff78f65d32a080de2d71e/nerfstudio/images_8/frame_00049.png"
+    },
+    {
+      "type": "file",
+      "oid": "52f088da36cba407022fb034649730bbdec1e8b5",
+      "size": 250521,
+      "lfs": {
+        "oid": "c017ec1d3779e667e63e5416b35eb52518fb2b02dde40ec05bb59ff4e9d5baa1",
+        "size": 250521,
+        "pointerSize": 131
+      },
+      "xetHash": "9c36cb65a2351f25a554760a9cafabe214df980e43c64011ce0b8d4eac1297fc",
+      "path": "9641a1ed7963ce5ca734cff3e6ccea3dfa8bcb0b0a3ff78f65d32a080de2d71e/nerfstudio/images_8/frame_00050.png"
+    },
+    {
+      "type": "file",
+      "oid": "af128589318604af8b7eb3ca58f9f6cbc6a9a2a6",
+      "size": 259691,
+      "lfs": {
+        "oid": "d2278db4fcb14fd041b4728bc9659becbbaaa5180aefe808732eb9c0a0d8ce4c",
+        "size": 259691,
+        "pointerSize": 131
+      },
+      "xetHash": "74cfbda4961511e1752ef968b7e1b7c0b0d1849d6a15c07033d913cf2afaa3c2",
+      "path": "9641a1ed7963ce5ca734cff3e6ccea3dfa8bcb0b0a3ff78f65d32a080de2d71e/nerfstudio/images_8/frame_00051.png"
+    },
+    {
+      "type": "file",
+      "oid": "d96bc6c740c36e031cfdd7b940487a7c0fc64a42",
+      "size": 260208,
+      "lfs": {
+        "oid": "d0eed1848c5c2337869b7402bd73bf71dc9195db6eef5e06600c43f7ada04d37",
+        "size": 260208,
+        "pointerSize": 131
+      },
+      "xetHash": "cca10e4cb7261af4cefdf367f0cf7ca8fc67c9b70ab47a89d521d9c9a3b5f21a",
+      "path": "9641a1ed7963ce5ca734cff3e6ccea3dfa8bcb0b0a3ff78f65d32a080de2d71e/nerfstudio/images_8/frame_00052.png"
+    },
+    {
+      "type": "file",
+      "oid": "d1326584094d2628083ab721b0c910c7ca489fff",
+      "size": 251829,
+      "lfs": {
+        "oid": "39d8c7787f31119bf34424ca92a7dad35a351218989e34abe362ff3158b49489",
+        "size": 251829,
+        "pointerSize": 131
+      },
+      "xetHash": "1982405a54148353156a525e193f47886af51f3ca016c3b691ecf9307c3ca22a",
+      "path": "9641a1ed7963ce5ca734cff3e6ccea3dfa8bcb0b0a3ff78f65d32a080de2d71e/nerfstudio/images_8/frame_00053.png"
+    },
+    {
+      "type": "file",
+      "oid": "409ca989b5f0a4c7461f54bb99860713c865f0a1",
+      "size": 252512,
+      "lfs": {
+        "oid": "7239fd8fa569d439d7143131cb5fd29b7159f57e5a5cf1010ceb94178599507a",
+        "size": 252512,
+        "pointerSize": 131
+      },
+      "xetHash": "611e99cb5eadbc9a4d4525e9d4a2bb35e5952e09ad40852ce34771810a11093b",
+      "path": "9641a1ed7963ce5ca734cff3e6ccea3dfa8bcb0b0a3ff78f65d32a080de2d71e/nerfstudio/images_8/frame_00054.png"
+    },
+    {
+      "type": "file",
+      "oid": "644d183d1b3995b3334ad63a9dd7bae0afacc045",
+      "size": 250948,
+      "lfs": {
+        "oid": "044456aa340cfe5bea79ca996a4aefba9e83732f1fd49ecfbacd52f933ddff4a",
+        "size": 250948,
+        "pointerSize": 131
+      },
+      "xetHash": "2ef7dded2b4a6f11f5704aa6cdde319118feb98fcbc1a04da9122a5f9439675d",
+      "path": "9641a1ed7963ce5ca734cff3e6ccea3dfa8bcb0b0a3ff78f65d32a080de2d71e/nerfstudio/images_8/frame_00055.png"
+    },
+    {
+      "type": "file",
+      "oid": "4fdb390b0ea026ddf2137f30f25d614ca9f26a61",
+      "size": 250396,
+      "lfs": {
+        "oid": "ee24dce67b7a7e0bcdface4b562fb495735263bd5ff5402f8744150312de69dc",
+        "size": 250396,
+        "pointerSize": 131
+      },
+      "xetHash": "cbf183b2e1519d0ce74b1914b1ae86c07a8c0a498b6d31076d0d444f53c458d1",
+      "path": "9641a1ed7963ce5ca734cff3e6ccea3dfa8bcb0b0a3ff78f65d32a080de2d71e/nerfstudio/images_8/frame_00056.png"
+    },
+    {
+      "type": "file",
+      "oid": "4a1675b5e1582df4a5fb122da8d93e4d31b8d2ad",
+      "size": 246013,
+      "lfs": {
+        "oid": "6725b2efb609c3996854c4ace750ddd051c89946069c5cc7ef514d7cf45e6171",
+        "size": 246013,
+        "pointerSize": 131
+      },
+      "xetHash": "107f4cca5f647a2f264238152d13e8608acd044ded01cbe33065e04fcbfaaa29",
+      "path": "9641a1ed7963ce5ca734cff3e6ccea3dfa8bcb0b0a3ff78f65d32a080de2d71e/nerfstudio/images_8/frame_00057.png"
+    },
+    {
+      "type": "file",
+      "oid": "bb911769131109b67fad2fba8fcc00e72126568c",
+      "size": 251277,
+      "lfs": {
+        "oid": "3fe7258285fe3e7056416348f3fe3f404115022b78ade308f0c6c06491d0cc1b",
+        "size": 251277,
+        "pointerSize": 131
+      },
+      "xetHash": "60f7e8474d9f9356422b034149802d55d4f5f17db189f40f995719ce86b12e76",
+      "path": "9641a1ed7963ce5ca734cff3e6ccea3dfa8bcb0b0a3ff78f65d32a080de2d71e/nerfstudio/images_8/frame_00058.png"
+    },
+    {
+      "type": "file",
+      "oid": "16e0f4702b52cd04c817a04a42549b2cdb738c5d",
+      "size": 249950,
+      "lfs": {
+        "oid": "5165bb39c8c6a59a335d76fd42c5468cf2790fb67a9677e671bbcd36dd026d6e",
+        "size": 249950,
+        "pointerSize": 131
+      },
+      "xetHash": "e2155e02d197ccd38c89fd113004e6122e8234fdbb18a5949aab931bcceb4f6e",
+      "path": "9641a1ed7963ce5ca734cff3e6ccea3dfa8bcb0b0a3ff78f65d32a080de2d71e/nerfstudio/images_8/frame_00059.png"
+    },
+    {
+      "type": "file",
+      "oid": "4821d6a85ff9bfc8225af6613abe80d9dfb98f1d",
+      "size": 245294,
+      "lfs": {
+        "oid": "38ac6f3dd9ca0c573cf4854047ad08ffbedb1f86129fcb7ef232917290049b01",
+        "size": 245294,
+        "pointerSize": 131
+      },
+      "xetHash": "a1937bf4a89335046e536dd5f4e4ea8fae7d115e79bd8c698aba192efba778ff",
+      "path": "9641a1ed7963ce5ca734cff3e6ccea3dfa8bcb0b0a3ff78f65d32a080de2d71e/nerfstudio/images_8/frame_00060.png"
+    },
+    {
+      "type": "file",
+      "oid": "d0d52f44a3bfe165a370a0238404e706126388f6",
+      "size": 243853,
+      "lfs": {
+        "oid": "879f714d03840a3bc02c3d65ed8eff931dc43dbc712ed49f732b9951db5eec63",
+        "size": 243853,
+        "pointerSize": 131
+      },
+      "xetHash": "6d2ca4e2d97ff5d7352f041da80712a7fb5807d6be4555b8e2af052e2bd127ec",
+      "path": "9641a1ed7963ce5ca734cff3e6ccea3dfa8bcb0b0a3ff78f65d32a080de2d71e/nerfstudio/images_8/frame_00061.png"
+    },
+    {
+      "type": "file",
+      "oid": "37dc9e70f19b5da8493b81b866c508ea07199b08",
+      "size": 245386,
+      "lfs": {
+        "oid": "a90c25095935ebed001e888a05949abdc1aefb8aafc0487f8cadcfa37e1ab35a",
+        "size": 245386,
+        "pointerSize": 131
+      },
+      "xetHash": "db41cd1e15401ce8f620b9eb726bdc01ab223d7b114b01952f0dabcb9e0aed68",
+      "path": "9641a1ed7963ce5ca734cff3e6ccea3dfa8bcb0b0a3ff78f65d32a080de2d71e/nerfstudio/images_8/frame_00062.png"
+    },
+    {
+      "type": "file",
+      "oid": "f1bfb4a809cbe810ce5527aff63177ec87e35737",
+      "size": 243893,
+      "lfs": {
+        "oid": "63b407913f89fd088a9440445beb9ecef5cce68e88e4010626c9d232dcc24a9b",
+        "size": 243893,
+        "pointerSize": 131
+      },
+      "xetHash": "501ad7f8e0628ec7b349bef480adafa42b98c2b12310c2b89674b3db368cf0e2",
+      "path": "9641a1ed7963ce5ca734cff3e6ccea3dfa8bcb0b0a3ff78f65d32a080de2d71e/nerfstudio/images_8/frame_00063.png"
+    },
+    {
+      "type": "file",
+      "oid": "cc8f93ad712a50f53243b70ab4369c379ac1857d",
+      "size": 251854,
+      "lfs": {
+        "oid": "2c1003b599cc6173218658cce683289b4b724025704cbce1b0ba6b90144f0ef0",
+        "size": 251854,
+        "pointerSize": 131
+      },
+      "xetHash": "edb87e1695de88368c03335f7e79f715623dd3cfbeecf99001e63dc1236d4d48",
+      "path": "9641a1ed7963ce5ca734cff3e6ccea3dfa8bcb0b0a3ff78f65d32a080de2d71e/nerfstudio/images_8/frame_00064.png"
+    },
+    {
+      "type": "file",
+      "oid": "533e2f681af0587a565926912496fe814576e5cc",
+      "size": 252911,
+      "lfs": {
+        "oid": "a486566bd1624eefaa5d6e02a6690f4a67a3ad4177df3680e000897076279990",
+        "size": 252911,
+        "pointerSize": 131
+      },
+      "xetHash": "ba81d4f0b038776ecadfe90aec5b3a3efd53dcad06ac3292bfa4389bd59d297c",
+      "path": "9641a1ed7963ce5ca734cff3e6ccea3dfa8bcb0b0a3ff78f65d32a080de2d71e/nerfstudio/images_8/frame_00065.png"
+    },
+    {
+      "type": "file",
+      "oid": "c0c392cfde3a83d2ec7ed2df5b6752d92a096173",
+      "size": 256003,
+      "lfs": {
+        "oid": "546ccdca20f36f6293b832bc385474917c1afdbf2ba6e4aa2727d71b5080e2f8",
+        "size": 256003,
+        "pointerSize": 131
+      },
+      "xetHash": "6983cb29aa536aca8839f4eb6d7cfd84e0e4836b62e4c093a81f63072a72d20b",
+      "path": "9641a1ed7963ce5ca734cff3e6ccea3dfa8bcb0b0a3ff78f65d32a080de2d71e/nerfstudio/images_8/frame_00066.png"
+    },
+    {
+      "type": "file",
+      "oid": "44c301f7b6f4f8df714c7efa40b1f50d56a35cde",
+      "size": 260401,
+      "lfs": {
+        "oid": "aa23fd5f7428c21b6f086e5581ed04392cd90c4cdc72495cca1c924e263232ef",
+        "size": 260401,
+        "pointerSize": 131
+      },
+      "xetHash": "8ad57ce4e1d5e2418a12d80be324b92d4c17f93341f30b6e1ddd8d2aa65398c7",
+      "path": "9641a1ed7963ce5ca734cff3e6ccea3dfa8bcb0b0a3ff78f65d32a080de2d71e/nerfstudio/images_8/frame_00067.png"
+    },
+    {
+      "type": "file",
+      "oid": "6d7934f2760067e83c2b9ce5b9d7d4d00a333d18",
+      "size": 250895,
+      "lfs": {
+        "oid": "e60b4843e0a0755044ff892fef63ff912615fcf6140106bd6a7f40636f9dae33",
+        "size": 250895,
+        "pointerSize": 131
+      },
+      "xetHash": "1605bbfd36ffd9e7222184ff4bfb5ccb8e81ee2058fe7dd7c16dd1df9d85c7fa",
+      "path": "9641a1ed7963ce5ca734cff3e6ccea3dfa8bcb0b0a3ff78f65d32a080de2d71e/nerfstudio/images_8/frame_00068.png"
+    },
+    {
+      "type": "file",
+      "oid": "336c87a102be54a63df48b8501c22e5bd03000ef",
+      "size": 254294,
+      "lfs": {
+        "oid": "2e7e44718baa2df238706800992fe55dbae5be2415f8117a6b53af934fbc854b",
+        "size": 254294,
+        "pointerSize": 131
+      },
+      "xetHash": "6c75bf94346d044f407d7a9c8ea4b61bbbecbdb7f86aaa23c982c908e7e10b1f",
+      "path": "9641a1ed7963ce5ca734cff3e6ccea3dfa8bcb0b0a3ff78f65d32a080de2d71e/nerfstudio/images_8/frame_00069.png"
+    },
+    {
+      "type": "file",
+      "oid": "c01c4d7a57602b9057cd4e762f47c7bdea844292",
+      "size": 257075,
+      "lfs": {
+        "oid": "14ea30d35db771c17caac843778f7aa5f759397f597a457e212499c98923e622",
+        "size": 257075,
+        "pointerSize": 131
+      },
+      "xetHash": "82211b1c9cae07fe245255f6437848883dad2e2a408b6e096be2c36eb3f35a13",
+      "path": "9641a1ed7963ce5ca734cff3e6ccea3dfa8bcb0b0a3ff78f65d32a080de2d71e/nerfstudio/images_8/frame_00070.png"
+    },
+    {
+      "type": "file",
+      "oid": "83301b88b05637d69ed243529c50e06b15571aa5",
+      "size": 256116,
+      "lfs": {
+        "oid": "bcdd9693faafa65ad1d5661f942ee7a774601b7ca11732a46706b863201f17d6",
+        "size": 256116,
+        "pointerSize": 131
+      },
+      "xetHash": "c2d04ea8e5f6da3fc4d2a76e78e012c27189d013311fda1da4a6fdf270ad02c0",
+      "path": "9641a1ed7963ce5ca734cff3e6ccea3dfa8bcb0b0a3ff78f65d32a080de2d71e/nerfstudio/images_8/frame_00071.png"
+    },
+    {
+      "type": "file",
+      "oid": "421edcd27761dd20bff63d3ad610ba57d46e76f0",
+      "size": 253768,
+      "lfs": {
+        "oid": "cb13d8da65f0cd08814cece6068e32f780a3908091c3e6167944915eb699bc88",
+        "size": 253768,
+        "pointerSize": 131
+      },
+      "xetHash": "f1408bb44e68a6aaefaa85d6bc17c1d893e8d25ed13050f9eb9b17e678442a32",
+      "path": "9641a1ed7963ce5ca734cff3e6ccea3dfa8bcb0b0a3ff78f65d32a080de2d71e/nerfstudio/images_8/frame_00072.png"
+    },
+    {
+      "type": "file",
+      "oid": "cae77e99b5debe21fc1327536b73c24056ae552d",
+      "size": 256979,
+      "lfs": {
+        "oid": "555c7fc84786c9b1311c3bfb32de503c5eb7591d7fed4c2f46321ffbe0925b1a",
+        "size": 256979,
+        "pointerSize": 131
+      },
+      "xetHash": "61451a1c250164300704259bc3c598cc353b7b55da7d3f2c0ac0f8027b21a03d",
+      "path": "9641a1ed7963ce5ca734cff3e6ccea3dfa8bcb0b0a3ff78f65d32a080de2d71e/nerfstudio/images_8/frame_00073.png"
+    },
+    {
+      "type": "file",
+      "oid": "145c0752631a82ec5880f16a59ba6a7b9b86c386",
+      "size": 257121,
+      "lfs": {
+        "oid": "d8b4b8df619b0746c7857ebab394fe8a1c111240a5220bb0699d43cca8ce81ae",
+        "size": 257121,
+        "pointerSize": 131
+      },
+      "xetHash": "3f16533c8a84e47ebe0c841c7d820825ea42f63fbee8a4c204000a7356812bf1",
+      "path": "9641a1ed7963ce5ca734cff3e6ccea3dfa8bcb0b0a3ff78f65d32a080de2d71e/nerfstudio/images_8/frame_00074.png"
+    },
+    {
+      "type": "file",
+      "oid": "9bce19a89bdee5e32b35042a4478595f1c3373c6",
+      "size": 256829,
+      "lfs": {
+        "oid": "e2e9faf947142585b4df661799c6f2b7dfee55de015eb2552190029380c97e9e",
+        "size": 256829,
+        "pointerSize": 131
+      },
+      "xetHash": "6d2be788506e29f471b1064887b0fab6ea8805ee7a61653853a2e5a6e5c32f22",
+      "path": "9641a1ed7963ce5ca734cff3e6ccea3dfa8bcb0b0a3ff78f65d32a080de2d71e/nerfstudio/images_8/frame_00075.png"
+    },
+    {
+      "type": "file",
+      "oid": "87161ac4f956911b16047fd6ee4657a42419750c",
+      "size": 257976,
+      "lfs": {
+        "oid": "4a9336c770420ad5d411bea34698a4c9ecef1c043b97175726fb576ee798ee06",
+        "size": 257976,
+        "pointerSize": 131
+      },
+      "xetHash": "205a33d783c397b2632c150b165dc64943663adce4c7a2a16254546bf2c97ded",
+      "path": "9641a1ed7963ce5ca734cff3e6ccea3dfa8bcb0b0a3ff78f65d32a080de2d71e/nerfstudio/images_8/frame_00076.png"
+    },
+    {
+      "type": "file",
+      "oid": "cab99ad13a7080eb969b35ae438ce30b879bb31e",
+      "size": 259067,
+      "lfs": {
+        "oid": "affe0eee332d3dd205bc2c681423cdb160c8d7a5679e85f8e037cc3554d459d4",
+        "size": 259067,
+        "pointerSize": 131
+      },
+      "xetHash": "0a2f39c71b5adbf28b8326a74bbe315a99bfec52541530d3083d5f9ae84d91cf",
+      "path": "9641a1ed7963ce5ca734cff3e6ccea3dfa8bcb0b0a3ff78f65d32a080de2d71e/nerfstudio/images_8/frame_00077.png"
+    },
+    {
+      "type": "file",
+      "oid": "c60f528dab322ca32926721010c1f0d76964756e",
+      "size": 261156,
+      "lfs": {
+        "oid": "a9a265f4abad67c3eef48e2411caee41abc4e02938b1db5796262601d23f41c5",
+        "size": 261156,
+        "pointerSize": 131
+      },
+      "xetHash": "fbec3657373e2007f5c1e485414eeaf6a82336254ac0a1b7dfb59ca9ae98cca9",
+      "path": "9641a1ed7963ce5ca734cff3e6ccea3dfa8bcb0b0a3ff78f65d32a080de2d71e/nerfstudio/images_8/frame_00078.png"
+    },
+    {
+      "type": "file",
+      "oid": "af229f1992654eabae1bd6ba01d3978b4eeb3f51",
+      "size": 261039,
+      "lfs": {
+        "oid": "22b0d406cff0cae241d9eefda5d19d7fa641ff8e07f508f8da0eb05f9a799fcc",
+        "size": 261039,
+        "pointerSize": 131
+      },
+      "xetHash": "acb15466b2485a63ce3ab7ae7bb6863405bd2e6a8bd60dfd8d4ea44ddbc8bb6f",
+      "path": "9641a1ed7963ce5ca734cff3e6ccea3dfa8bcb0b0a3ff78f65d32a080de2d71e/nerfstudio/images_8/frame_00079.png"
+    },
+    {
+      "type": "file",
+      "oid": "4b32412a1e681331d2f235b638914f46f47abfca",
+      "size": 263711,
+      "lfs": {
+        "oid": "2167738c1d0d1edea6beda78dd71c8a507a6b63eca7c93c31ec59646e17704a7",
+        "size": 263711,
+        "pointerSize": 131
+      },
+      "xetHash": "3c332270a2c2f3ff3e79cbfb39b3c098f48c62db01133d4524554a67ebb291f0",
+      "path": "9641a1ed7963ce5ca734cff3e6ccea3dfa8bcb0b0a3ff78f65d32a080de2d71e/nerfstudio/images_8/frame_00080.png"
+    },
+    {
+      "type": "file",
+      "oid": "7dfbecddd047189fb8259c755fd4820b18ade3d0",
+      "size": 268801,
+      "lfs": {
+        "oid": "b1dd0911a2894bf18363c34ea86564d1ff5956ad422f31460736c2cc623c4665",
+        "size": 268801,
+        "pointerSize": 131
+      },
+      "xetHash": "d1b9662f5fe318cae8e0dcf8d271975c1a5f9497f60f40aa429c30d3e0ac36f0",
+      "path": "9641a1ed7963ce5ca734cff3e6ccea3dfa8bcb0b0a3ff78f65d32a080de2d71e/nerfstudio/images_8/frame_00081.png"
+    },
+    {
+      "type": "file",
+      "oid": "7bf6233e3226eace2c28c80cd9380f7190e4d96c",
+      "size": 270808,
+      "lfs": {
+        "oid": "2c89361dae16488ab68da2189ebe849fdd5fe29ec6a3ac8cab692a1a80e0626a",
+        "size": 270808,
+        "pointerSize": 131
+      },
+      "xetHash": "8f8650ba256b223970dee3cf35e98338ae551f8ccf1ad9197f74eebd45ec9964",
+      "path": "9641a1ed7963ce5ca734cff3e6ccea3dfa8bcb0b0a3ff78f65d32a080de2d71e/nerfstudio/images_8/frame_00082.png"
+    },
+    {
+      "type": "file",
+      "oid": "a5c3a388c4db5d3841bcd250620399cd21269735",
+      "size": 274115,
+      "lfs": {
+        "oid": "15307420de7477cc40c4e42821a20c5699f68a243131ac164cc2f6545ce5c710",
+        "size": 274115,
+        "pointerSize": 131
+      },
+      "xetHash": "adddfad6144d1e7fd6c563c041d5559a17bd2e779221fa20f24e5ca454ac176f",
+      "path": "9641a1ed7963ce5ca734cff3e6ccea3dfa8bcb0b0a3ff78f65d32a080de2d71e/nerfstudio/images_8/frame_00083.png"
+    },
+    {
+      "type": "file",
+      "oid": "47a4bedc8dc58bf6d627df09a481ff1ed2382d87",
+      "size": 275669,
+      "lfs": {
+        "oid": "43376baf2e965f6dde999427f963e7d8051751e83e5a46c7d28f89329f11e1d4",
+        "size": 275669,
+        "pointerSize": 131
+      },
+      "xetHash": "58a6975da6097a1d00dddff16cf982417de7a326f310d317dbb45baacd1da7e9",
+      "path": "9641a1ed7963ce5ca734cff3e6ccea3dfa8bcb0b0a3ff78f65d32a080de2d71e/nerfstudio/images_8/frame_00084.png"
+    },
+    {
+      "type": "file",
+      "oid": "2abeecd31972c7d716e440749603356a2a56fd47",
+      "size": 278078,
+      "lfs": {
+        "oid": "967c2dc0650a5ddda05a94fc47f7a664a5ed80835ba672ef99fb29588b5653c8",
+        "size": 278078,
+        "pointerSize": 131
+      },
+      "xetHash": "d3e8568191959ea2eaa79eed7c0b2b965602d88ae87b36489964aed442867d12",
+      "path": "9641a1ed7963ce5ca734cff3e6ccea3dfa8bcb0b0a3ff78f65d32a080de2d71e/nerfstudio/images_8/frame_00085.png"
+    },
+    {
+      "type": "file",
+      "oid": "bce49750d1faef3aa4beec4e83f7960669de982c",
+      "size": 278689,
+      "lfs": {
+        "oid": "0d7162c1280f9b3373a490f705ee192ebecb54a053c472c9583534f95ccac145",
+        "size": 278689,
+        "pointerSize": 131
+      },
+      "xetHash": "8e186ab55628aca77f982bd1d1d6a425189a7dd38cb34fcb0cc40d64ba8c1c31",
+      "path": "9641a1ed7963ce5ca734cff3e6ccea3dfa8bcb0b0a3ff78f65d32a080de2d71e/nerfstudio/images_8/frame_00086.png"
+    },
+    {
+      "type": "file",
+      "oid": "8b143a30c6969d388260debedb863e43ef5c351f",
+      "size": 279118,
+      "lfs": {
+        "oid": "b61a28b8b7f414784667f9754ae077b6323030bf45b13cae170018a629e7f750",
+        "size": 279118,
+        "pointerSize": 131
+      },
+      "xetHash": "0dcdc9d82f9cde853bb88f5891ba86882eea0114e0de9471d5a63aa0109c9762",
+      "path": "9641a1ed7963ce5ca734cff3e6ccea3dfa8bcb0b0a3ff78f65d32a080de2d71e/nerfstudio/images_8/frame_00087.png"
+    },
+    {
+      "type": "file",
+      "oid": "ee0af14ff295fb91e6b51c2a3cd085d712da707e",
+      "size": 282050,
+      "lfs": {
+        "oid": "095550ff4dcea1d2a9320bbb2bd101e7faa7a1a633718b00ce5c2e9986f1c56d",
+        "size": 282050,
+        "pointerSize": 131
+      },
+      "xetHash": "9f2a883051849fb8e75406048e14b78b65f32e5acd78ce6b657cdcc917fed5b2",
+      "path": "9641a1ed7963ce5ca734cff3e6ccea3dfa8bcb0b0a3ff78f65d32a080de2d71e/nerfstudio/images_8/frame_00088.png"
+    },
+    {
+      "type": "file",
+      "oid": "5be963bbee2f4355699fa8f348a851854b82ca94",
+      "size": 282916,
+      "lfs": {
+        "oid": "1824e5a9f070197b2dc563d6da8f7468240805c40399addcd839439500898395",
+        "size": 282916,
+        "pointerSize": 131
+      },
+      "xetHash": "21bfc9e4c28bf2fe8a6ec3e8937d37e4e2362e7153fc33b4ad2d65afaf25ae50",
+      "path": "9641a1ed7963ce5ca734cff3e6ccea3dfa8bcb0b0a3ff78f65d32a080de2d71e/nerfstudio/images_8/frame_00089.png"
+    },
+    {
+      "type": "file",
+      "oid": "f3c0255956ebe716eb38648ade1fa0065bbb8f0d",
+      "size": 281995,
+      "lfs": {
+        "oid": "ca28f4bcba7b9a36d81b0327813c0203631fe67903937e81376b5f53e33f1663",
+        "size": 281995,
+        "pointerSize": 131
+      },
+      "xetHash": "eea5cef610d4e48b0a540cc2c612f95b9bfcec554fd7279971666aab95007df4",
+      "path": "9641a1ed7963ce5ca734cff3e6ccea3dfa8bcb0b0a3ff78f65d32a080de2d71e/nerfstudio/images_8/frame_00090.png"
+    },
+    {
+      "type": "file",
+      "oid": "2feac4d45241ef02862e33d6d8f36e87830ae009",
+      "size": 278755,
+      "lfs": {
+        "oid": "0153bf055c8fe82eefc61a8050212c61391aa60f42ee88a0742b34311b18694d",
+        "size": 278755,
+        "pointerSize": 131
+      },
+      "xetHash": "512e8ec79aea524771f79fb52b982e39f346621d9daa763f4758a38ef6e540e9",
+      "path": "9641a1ed7963ce5ca734cff3e6ccea3dfa8bcb0b0a3ff78f65d32a080de2d71e/nerfstudio/images_8/frame_00091.png"
+    },
+    {
+      "type": "file",
+      "oid": "e88cc4a33e5a84adc53cf63e528abb23f31700e7",
+      "size": 282105,
+      "lfs": {
+        "oid": "b5631f587e9a7f4186dfbeba0acc2a344b6758f730d89416964b97dc1ca86b80",
+        "size": 282105,
+        "pointerSize": 131
+      },
+      "xetHash": "b7598bd4f07a6dfe3964434bca760d2af3530a4434ec9fd477e21bedf00216aa",
+      "path": "9641a1ed7963ce5ca734cff3e6ccea3dfa8bcb0b0a3ff78f65d32a080de2d71e/nerfstudio/images_8/frame_00092.png"
+    },
+    {
+      "type": "file",
+      "oid": "bc3180cb193fe89f16de316f2a1aad669792c5f7",
+      "size": 278595,
+      "lfs": {
+        "oid": "3f0e0a1a2a72c6e1c70da1d5cf853259b97d459028d12e21ed5b9a6d8e24fc0b",
+        "size": 278595,
+        "pointerSize": 131
+      },
+      "xetHash": "bc495405955e17a5dcde633f9d41ba51b6bd692475c7248d7982b25beb309240",
+      "path": "9641a1ed7963ce5ca734cff3e6ccea3dfa8bcb0b0a3ff78f65d32a080de2d71e/nerfstudio/images_8/frame_00093.png"
+    },
+    {
+      "type": "file",
+      "oid": "ac9873fce76bb12f797dccc688d8aa4d1b089a05",
+      "size": 277915,
+      "lfs": {
+        "oid": "324a9b7002ea64b772498ff84fce88133cf2dc470917f032b6016d3f198f10e2",
+        "size": 277915,
+        "pointerSize": 131
+      },
+      "xetHash": "46fbcc6cc4cadf472841952024cbd81da58835b650ddb857ca25995ff0ce7567",
+      "path": "9641a1ed7963ce5ca734cff3e6ccea3dfa8bcb0b0a3ff78f65d32a080de2d71e/nerfstudio/images_8/frame_00094.png"
+    },
+    {
+      "type": "file",
+      "oid": "971dc8702e4583ca764aafef9fc01344f46e3d76",
+      "size": 275919,
+      "lfs": {
+        "oid": "4db93ffd24ec4f36f5d69fb67c8e724b7159de29f8e506748329cd404b10314d",
+        "size": 275919,
+        "pointerSize": 131
+      },
+      "xetHash": "f6c4eea41d0430fb12b0a530d8e4393d8c4b2515aef72373912f38520a511733",
+      "path": "9641a1ed7963ce5ca734cff3e6ccea3dfa8bcb0b0a3ff78f65d32a080de2d71e/nerfstudio/images_8/frame_00095.png"
+    },
+    {
+      "type": "file",
+      "oid": "91365efcde0891ee4f053e42e17bf1ad2024d4a8",
+      "size": 273464,
+      "lfs": {
+        "oid": "ec832ba4c5a4ca3c650cf10d0f29da76a55799c618937f793f76cee1ed33e466",
+        "size": 273464,
+        "pointerSize": 131
+      },
+      "xetHash": "bd3e6ddcef88c95f961945ebca0b54184ffd156aa6fb259515bd0ff87ef7461a",
+      "path": "9641a1ed7963ce5ca734cff3e6ccea3dfa8bcb0b0a3ff78f65d32a080de2d71e/nerfstudio/images_8/frame_00096.png"
+    },
+    {
+      "type": "file",
+      "oid": "662eecefe79180d826fbfe32f9c5b77bcf622e17",
+      "size": 270955,
+      "lfs": {
+        "oid": "72d1474b96a518ba7fd660b95d5da6070589cdd3c60dc7075f054232392d0452",
+        "size": 270955,
+        "pointerSize": 131
+      },
+      "xetHash": "42c4e857a0dca85763f8e551f7da67f6079b34d4c06627adcc8419df19ae4bea",
+      "path": "9641a1ed7963ce5ca734cff3e6ccea3dfa8bcb0b0a3ff78f65d32a080de2d71e/nerfstudio/images_8/frame_00097.png"
+    },
+    {
+      "type": "file",
+      "oid": "e793d810d3e92be9cc7a483ce677cf9dddc29618",
+      "size": 264982,
+      "lfs": {
+        "oid": "169ed6110138ea2fedde274e7f55ebd46e332e508a26bf9e99b87f8247fc13e6",
+        "size": 264982,
+        "pointerSize": 131
+      },
+      "xetHash": "d7a19c9cb5b3941fe2dfc5ee3bd36fb9eb4e451c6f45c76d8f855ec08242278a",
+      "path": "9641a1ed7963ce5ca734cff3e6ccea3dfa8bcb0b0a3ff78f65d32a080de2d71e/nerfstudio/images_8/frame_00098.png"
+    },
+    {
+      "type": "file",
+      "oid": "d27d106ca4423178a31f098f591710320289229f",
+      "size": 274840,
+      "lfs": {
+        "oid": "41f647fb36e8aa948258e00ecd5b38fa71e9df0c3a930509c9f2c8b837057275",
+        "size": 274840,
+        "pointerSize": 131
+      },
+      "xetHash": "f8657103714d2fc03523fd533199d76a8872efc78948290a4adb6c08a7a9c03c",
+      "path": "9641a1ed7963ce5ca734cff3e6ccea3dfa8bcb0b0a3ff78f65d32a080de2d71e/nerfstudio/images_8/frame_00099.png"
+    },
+    {
+      "type": "file",
+      "oid": "771432881ad39dc2e3260ec7f8e575de873ec2cb",
+      "size": 273704,
+      "lfs": {
+        "oid": "fc1cc7cba6d8836c0626accc95e6c3353915808ea2048f5f86014f1bb4b6a481",
+        "size": 273704,
+        "pointerSize": 131
+      },
+      "xetHash": "4814eac037abd0b8d8fb9585854eeb8c0b005c81413322a1d7b054ced59ca68e",
+      "path": "9641a1ed7963ce5ca734cff3e6ccea3dfa8bcb0b0a3ff78f65d32a080de2d71e/nerfstudio/images_8/frame_00100.png"
+    },
+    {
+      "type": "file",
+      "oid": "c48d85625ec589719a7e6164e798debfff6b50fa",
+      "size": 273614,
+      "lfs": {
+        "oid": "5363d5ec0f05df072522b968def1b7b9e110c6b3baf7aca2cef2fa1d3a322b32",
+        "size": 273614,
+        "pointerSize": 131
+      },
+      "xetHash": "a1a5ff250417bdf60d545dc0d0e0a7fe60494fe2b433d976fd46125c68b8b238",
+      "path": "9641a1ed7963ce5ca734cff3e6ccea3dfa8bcb0b0a3ff78f65d32a080de2d71e/nerfstudio/images_8/frame_00101.png"
+    },
+    {
+      "type": "file",
+      "oid": "46e5e2fa83bc5b17dbd6e716f09b4330c038be67",
+      "size": 269126,
+      "lfs": {
+        "oid": "ffb5ba4a4757a3cbf773354b13f1ad2ad636f725237fc19ffad34ba5de6f4c80",
+        "size": 269126,
+        "pointerSize": 131
+      },
+      "xetHash": "5c45d31a349a4d4c574dfa507dbaf8d1ecd996e47bbe957ddbdf5aeb82279f8b",
+      "path": "9641a1ed7963ce5ca734cff3e6ccea3dfa8bcb0b0a3ff78f65d32a080de2d71e/nerfstudio/images_8/frame_00102.png"
+    },
+    {
+      "type": "file",
+      "oid": "ad01b201bd130c6cc9133d2e9fd8a9f475692392",
+      "size": 271847,
+      "lfs": {
+        "oid": "b19757b93bb77c98f3941f958b9ababd5a00035203bfe970cdac5aa194bb56a3",
+        "size": 271847,
+        "pointerSize": 131
+      },
+      "xetHash": "3b10e75776e13b21bb9b358614652af5d19034ff5a3b4d3fc364b3c0b0a7cd26",
+      "path": "9641a1ed7963ce5ca734cff3e6ccea3dfa8bcb0b0a3ff78f65d32a080de2d71e/nerfstudio/images_8/frame_00103.png"
+    },
+    {
+      "type": "file",
+      "oid": "20fbb6cc9dadd32481b1bc79fa505c5080e57d62",
+      "size": 272183,
+      "lfs": {
+        "oid": "70e8faffdedb731a097c9d9911df3fec12e1157afb3060f62a9f58f24fed5179",
+        "size": 272183,
+        "pointerSize": 131
+      },
+      "xetHash": "4048925cdd6797843158d4267aad4682477f448aa4b637834d0351ff19d36df3",
+      "path": "9641a1ed7963ce5ca734cff3e6ccea3dfa8bcb0b0a3ff78f65d32a080de2d71e/nerfstudio/images_8/frame_00104.png"
+    },
+    {
+      "type": "file",
+      "oid": "86d54e254249695a680767c9f81efb7f494782a7",
+      "size": 271502,
+      "lfs": {
+        "oid": "21f37f244acace0d8516229184ff443bb3275b6f61a7e81bb85962e084f880b0",
+        "size": 271502,
+        "pointerSize": 131
+      },
+      "xetHash": "467e99fe45c4afaf3078df1698a9a4a3ffc59c9120517862f193f6d238289d3b",
+      "path": "9641a1ed7963ce5ca734cff3e6ccea3dfa8bcb0b0a3ff78f65d32a080de2d71e/nerfstudio/images_8/frame_00105.png"
+    },
+    {
+      "type": "file",
+      "oid": "1003fb7b76e473678dcdb0cda1cf733be73f6542",
+      "size": 271275,
+      "lfs": {
+        "oid": "03d8147cd6539cd2ea19d310454af21f5b51805a0ec4e56c52e4c116a486ed59",
+        "size": 271275,
+        "pointerSize": 131
+      },
+      "xetHash": "0b37780d26b24fa69a72bee885155c65328636db9789625d9fae88ddc5bc4cc2",
+      "path": "9641a1ed7963ce5ca734cff3e6ccea3dfa8bcb0b0a3ff78f65d32a080de2d71e/nerfstudio/images_8/frame_00106.png"
+    },
+    {
+      "type": "file",
+      "oid": "cd94d826e35fd4d3e6ab2cca690d7bad6418476e",
+      "size": 274888,
+      "lfs": {
+        "oid": "0f5dea15b16d92d55b9bee726670953152ded452117288fe250f7cd77bcc0403",
+        "size": 274888,
+        "pointerSize": 131
+      },
+      "xetHash": "a7eccd6cd2ef92ea76ae874108d53bcfc5c29ed2796033045b3f5c9bb8dbf577",
+      "path": "9641a1ed7963ce5ca734cff3e6ccea3dfa8bcb0b0a3ff78f65d32a080de2d71e/nerfstudio/images_8/frame_00107.png"
+    },
+    {
+      "type": "file",
+      "oid": "e32218a4a1a9c100e62d66b1e04f37aed9daf24c",
+      "size": 271356,
+      "lfs": {
+        "oid": "1aafd35697d503d6e48146a5c194177f6ae16f56de7c34284b081203651c80a7",
+        "size": 271356,
+        "pointerSize": 131
+      },
+      "xetHash": "fc4b658ac18adf46c05f4a4e7e810bf6dc2cce24032ee6a738e5911705050718",
+      "path": "9641a1ed7963ce5ca734cff3e6ccea3dfa8bcb0b0a3ff78f65d32a080de2d71e/nerfstudio/images_8/frame_00108.png"
+    },
+    {
+      "type": "file",
+      "oid": "5662f2affcdd977ade9b342357060348ca2c9d1f",
+      "size": 274111,
+      "lfs": {
+        "oid": "fce98d8edcfd1d73b2d1ebd121cc7d6f5f0a6b20438ae259cfa91fd22760cee0",
+        "size": 274111,
+        "pointerSize": 131
+      },
+      "xetHash": "1e34147e8d44a91816a74d8e8498b416f5edba44538524c2d762823b0f4dc33b",
+      "path": "9641a1ed7963ce5ca734cff3e6ccea3dfa8bcb0b0a3ff78f65d32a080de2d71e/nerfstudio/images_8/frame_00109.png"
+    },
+    {
+      "type": "file",
+      "oid": "f54c94f5d87376ced315a9c59a181da5f4d4d3e3",
+      "size": 271788,
+      "lfs": {
+        "oid": "52feff780ac777c847a4187d1d91ca9d1398ab6052aa42736a1d5d8a1ccb0f99",
+        "size": 271788,
+        "pointerSize": 131
+      },
+      "xetHash": "e9d96a9b1a5d37b3be4edf422fd82e802385dd3bd1502f33cd6d1ba9a5e69bfb",
+      "path": "9641a1ed7963ce5ca734cff3e6ccea3dfa8bcb0b0a3ff78f65d32a080de2d71e/nerfstudio/images_8/frame_00110.png"
+    },
+    {
+      "type": "file",
+      "oid": "80e8263e92837f6c38ed1c65b0f7629cbd40abb1",
+      "size": 273682,
+      "lfs": {
+        "oid": "821533c2331c187d18cc99599313024aec00c4872fb35537241230579951fbe0",
+        "size": 273682,
+        "pointerSize": 131
+      },
+      "xetHash": "df5dc92d8fc9aeffacc1ba545094c8d8af2373bc7fd091f455ad78d6917654b5",
+      "path": "9641a1ed7963ce5ca734cff3e6ccea3dfa8bcb0b0a3ff78f65d32a080de2d71e/nerfstudio/images_8/frame_00111.png"
+    },
+    {
+      "type": "file",
+      "oid": "54eb5fe1f76e66e710b43bf73f6283c613f2b35c",
+      "size": 274773,
+      "lfs": {
+        "oid": "37207770cc52b2c092438c3e2dec49e20949e13eb5f40296824eddb09df204de",
+        "size": 274773,
+        "pointerSize": 131
+      },
+      "xetHash": "4d77bb650b5e7f5cc080a4e77eacff7a899266e11db269acdae5ae88b2bd2464",
+      "path": "9641a1ed7963ce5ca734cff3e6ccea3dfa8bcb0b0a3ff78f65d32a080de2d71e/nerfstudio/images_8/frame_00112.png"
+    },
+    {
+      "type": "file",
+      "oid": "7a48fd9a24108cd3379c384faabe5275a74c14c0",
+      "size": 275611,
+      "lfs": {
+        "oid": "17db7be18693a0866101facf8d17c4768a9749f233f81d81c704546c3179e481",
+        "size": 275611,
+        "pointerSize": 131
+      },
+      "xetHash": "efb92f05585df6440977b34f42465884db7440af3bed878c4ea41c997f8c6979",
+      "path": "9641a1ed7963ce5ca734cff3e6ccea3dfa8bcb0b0a3ff78f65d32a080de2d71e/nerfstudio/images_8/frame_00113.png"
+    },
+    {
+      "type": "file",
+      "oid": "f8c7c374dbbdc2aa0acde8f7887d24583642cd2f",
+      "size": 272935,
+      "lfs": {
+        "oid": "0bdab7be576ef47e4554a23094d3ecd4b894f46943ed03736126bad120552f5d",
+        "size": 272935,
+        "pointerSize": 131
+      },
+      "xetHash": "e2375c334f1bae9e935a6a61c8ac8cd1c4712f644909a493b6aa30edba8c8219",
+      "path": "9641a1ed7963ce5ca734cff3e6ccea3dfa8bcb0b0a3ff78f65d32a080de2d71e/nerfstudio/images_8/frame_00114.png"
+    },
+    {
+      "type": "file",
+      "oid": "76ed7fdffa9c074fe793347a478994ba1f927c41",
+      "size": 272911,
+      "lfs": {
+        "oid": "1895abd575b8d83a345241ccc950edfcaecfb3f597f8d9f93a6b29735258a392",
+        "size": 272911,
+        "pointerSize": 131
+      },
+      "xetHash": "329a56270652e401777331052aa799110036fcfb50a3763418986cce6a129562",
+      "path": "9641a1ed7963ce5ca734cff3e6ccea3dfa8bcb0b0a3ff78f65d32a080de2d71e/nerfstudio/images_8/frame_00115.png"
+    },
+    {
+      "type": "file",
+      "oid": "5fe506f5b6ac5bbc2564dd9d4f98f33313d374bc",
+      "size": 272039,
+      "lfs": {
+        "oid": "c2df75b095653819a43815a23fa38501ba20a8848db8d786ba6f75ba366c0067",
+        "size": 272039,
+        "pointerSize": 131
+      },
+      "xetHash": "cd703f7afbaab9a70b559b1255c7c29ffcdeaef4552d7dc1bab4f0198a56e977",
+      "path": "9641a1ed7963ce5ca734cff3e6ccea3dfa8bcb0b0a3ff78f65d32a080de2d71e/nerfstudio/images_8/frame_00116.png"
+    },
+    {
+      "type": "file",
+      "oid": "3ba1fafbd9ebba71d5578e455409aadb719cbee1",
+      "size": 264558,
+      "lfs": {
+        "oid": "a988f42e815a48c3e37779db6d4a5930d96bfa7306ca1be150d9ac373cfa39f0",
+        "size": 264558,
+        "pointerSize": 131
+      },
+      "xetHash": "871e9097ed6051a167cd251272a6f730f0c22b49bca8c9f7b85834e8afef042a",
+      "path": "9641a1ed7963ce5ca734cff3e6ccea3dfa8bcb0b0a3ff78f65d32a080de2d71e/nerfstudio/images_8/frame_00117.png"
+    },
+    {
+      "type": "file",
+      "oid": "99139bc0c7d0a97f078cd302661dce29b50e2302",
+      "size": 266314,
+      "lfs": {
+        "oid": "8009a7cfef98784d17c2df442044ae006dca7aee727caee3b2a278cc0ded7085",
+        "size": 266314,
+        "pointerSize": 131
+      },
+      "xetHash": "ebf279300c61079288c7e3e8365f5dee7f56465e517577f850103e81e51667f7",
+      "path": "9641a1ed7963ce5ca734cff3e6ccea3dfa8bcb0b0a3ff78f65d32a080de2d71e/nerfstudio/images_8/frame_00118.png"
+    },
+    {
+      "type": "file",
+      "oid": "8978e69f10b9d04be028ef70b90a98657054fd93",
+      "size": 263973,
+      "lfs": {
+        "oid": "d8bbe5b9d85529aab705bdaa3dab65ae452f7a1d0daf7520cee7791c5678e7b4",
+        "size": 263973,
+        "pointerSize": 131
+      },
+      "xetHash": "cf84a709d3c7c5dce0252aa0cb0013b5272f75255f84cf0dd59a0458d5dbdcf5",
+      "path": "9641a1ed7963ce5ca734cff3e6ccea3dfa8bcb0b0a3ff78f65d32a080de2d71e/nerfstudio/images_8/frame_00119.png"
+    },
+    {
+      "type": "file",
+      "oid": "7cbad3b921e3cb5286966ed07d16919a2e7a0a04",
+      "size": 257649,
+      "lfs": {
+        "oid": "6ce0e96819d3182f7fbc4ddc274bc603b6ba4f04fa3dac457311644253352b9a",
+        "size": 257649,
+        "pointerSize": 131
+      },
+      "xetHash": "fbc02bf5cab5a5c192a55722d8f25e2783d0d7f02861c15daa4fc773d6ba0d2a",
+      "path": "9641a1ed7963ce5ca734cff3e6ccea3dfa8bcb0b0a3ff78f65d32a080de2d71e/nerfstudio/images_8/frame_00120.png"
+    },
+    {
+      "type": "file",
+      "oid": "c4bd133e236b13832822a09fac0e3aa0c178209c",
+      "size": 260008,
+      "lfs": {
+        "oid": "30dc71e52ec4f331c87f914e985f70b57e99c2f15a02d6ab0dc9444a07defa3e",
+        "size": 260008,
+        "pointerSize": 131
+      },
+      "xetHash": "e2935fa61cb625834c18723bd780ddcff86eaa2b6c021f49f72a8f4cddc71494",
+      "path": "9641a1ed7963ce5ca734cff3e6ccea3dfa8bcb0b0a3ff78f65d32a080de2d71e/nerfstudio/images_8/frame_00121.png"
+    },
+    {
+      "type": "file",
+      "oid": "bd9a06b04f764aada924b1a337f402d235866823",
+      "size": 267843,
+      "lfs": {
+        "oid": "a14025059c6775e7a69f17828bf8a5f95f7bc763693258e116c9c75f8051534d",
+        "size": 267843,
+        "pointerSize": 131
+      },
+      "xetHash": "26a79c6d4b4014b50db62d0215f5f0d5806d2cdc7130c9cfd0595be8c6bf159f",
+      "path": "9641a1ed7963ce5ca734cff3e6ccea3dfa8bcb0b0a3ff78f65d32a080de2d71e/nerfstudio/images_8/frame_00122.png"
+    },
+    {
+      "type": "file",
+      "oid": "d00e03f6b4289b63d2ad57e370435a1b0fc2b901",
+      "size": 269371,
+      "lfs": {
+        "oid": "a675cecb4c99a59d5acffccae607f441bd44d9fb3b09192a4370409089c277b6",
+        "size": 269371,
+        "pointerSize": 131
+      },
+      "xetHash": "294ba392f94ee397a7c6a13a3766cce9b63436178b70cc8e98050c29b5cdb37f",
+      "path": "9641a1ed7963ce5ca734cff3e6ccea3dfa8bcb0b0a3ff78f65d32a080de2d71e/nerfstudio/images_8/frame_00123.png"
+    },
+    {
+      "type": "file",
+      "oid": "b3254575328c384f4409d776fbea1393b02006ec",
+      "size": 271000,
+      "lfs": {
+        "oid": "7c1a28aacae31723bb47a4abe970e293faba1c3b44d1df8c95f910b3436059b3",
+        "size": 271000,
+        "pointerSize": 131
+      },
+      "xetHash": "36fb85148d068c5a2d547bf2b4bd1481cab7c12ea261d8453b59b5cc052d960b",
+      "path": "9641a1ed7963ce5ca734cff3e6ccea3dfa8bcb0b0a3ff78f65d32a080de2d71e/nerfstudio/images_8/frame_00124.png"
+    },
+    {
+      "type": "file",
+      "oid": "2b3fd730c2d565ee1ddd32da7dc7df8845b080ab",
+      "size": 272886,
+      "lfs": {
+        "oid": "e2ab19fb626ba4f8de246e2c5feb65e94281df972192d2fc1f60df48b6e2acc6",
+        "size": 272886,
+        "pointerSize": 131
+      },
+      "xetHash": "e1ebe07d57c1d5fb003f1c5909754e2d90e4d3406235031c1a2259601a96860e",
+      "path": "9641a1ed7963ce5ca734cff3e6ccea3dfa8bcb0b0a3ff78f65d32a080de2d71e/nerfstudio/images_8/frame_00125.png"
+    },
+    {
+      "type": "file",
+      "oid": "cdd120c478caad8dcaa04cecd69d710824829150",
+      "size": 273546,
+      "lfs": {
+        "oid": "4645a380e1db48a866e20bb6602f790eae45b9063b07c301c09fbdbe861b4073",
+        "size": 273546,
+        "pointerSize": 131
+      },
+      "xetHash": "98c480e23bb73d1010cd3b59f9e121bad8edf2a11c38ad1a2de417206c8b1e8b",
+      "path": "9641a1ed7963ce5ca734cff3e6ccea3dfa8bcb0b0a3ff78f65d32a080de2d71e/nerfstudio/images_8/frame_00126.png"
+    },
+    {
+      "type": "file",
+      "oid": "1f1a9dd888942327ad180f65ca2978276b0ffe7a",
+      "size": 273964,
+      "lfs": {
+        "oid": "1387c2cd17fd6d600866c3f68388fcac5688fd1fe33b6e5fdf904528dfb062a4",
+        "size": 273964,
+        "pointerSize": 131
+      },
+      "xetHash": "30c85c488e1d5665e652cedc70f708de469e6d88b52f93b904e93d3e990b1c57",
+      "path": "9641a1ed7963ce5ca734cff3e6ccea3dfa8bcb0b0a3ff78f65d32a080de2d71e/nerfstudio/images_8/frame_00127.png"
+    },
+    {
+      "type": "file",
+      "oid": "f819b2c8ce9da5f712885bcb8cd1717684b4d46a",
+      "size": 274526,
+      "lfs": {
+        "oid": "afa884aab54e25370ed6e3813dd8e88b5ec0d5123d40cd7b72d0f2b98e8f94a4",
+        "size": 274526,
+        "pointerSize": 131
+      },
+      "xetHash": "4b19dc5f4d1eb4a17853ed9489b5c7134dddc2f8a5485e856db843b140bc673b",
+      "path": "9641a1ed7963ce5ca734cff3e6ccea3dfa8bcb0b0a3ff78f65d32a080de2d71e/nerfstudio/images_8/frame_00128.png"
+    },
+    {
+      "type": "file",
+      "oid": "7cd2f84ea38657518d72f2737219a279aafb81b0",
+      "size": 276138,
+      "lfs": {
+        "oid": "afb637959b87b932e5804e351881f77da10f7802ed194819e4c454c3d60765d5",
+        "size": 276138,
+        "pointerSize": 131
+      },
+      "xetHash": "d2103adc0b3b1e05f0ad0ecb364477356e712eeb66df0ae1925552c5c485c1c3",
+      "path": "9641a1ed7963ce5ca734cff3e6ccea3dfa8bcb0b0a3ff78f65d32a080de2d71e/nerfstudio/images_8/frame_00129.png"
+    },
+    {
+      "type": "file",
+      "oid": "e4b559b350643c4ea0b4b6e617f4c11cb403c55e",
+      "size": 282307,
+      "lfs": {
+        "oid": "537800776de213c037401767c760eb3cb06b1beadee028fde5a60b2641ea30a2",
+        "size": 282307,
+        "pointerSize": 131
+      },
+      "xetHash": "620610d01341de3d590391148cb6ef26f35ede5f6523baf801d6add57da20fec",
+      "path": "9641a1ed7963ce5ca734cff3e6ccea3dfa8bcb0b0a3ff78f65d32a080de2d71e/nerfstudio/images_8/frame_00130.png"
+    },
+    {
+      "type": "file",
+      "oid": "22c24a5a4a732ec3805a47fdd5b26c47988d08ea",
+      "size": 288294,
+      "lfs": {
+        "oid": "c854af5bcaf9b1c53674ff1bc286872b98d1b46dbcb701e877cb6f484e7eb012",
+        "size": 288294,
+        "pointerSize": 131
+      },
+      "xetHash": "7ca6e5586e62f8f1137c40e795fbf1a6d067dc39ec92187f521a64707ca63ede",
+      "path": "9641a1ed7963ce5ca734cff3e6ccea3dfa8bcb0b0a3ff78f65d32a080de2d71e/nerfstudio/images_8/frame_00131.png"
+    },
+    {
+      "type": "file",
+      "oid": "4debd01526206f71a708974ff19efc1316408370",
+      "size": 289665,
+      "lfs": {
+        "oid": "fd675bb1af2761baaa1ee3ac4d3be46fa12719b3ed5ba84faa4b88a0dde5a4c6",
+        "size": 289665,
+        "pointerSize": 131
+      },
+      "xetHash": "84ffff44b172d817848be580068e7b0868a0214d98872786634e375b86506c53",
+      "path": "9641a1ed7963ce5ca734cff3e6ccea3dfa8bcb0b0a3ff78f65d32a080de2d71e/nerfstudio/images_8/frame_00132.png"
+    },
+    {
+      "type": "file",
+      "oid": "98424a869a4c06fe2686cc3c012ddf5274d1609a",
+      "size": 290483,
+      "lfs": {
+        "oid": "7ccc6721be629c6ad9a172b42218730cfc8aa5015cead5218b75db2f2178d88b",
+        "size": 290483,
+        "pointerSize": 131
+      },
+      "xetHash": "c661c685bc81e8a63915698927c75f27519c63a66bc4cae40150c795e7408777",
+      "path": "9641a1ed7963ce5ca734cff3e6ccea3dfa8bcb0b0a3ff78f65d32a080de2d71e/nerfstudio/images_8/frame_00133.png"
+    },
+    {
+      "type": "file",
+      "oid": "dfdce51a28cfdff1ca617ea4f8d0a99df21397d5",
+      "size": 290955,
+      "lfs": {
+        "oid": "74ac0654c268ab9af31daba75cfe7945e58ba49977e7e227426ed4ec71e3ed30",
+        "size": 290955,
+        "pointerSize": 131
+      },
+      "xetHash": "8e91b273a74e38ff2218305b85ce9ac9fa9e6025ba5da525c999ebf3e799562f",
+      "path": "9641a1ed7963ce5ca734cff3e6ccea3dfa8bcb0b0a3ff78f65d32a080de2d71e/nerfstudio/images_8/frame_00134.png"
+    },
+    {
+      "type": "file",
+      "oid": "a45e898def41c561bd98cd7a92f8e039a05602ac",
+      "size": 287062,
+      "lfs": {
+        "oid": "b5bbcb4cae9ae7878f414db455bfd2494bf681d5a44a170576635d53da92092f",
+        "size": 287062,
+        "pointerSize": 131
+      },
+      "xetHash": "209535d2f5a89f16dfef3965b64674f31edf7158214a0c47859e6a9eeb9f2d0b",
+      "path": "9641a1ed7963ce5ca734cff3e6ccea3dfa8bcb0b0a3ff78f65d32a080de2d71e/nerfstudio/images_8/frame_00135.png"
+    },
+    {
+      "type": "file",
+      "oid": "19a3014463a6f97ed34d7dbf65211c61374c452a",
+      "size": 279756,
+      "lfs": {
+        "oid": "cc7caaab123b2ed4baefb7d7907da929057bfd6b08d5894b292c7eec4ae555dd",
+        "size": 279756,
+        "pointerSize": 131
+      },
+      "xetHash": "c49fe0f1c4c8c8f15ee07d31628f28a21167be33ab9601ccb064743106747aa1",
+      "path": "9641a1ed7963ce5ca734cff3e6ccea3dfa8bcb0b0a3ff78f65d32a080de2d71e/nerfstudio/images_8/frame_00136.png"
+    },
+    {
+      "type": "file",
+      "oid": "28d5b279d2cff6963d53aaa7c7d9b775388ecc6a",
+      "size": 282389,
+      "lfs": {
+        "oid": "09ccf1282ce7f5456be0078c5c007a7127a393e70c63c6583578116465ec1808",
+        "size": 282389,
+        "pointerSize": 131
+      },
+      "xetHash": "136854a8fdbeb55a6ac9929ebb6eea088b022241aecc1c179c80d0a5da3d201d",
+      "path": "9641a1ed7963ce5ca734cff3e6ccea3dfa8bcb0b0a3ff78f65d32a080de2d71e/nerfstudio/images_8/frame_00137.png"
+    },
+    {
+      "type": "file",
+      "oid": "1e94fd955e6fd39b5e5fc2ff693d33671b684fcd",
+      "size": 282085,
+      "lfs": {
+        "oid": "df9ec30af3a9a506d6c910fb2f33a54e3ac8c3cf4a6e231e400d7b1102dcb4d3",
+        "size": 282085,
+        "pointerSize": 131
+      },
+      "xetHash": "d5c0adf69810d9ac3a0c2878fc75f43fee6a49e52ba86363cd70893f8855dad5",
+      "path": "9641a1ed7963ce5ca734cff3e6ccea3dfa8bcb0b0a3ff78f65d32a080de2d71e/nerfstudio/images_8/frame_00138.png"
+    },
+    {
+      "type": "file",
+      "oid": "a7fe67e912e114817469d3f1db9dea6862be8388",
+      "size": 284051,
+      "lfs": {
+        "oid": "73c93647e770cd897d241d8423fc9c8b8bb52bdf7d0b1e576f9ebf7bf4c20c8d",
+        "size": 284051,
+        "pointerSize": 131
+      },
+      "xetHash": "21013b9e8fbe329716a6ef2f159f52bee2eb46495b079b91261c25610850e564",
+      "path": "9641a1ed7963ce5ca734cff3e6ccea3dfa8bcb0b0a3ff78f65d32a080de2d71e/nerfstudio/images_8/frame_00139.png"
+    },
+    {
+      "type": "file",
+      "oid": "b937f8a6868d0152fae09e344a8d48075b009e6c",
+      "size": 284164,
+      "lfs": {
+        "oid": "b5df5892a46cf10c7291bc4e18fc337899d4ea30bd4a437170b5887032fdca66",
+        "size": 284164,
+        "pointerSize": 131
+      },
+      "xetHash": "8c4a46efca4c21c41e8abca423e1cd457b5c9696dbdfa227275caa1ea5f0fa20",
+      "path": "9641a1ed7963ce5ca734cff3e6ccea3dfa8bcb0b0a3ff78f65d32a080de2d71e/nerfstudio/images_8/frame_00140.png"
+    },
+    {
+      "type": "file",
+      "oid": "cab5490fcc863ff8af4b5c0c5b5c49eb37bacf50",
+      "size": 286731,
+      "lfs": {
+        "oid": "b04d56d95a5664d42599d114dae5d0223d5d8253242f8c8578a87d7489ac9c15",
+        "size": 286731,
+        "pointerSize": 131
+      },
+      "xetHash": "a7318d12dbdc4e2aa566eb34795859d8eeca6c999d0f216cd676ea8cc3795fcf",
+      "path": "9641a1ed7963ce5ca734cff3e6ccea3dfa8bcb0b0a3ff78f65d32a080de2d71e/nerfstudio/images_8/frame_00141.png"
+    },
+    {
+      "type": "file",
+      "oid": "b2506ad130409afb3cd1fe2402d7e5cafad6be25",
+      "size": 290030,
+      "lfs": {
+        "oid": "7666f4846b020b6c79f4a4cb0dd717b000c0a9cb99271c15f958cf761a60b51d",
+        "size": 290030,
+        "pointerSize": 131
+      },
+      "xetHash": "4e981cbec50a5b71347f3f654c5e2c7147f681b1c6789cb6b2538f609c72f4ed",
+      "path": "9641a1ed7963ce5ca734cff3e6ccea3dfa8bcb0b0a3ff78f65d32a080de2d71e/nerfstudio/images_8/frame_00142.png"
+    },
+    {
+      "type": "file",
+      "oid": "fdfd2d0e399fe8e908c30575abc2b1cbb3c89beb",
+      "size": 291119,
+      "lfs": {
+        "oid": "fceeec8e3967f2c8c69f74065b1d100861908d878698a5b6f85c58d69368c16f",
+        "size": 291119,
+        "pointerSize": 131
+      },
+      "xetHash": "9090450b08006cdc542f771ff758dc369f32866b21001abd275421ce77bbef6b",
+      "path": "9641a1ed7963ce5ca734cff3e6ccea3dfa8bcb0b0a3ff78f65d32a080de2d71e/nerfstudio/images_8/frame_00143.png"
+    },
+    {
+      "type": "file",
+      "oid": "ac927559e3799d6c488a8e1c80e0fa16a90a370b",
+      "size": 291615,
+      "lfs": {
+        "oid": "6c091a24fbd8c4b59f0bc5ae7df6f5692053c17344239223d326b7fa83f0833f",
+        "size": 291615,
+        "pointerSize": 131
+      },
+      "xetHash": "e35a5c4c0bcccc72b7c068dee083b39cd8c55e5013e9d900c2543a1f17ad7ff7",
+      "path": "9641a1ed7963ce5ca734cff3e6ccea3dfa8bcb0b0a3ff78f65d32a080de2d71e/nerfstudio/images_8/frame_00144.png"
+    },
+    {
+      "type": "file",
+      "oid": "04fa678ffafde3424475ea9f213a582f9030d7c1",
+      "size": 290740,
+      "lfs": {
+        "oid": "9ff3326f2b86aa4e9ec75d73c5b5d25f7073bce1f3ffe05722f40eb8c1e0135b",
+        "size": 290740,
+        "pointerSize": 131
+      },
+      "xetHash": "bc311b5146556b1786a5b6982215df48081427414fd505d4f535ba277c8e6a6a",
+      "path": "9641a1ed7963ce5ca734cff3e6ccea3dfa8bcb0b0a3ff78f65d32a080de2d71e/nerfstudio/images_8/frame_00145.png"
+    },
+    {
+      "type": "file",
+      "oid": "66ed0a570fe6871b3379d795ad6237059c1d7398",
+      "size": 290082,
+      "lfs": {
+        "oid": "ba1a812c2eba9e868d936ebbb68cff652bab318ed4d02752678c27ed8feb55e7",
+        "size": 290082,
+        "pointerSize": 131
+      },
+      "xetHash": "5c02cb90312be9f8ea2d3c50a228ba876aa1e2a7986517634c1f47c7b5185522",
+      "path": "9641a1ed7963ce5ca734cff3e6ccea3dfa8bcb0b0a3ff78f65d32a080de2d71e/nerfstudio/images_8/frame_00146.png"
+    },
+    {
+      "type": "file",
+      "oid": "c94963d28e669b4accb48b2916055daef58d1c1b",
+      "size": 289843,
+      "lfs": {
+        "oid": "ba3c46591b89e5b53f3910cd32c3fd4b055863896a2b5fc42c1fab3fb6f12efb",
+        "size": 289843,
+        "pointerSize": 131
+      },
+      "xetHash": "623c3d8c3f3448033977cf3de664254024be1cf1e324c587f8331baddd20d858",
+      "path": "9641a1ed7963ce5ca734cff3e6ccea3dfa8bcb0b0a3ff78f65d32a080de2d71e/nerfstudio/images_8/frame_00147.png"
+    },
+    {
+      "type": "file",
+      "oid": "ad5c07e5ff1b7bec273b685fa2adee7d96673e91",
+      "size": 294003,
+      "lfs": {
+        "oid": "69b9013e882bb9b11baf14f76dfd202110c730bb4fef72ac0e036fada482cfe9",
+        "size": 294003,
+        "pointerSize": 131
+      },
+      "xetHash": "31fa7dbcb6e5b7184575c8c33f7c9c22854668648595c1cb85eca9acd7e77a82",
+      "path": "9641a1ed7963ce5ca734cff3e6ccea3dfa8bcb0b0a3ff78f65d32a080de2d71e/nerfstudio/images_8/frame_00148.png"
+    },
+    {
+      "type": "file",
+      "oid": "e5b44f269034ff05b091412e043ffe589dbb2828",
+      "size": 291761,
+      "lfs": {
+        "oid": "7ff38d28094ed33d91c99a8a5476bd0a8980e5e1d6d38d1a092c093b50606d89",
+        "size": 291761,
+        "pointerSize": 131
+      },
+      "xetHash": "d50d784bf872e4f44c32bbabd9f461943a5c33ff679b26ab458924d9649b82f7",
+      "path": "9641a1ed7963ce5ca734cff3e6ccea3dfa8bcb0b0a3ff78f65d32a080de2d71e/nerfstudio/images_8/frame_00149.png"
+    },
+    {
+      "type": "file",
+      "oid": "304d4a9168d05fac205bb3ff0eed2542771855a1",
+      "size": 291619,
+      "lfs": {
+        "oid": "ce8f8bebf3a917e71e2a618634f63c01f1ed887282edca5e7d9f7c9ad586e629",
+        "size": 291619,
+        "pointerSize": 131
+      },
+      "xetHash": "a2f6495a1d5bd31ecc8bfc5781d7c9915a2f42a9373103c37ba7bdeb29b5e49b",
+      "path": "9641a1ed7963ce5ca734cff3e6ccea3dfa8bcb0b0a3ff78f65d32a080de2d71e/nerfstudio/images_8/frame_00150.png"
+    },
+    {
+      "type": "file",
+      "oid": "df5839272bedc1b0b592b98fe39915f7bf884d2b",
+      "size": 288757,
+      "lfs": {
+        "oid": "37fbc008b359ea949d750662c4ef28b2a21662c477b070572634252e35c308f9",
+        "size": 288757,
+        "pointerSize": 131
+      },
+      "xetHash": "db18df2000f21b5c30c22a906033bb3f90586f45f54c69fe49dcafafcede654f",
+      "path": "9641a1ed7963ce5ca734cff3e6ccea3dfa8bcb0b0a3ff78f65d32a080de2d71e/nerfstudio/images_8/frame_00151.png"
+    },
+    {
+      "type": "file",
+      "oid": "31b6398d62b5ee78c48fd6459523499ad76dd532",
+      "size": 288806,
+      "lfs": {
+        "oid": "4c2521d147ffec359df12d436d37b8949d9d3e3845abc978ba81b63c5f791f7f",
+        "size": 288806,
+        "pointerSize": 131
+      },
+      "xetHash": "d8195343b7ac5dd4813b042e3c1b673d08f3274bd154c0af5234683cfab4e289",
+      "path": "9641a1ed7963ce5ca734cff3e6ccea3dfa8bcb0b0a3ff78f65d32a080de2d71e/nerfstudio/images_8/frame_00152.png"
+    },
+    {
+      "type": "file",
+      "oid": "be4011ff7989a7be2c413f405995343cb58db4f0",
+      "size": 286455,
+      "lfs": {
+        "oid": "3fd3c93873a6d05ff2778967a860a1f7c44214553b2d8e9f1db8bffc1874cc18",
+        "size": 286455,
+        "pointerSize": 131
+      },
+      "xetHash": "65bc80d239bb0e5a553fe8b8ace0ba0ac830340cd5cc63cb12e56804b035675b",
+      "path": "9641a1ed7963ce5ca734cff3e6ccea3dfa8bcb0b0a3ff78f65d32a080de2d71e/nerfstudio/images_8/frame_00153.png"
+    },
+    {
+      "type": "file",
+      "oid": "9eb51d3c347e40dca589f17cf4dd347bdaee7cb1",
+      "size": 278352,
+      "lfs": {
+        "oid": "a06cc3cd2664f4f42897f08253fd50a8279d7b38fba70c36e247197c925b583f",
+        "size": 278352,
+        "pointerSize": 131
+      },
+      "xetHash": "0e77b8af753ca1ae54ceed424c7cca8a529932ff33adef28d4cacc74f2c46f44",
+      "path": "9641a1ed7963ce5ca734cff3e6ccea3dfa8bcb0b0a3ff78f65d32a080de2d71e/nerfstudio/images_8/frame_00154.png"
+    },
+    {
+      "type": "file",
+      "oid": "d4274d9b1b5d8c8d70baf2dadf143be8b501d3b0",
+      "size": 273227,
+      "lfs": {
+        "oid": "af8452619948bde3ed7bb11522f57d4af51123c899a74e9afcca54029763a9ec",
+        "size": 273227,
+        "pointerSize": 131
+      },
+      "xetHash": "9a543df25fe4eb95fa5befa7fd96958ac6c2b1e038bb344f3bd3d457e198dcd1",
+      "path": "9641a1ed7963ce5ca734cff3e6ccea3dfa8bcb0b0a3ff78f65d32a080de2d71e/nerfstudio/images_8/frame_00155.png"
+    },
+    {
+      "type": "file",
+      "oid": "103ef97fc4a49ae7927fccef95467051b1e12f06",
+      "size": 262800,
+      "lfs": {
+        "oid": "cf60cc73b5586830df18170374f075836666c07d62501bb6f35d175a592dfb20",
+        "size": 262800,
+        "pointerSize": 131
+      },
+      "xetHash": "92724dcdb6623dbc26b1db42de4f66a3c6e342924779cf10e7cb912a9ef068be",
+      "path": "9641a1ed7963ce5ca734cff3e6ccea3dfa8bcb0b0a3ff78f65d32a080de2d71e/nerfstudio/images_8/frame_00156.png"
+    },
+    {
+      "type": "file",
+      "oid": "42ac203ffb6fdc74962adea6d5a2b0de2378f7da",
+      "size": 258563,
+      "lfs": {
+        "oid": "80f0d35ae60150611849ab8e5e6f1dc83f4a58a5c8dc704a06640eac91745d06",
+        "size": 258563,
+        "pointerSize": 131
+      },
+      "xetHash": "e55b0fb2d1a0188773452009e671e5828d075cda715004d707bd156c7b80c880",
+      "path": "9641a1ed7963ce5ca734cff3e6ccea3dfa8bcb0b0a3ff78f65d32a080de2d71e/nerfstudio/images_8/frame_00157.png"
+    },
+    {
+      "type": "file",
+      "oid": "a26b303836a460ad6dfcce27ff89fe41f4ea9b00",
+      "size": 254586,
+      "lfs": {
+        "oid": "f31d1576da0b9d67bdff6bf60ddf701411d09443d08aed93a7a032adf5b69bed",
+        "size": 254586,
+        "pointerSize": 131
+      },
+      "xetHash": "8b0427373ef5ba183d44fe7303037ba0ee8200737c354eb182fafa31e4306737",
+      "path": "9641a1ed7963ce5ca734cff3e6ccea3dfa8bcb0b0a3ff78f65d32a080de2d71e/nerfstudio/images_8/frame_00158.png"
+    },
+    {
+      "type": "file",
+      "oid": "4451aa917a2b88c2c970637f161b2cb3bc85bf4e",
+      "size": 267301,
+      "lfs": {
+        "oid": "7c63d5389a59c30600bb559c2aabdae5a5d8ce3128766dd3c61139c0b5e0826f",
+        "size": 267301,
+        "pointerSize": 131
+      },
+      "xetHash": "5562effcca0133303f0b879c999151b1c5606938319d7a0ec49a309a59eee838",
+      "path": "9641a1ed7963ce5ca734cff3e6ccea3dfa8bcb0b0a3ff78f65d32a080de2d71e/nerfstudio/images_8/frame_00159.png"
+    },
+    {
+      "type": "file",
+      "oid": "bf77ce137ba48d3a3a30bc1c486e339a6517760e",
+      "size": 265123,
+      "lfs": {
+        "oid": "1a0c779122edb3e467cd5e60a1f5c5e42e62f1c973bc660ad2b9de4982917f88",
+        "size": 265123,
+        "pointerSize": 131
+      },
+      "xetHash": "94b916a99a7e0258be4bc1485b0930f33ba1e9ad81852c16df28ae74819a68ed",
+      "path": "9641a1ed7963ce5ca734cff3e6ccea3dfa8bcb0b0a3ff78f65d32a080de2d71e/nerfstudio/images_8/frame_00160.png"
+    },
+    {
+      "type": "file",
+      "oid": "c3c6b6d74a8441bf552ccbb90e5a7716f82ff05d",
+      "size": 267026,
+      "lfs": {
+        "oid": "b991b3390d29cf183a3efec6703a4731f012ab5c4ad5d3f365664fe64fa2ba5e",
+        "size": 267026,
+        "pointerSize": 131
+      },
+      "xetHash": "473271aab854569a3712ab0de57c2b10e30e91d921376e48fccb9a096a07a788",
+      "path": "9641a1ed7963ce5ca734cff3e6ccea3dfa8bcb0b0a3ff78f65d32a080de2d71e/nerfstudio/images_8/frame_00161.png"
+    },
+    {
+      "type": "file",
+      "oid": "f9fe1c97cb0971acda62f6c2c82ae8631d241c4f",
+      "size": 265710,
+      "lfs": {
+        "oid": "0f527c1f2dce3791f40a41d997eecf650f4a8446e0fd6b79a15ec8e6edaece7f",
+        "size": 265710,
+        "pointerSize": 131
+      },
+      "xetHash": "ddc2dcd9fc7c8dafae720a836d33427df4579d3a820269f8377edb9845dbf1aa",
+      "path": "9641a1ed7963ce5ca734cff3e6ccea3dfa8bcb0b0a3ff78f65d32a080de2d71e/nerfstudio/images_8/frame_00162.png"
+    },
+    {
+      "type": "file",
+      "oid": "6ef7d5c1f5772f07512ef01693278ae86631fd2b",
+      "size": 267494,
+      "lfs": {
+        "oid": "33034322f1d36451ac1253dc43fb67ddf8ef2ef519b1d3976469f44d0967eb1c",
+        "size": 267494,
+        "pointerSize": 131
+      },
+      "xetHash": "6af526ddc007002a099f30f8b6cfc8b3e947be3890ba5fab02cc96bc508181b8",
+      "path": "9641a1ed7963ce5ca734cff3e6ccea3dfa8bcb0b0a3ff78f65d32a080de2d71e/nerfstudio/images_8/frame_00163.png"
+    },
+    {
+      "type": "file",
+      "oid": "15198631559d0a99fac7dd619f0e81e9098ecb66",
+      "size": 266952,
+      "lfs": {
+        "oid": "6ef53f10355d5d1f3f8cd9fb4eb2088cc2623ad7a29ec39e7e1cd7c060923535",
+        "size": 266952,
+        "pointerSize": 131
+      },
+      "xetHash": "15cac531a29a3fe8a21a831c798a41e6b13ee5327eb84f61d15f6bdf07301431",
+      "path": "9641a1ed7963ce5ca734cff3e6ccea3dfa8bcb0b0a3ff78f65d32a080de2d71e/nerfstudio/images_8/frame_00164.png"
+    },
+    {
+      "type": "file",
+      "oid": "ffa8b3289482c709d976ce09b03cf2b48b8ee363",
+      "size": 267266,
+      "lfs": {
+        "oid": "0c0baf64beae46f7278c982ca617db60d2a3416c4bd868f5230e0c2c5e2da994",
+        "size": 267266,
+        "pointerSize": 131
+      },
+      "xetHash": "e72988f6bac649df234ea5d1eb6ceb6032493f144c55c44e5b506fc267720604",
+      "path": "9641a1ed7963ce5ca734cff3e6ccea3dfa8bcb0b0a3ff78f65d32a080de2d71e/nerfstudio/images_8/frame_00165.png"
+    },
+    {
+      "type": "file",
+      "oid": "7f89537d1c04f0b1d0244dabce313e9132834791",
+      "size": 265550,
+      "lfs": {
+        "oid": "5f3c5cdf0cc7a0c48f5590bb8a523582b8127af2510e218e20a631acbb34ed9d",
+        "size": 265550,
+        "pointerSize": 131
+      },
+      "xetHash": "d2b9899c826117eaa26cb6d2deb80bcd0c435019c2be84a6387a77317cfccdb4",
+      "path": "9641a1ed7963ce5ca734cff3e6ccea3dfa8bcb0b0a3ff78f65d32a080de2d71e/nerfstudio/images_8/frame_00166.png"
+    },
+    {
+      "type": "file",
+      "oid": "78c3fc9a75c1b13758c72cc858a3f007a74cc76a",
+      "size": 271498,
+      "lfs": {
+        "oid": "67d8a8fab27669e877ff6896d3fdfa4a7f31a2459ad23d1297ff9c5d097e97b3",
+        "size": 271498,
+        "pointerSize": 131
+      },
+      "xetHash": "658dec2d9e889bc5e4ee367a45a8d2dd8abd6ba39a078e90ce0786bed1941666",
+      "path": "9641a1ed7963ce5ca734cff3e6ccea3dfa8bcb0b0a3ff78f65d32a080de2d71e/nerfstudio/images_8/frame_00167.png"
+    },
+    {
+      "type": "file",
+      "oid": "5b7fc3df938238442d4cc518d7e26183669bb2c3",
+      "size": 271532,
+      "lfs": {
+        "oid": "3ae5e240fd9e901b31cebf5210dbf41d68ad8c9e7962709bdc37885bd7e658d9",
+        "size": 271532,
+        "pointerSize": 131
+      },
+      "xetHash": "ade019e3d7c400967d656fdf74888748b1160993aa7f53a13317ac50de915502",
+      "path": "9641a1ed7963ce5ca734cff3e6ccea3dfa8bcb0b0a3ff78f65d32a080de2d71e/nerfstudio/images_8/frame_00168.png"
+    },
+    {
+      "type": "file",
+      "oid": "b977f188ee582cb4abc62f79835466e6a328ff85",
+      "size": 272251,
+      "lfs": {
+        "oid": "b4066b951ab95ac752686d8bab2afc1534726e70489f2daacf7e957d2c391f95",
+        "size": 272251,
+        "pointerSize": 131
+      },
+      "xetHash": "c0bbe0a1fc8091b696fd808c2380daec3cee300fe171aadad6fd09b812761cbd",
+      "path": "9641a1ed7963ce5ca734cff3e6ccea3dfa8bcb0b0a3ff78f65d32a080de2d71e/nerfstudio/images_8/frame_00169.png"
+    },
+    {
+      "type": "file",
+      "oid": "491d8ced9f3f39859384eb5fbfccd041c9e7a4d3",
+      "size": 274590,
+      "lfs": {
+        "oid": "53480ba640101d47ed9cd9cc6b67ca6ea36dab7f3e836a6113beac2ba688cb3c",
+        "size": 274590,
+        "pointerSize": 131
+      },
+      "xetHash": "04ff76e7657c400cd85d721c1dc1192b76b4ee7b3dee56bc463ec8c37006db01",
+      "path": "9641a1ed7963ce5ca734cff3e6ccea3dfa8bcb0b0a3ff78f65d32a080de2d71e/nerfstudio/images_8/frame_00170.png"
+    },
+    {
+      "type": "file",
+      "oid": "8d38abccd083745c3ebf7749d83aee894cefe6b8",
+      "size": 277135,
+      "lfs": {
+        "oid": "32868193ed83c1d658b52f2337e7c0efc1f4ee72d085649dfc057c958fb66a01",
+        "size": 277135,
+        "pointerSize": 131
+      },
+      "xetHash": "4ba5595515504b621c9a8bebfe452a67a12a6127455522fdaae2e195bd537f2c",
+      "path": "9641a1ed7963ce5ca734cff3e6ccea3dfa8bcb0b0a3ff78f65d32a080de2d71e/nerfstudio/images_8/frame_00171.png"
+    },
+    {
+      "type": "file",
+      "oid": "c88216a050c423c351f60cb2f0b1cb8f50d54184",
+      "size": 279887,
+      "lfs": {
+        "oid": "d9f8a1fb49b811f1c118c828617252f165afd457e6622b97044f22c3a93b5ce9",
+        "size": 279887,
+        "pointerSize": 131
+      },
+      "xetHash": "aaa576882629467bee3cb22907b67ef97839c4cd6348c5a3feef0faad8593339",
+      "path": "9641a1ed7963ce5ca734cff3e6ccea3dfa8bcb0b0a3ff78f65d32a080de2d71e/nerfstudio/images_8/frame_00172.png"
+    },
+    {
+      "type": "file",
+      "oid": "94bcff48a382d56b1768fbf4a6bf616f76d7b733",
+      "size": 278762,
+      "lfs": {
+        "oid": "3555d11282762280bc072387be74e68067269abc9870d613e313625884f7a7c5",
+        "size": 278762,
+        "pointerSize": 131
+      },
+      "xetHash": "c05714c171d2886e9272ec2c72111f1c9299dac4a43e1d4e3fbfad5cd58a5448",
+      "path": "9641a1ed7963ce5ca734cff3e6ccea3dfa8bcb0b0a3ff78f65d32a080de2d71e/nerfstudio/images_8/frame_00173.png"
+    },
+    {
+      "type": "file",
+      "oid": "d3d3194da4251f26cb8d66aee8344a73f1c847d1",
+      "size": 278739,
+      "lfs": {
+        "oid": "af67fc4008213d8a409b18f127f340c8737e43242c7d3eff065ebd3a57f9d75c",
+        "size": 278739,
+        "pointerSize": 131
+      },
+      "xetHash": "f8af76c8fe7d9f0df562a3cfa250c259c624a7ed14a6eda1073242def0e47651",
+      "path": "9641a1ed7963ce5ca734cff3e6ccea3dfa8bcb0b0a3ff78f65d32a080de2d71e/nerfstudio/images_8/frame_00174.png"
+    },
+    {
+      "type": "file",
+      "oid": "cf5f0f7f306df55c31382aae0ae6da279eb11284",
+      "size": 275940,
+      "lfs": {
+        "oid": "96de02e6ca3cd5eecc85125f966c263c846bf417d7c0e2de1723e300e911445d",
+        "size": 275940,
+        "pointerSize": 131
+      },
+      "xetHash": "c58b8c2994fccfbdc18a8a9fe630f30181fd71e2c317dc9b31035938409a78de",
+      "path": "9641a1ed7963ce5ca734cff3e6ccea3dfa8bcb0b0a3ff78f65d32a080de2d71e/nerfstudio/images_8/frame_00175.png"
+    },
+    {
+      "type": "file",
+      "oid": "25027b9249d762f8b1a830331d83f813abc6acc8",
+      "size": 272438,
+      "lfs": {
+        "oid": "ac0373a0ca6e59d731c0b6ff30164c4f57d3b77419b090fda908bc85c2473264",
+        "size": 272438,
+        "pointerSize": 131
+      },
+      "xetHash": "8186a591e848c75e1a1947004e7ea41c7fb8940432a4c2ed3064cdda2ebce47a",
+      "path": "9641a1ed7963ce5ca734cff3e6ccea3dfa8bcb0b0a3ff78f65d32a080de2d71e/nerfstudio/images_8/frame_00176.png"
+    },
+    {
+      "type": "file",
+      "oid": "dbb1be901f82322ce3c310279c8e0748bf5d49b7",
+      "size": 266013,
+      "lfs": {
+        "oid": "83ec23e777a10078069d88a71fe554400ecf6e024f4bdcf4758b5c7b71bc9e25",
+        "size": 266013,
+        "pointerSize": 131
+      },
+      "xetHash": "b850773c44bd74262b866995bb769a2486ff6844bccdd53f4e5bbe60dca8dd51",
+      "path": "9641a1ed7963ce5ca734cff3e6ccea3dfa8bcb0b0a3ff78f65d32a080de2d71e/nerfstudio/images_8/frame_00177.png"
+    },
+    {
+      "type": "file",
+      "oid": "2a8cab58110e392a627ff55b35de1a4e1262c889",
+      "size": 266497,
+      "lfs": {
+        "oid": "5ef6024eced8d94db02724720bb1c833e473fac7d11d25cd9b4cd7567563fa4d",
+        "size": 266497,
+        "pointerSize": 131
+      },
+      "xetHash": "07daaf7a16dd6708f8ef23fab2edbe7115f57bc58f18eeef1a249c8359d29b85",
+      "path": "9641a1ed7963ce5ca734cff3e6ccea3dfa8bcb0b0a3ff78f65d32a080de2d71e/nerfstudio/images_8/frame_00178.png"
+    },
+    {
+      "type": "file",
+      "oid": "d24291066d84e552e6fc08341ea6b237c9572fe4",
+      "size": 265806,
+      "lfs": {
+        "oid": "52323172adba9d84dda4c226531e173700ff20b4af2c5facb765e2b9bb98fc2f",
+        "size": 265806,
+        "pointerSize": 131
+      },
+      "xetHash": "a87d27703008538569c40395688b45eddceb1293ad7878f81a586909d2092a71",
+      "path": "9641a1ed7963ce5ca734cff3e6ccea3dfa8bcb0b0a3ff78f65d32a080de2d71e/nerfstudio/images_8/frame_00179.png"
+    },
+    {
+      "type": "file",
+      "oid": "b5497a561085b4a8b9a57873e0d6ef9ce2efe4fb",
+      "size": 266324,
+      "lfs": {
+        "oid": "6cc82189dec4b1408d9a7c1a41e015d2c4be2caf8fdf00d7ce1a08ad74fffb18",
+        "size": 266324,
+        "pointerSize": 131
+      },
+      "xetHash": "34f42978d42e3b7ccb4b0f2eafacc684917535fd5c5e02cace57577202c4e77e",
+      "path": "9641a1ed7963ce5ca734cff3e6ccea3dfa8bcb0b0a3ff78f65d32a080de2d71e/nerfstudio/images_8/frame_00180.png"
+    },
+    {
+      "type": "file",
+      "oid": "6929ecd5ebb5b131510b2483304d2a59804d73a2",
+      "size": 263737,
+      "lfs": {
+        "oid": "6e4d8407fdb400af219669175b0781110e7c37970fb50b796d14954ef465b3cc",
+        "size": 263737,
+        "pointerSize": 131
+      },
+      "xetHash": "3efb5e0e7e8104b4b243d4f3e1e9c48df1385cbab1caa48aa6fb92ebef88f60b",
+      "path": "9641a1ed7963ce5ca734cff3e6ccea3dfa8bcb0b0a3ff78f65d32a080de2d71e/nerfstudio/images_8/frame_00181.png"
+    },
+    {
+      "type": "file",
+      "oid": "ff39e1bb5418420acd723684f35f26906de71437",
+      "size": 266177,
+      "lfs": {
+        "oid": "b6a67ba751ee16785cc2fa4fc59cd902fa91d704ea45fa85a18b63fc65d7080d",
+        "size": 266177,
+        "pointerSize": 131
+      },
+      "xetHash": "3a786ed38cfc5a1df2f1f38fd96f1fa76e692ab5784212586f6dac5ca899635c",
+      "path": "9641a1ed7963ce5ca734cff3e6ccea3dfa8bcb0b0a3ff78f65d32a080de2d71e/nerfstudio/images_8/frame_00182.png"
+    },
+    {
+      "type": "file",
+      "oid": "99d592e589c2b49f3ab209789523a9794e45be30",
+      "size": 266199,
+      "lfs": {
+        "oid": "d3626f7119ca4d0e2f29115dc866a37ab28b27cea4495c302e73988c86b0bf98",
+        "size": 266199,
+        "pointerSize": 131
+      },
+      "xetHash": "b4317eee9ba7b7a1a25650c62e04ec05ac7d2ff09bce1861c9c0b69d73d6e609",
+      "path": "9641a1ed7963ce5ca734cff3e6ccea3dfa8bcb0b0a3ff78f65d32a080de2d71e/nerfstudio/images_8/frame_00183.png"
+    },
+    {
+      "type": "file",
+      "oid": "7b93f18357ae634bd2618d63865b6b2bec5fc19a",
+      "size": 261663,
+      "lfs": {
+        "oid": "2a94da542a697cbeabd6ab5b0ec4c2382057c12921cbe0e34ce1f92ea0638779",
+        "size": 261663,
+        "pointerSize": 131
+      },
+      "xetHash": "ba1f3e34086a8063a4497e5343953ee26cb63d27fc91954a19db117e1e0ba707",
+      "path": "9641a1ed7963ce5ca734cff3e6ccea3dfa8bcb0b0a3ff78f65d32a080de2d71e/nerfstudio/images_8/frame_00184.png"
+    },
+    {
+      "type": "file",
+      "oid": "4c52c2659ab0af24ad60083d1b065ed00251bccd",
+      "size": 257799,
+      "lfs": {
+        "oid": "990ad5b02d134109b83fa79ef42f9504f3027f7b9830e29802f3c6c6b3ca9467",
+        "size": 257799,
+        "pointerSize": 131
+      },
+      "xetHash": "e9f1c6c266bd207c8776b22849fa7c506785655c3c22b08a618b16e8c4b1fbf4",
+      "path": "9641a1ed7963ce5ca734cff3e6ccea3dfa8bcb0b0a3ff78f65d32a080de2d71e/nerfstudio/images_8/frame_00185.png"
+    },
+    {
+      "type": "file",
+      "oid": "1e9804c4396ab2a473474519e3b85109a8fa974b",
+      "size": 253903,
+      "lfs": {
+        "oid": "204490d206da6dea2de717f16eeeb3d017f53def6b181d649b5de185f0c08903",
+        "size": 253903,
+        "pointerSize": 131
+      },
+      "xetHash": "45bd31c26713684722164fcbadbdd57dcaf2670e0d766f408fbdd7728771efd2",
+      "path": "9641a1ed7963ce5ca734cff3e6ccea3dfa8bcb0b0a3ff78f65d32a080de2d71e/nerfstudio/images_8/frame_00186.png"
+    },
+    {
+      "type": "file",
+      "oid": "5a9a792225e0ce53622200a25b171be6f744a46f",
+      "size": 250197,
+      "lfs": {
+        "oid": "76b4361145c6dde71d30508ff0ce85be85a8446ca6216765f2d7679160558b4a",
+        "size": 250197,
+        "pointerSize": 131
+      },
+      "xetHash": "7ff1c0ff93590c74056e1cac43ee66379b58adc16100c645dc8d65da572e0ba8",
+      "path": "9641a1ed7963ce5ca734cff3e6ccea3dfa8bcb0b0a3ff78f65d32a080de2d71e/nerfstudio/images_8/frame_00187.png"
+    },
+    {
+      "type": "file",
+      "oid": "594593a58b51f9235fde2a61cf45c885798c3411",
+      "size": 248921,
+      "lfs": {
+        "oid": "f24419d6289815a141b7afa6f7bf7ce2f6bc56bdb43b0474a1b493d63c8cdb8f",
+        "size": 248921,
+        "pointerSize": 131
+      },
+      "xetHash": "a1e5ef1d308ecf642746100d0c0c4c5e75f23a312f68e00c3440111295156280",
+      "path": "9641a1ed7963ce5ca734cff3e6ccea3dfa8bcb0b0a3ff78f65d32a080de2d71e/nerfstudio/images_8/frame_00188.png"
+    },
+    {
+      "type": "file",
+      "oid": "d8240c66387eb67b7bc4b49edeb530651144d172",
+      "size": 247587,
+      "lfs": {
+        "oid": "8efa67ed5878c45ca6735fdbc016eeb01b3745ca31ebaad25b74abeb04ee4c98",
+        "size": 247587,
+        "pointerSize": 131
+      },
+      "xetHash": "2d85123f4029bd3522f6797cb2b62a54bb58aa2cea3f9ac351c4899770575fe8",
+      "path": "9641a1ed7963ce5ca734cff3e6ccea3dfa8bcb0b0a3ff78f65d32a080de2d71e/nerfstudio/images_8/frame_00189.png"
+    },
+    {
+      "type": "file",
+      "oid": "57b162eb07274443167374f4922c4d6e2f3d7a3a",
+      "size": 246902,
+      "lfs": {
+        "oid": "483fa84f9996df3b615a51c850c13f7afc7307d1a24ab3e6b0dfd44dd39c9400",
+        "size": 246902,
+        "pointerSize": 131
+      },
+      "xetHash": "a4be8e1ff3ca2a260131b9e4dbfa191524c9b1f12e3ee9525ec6c823a3f46d41",
+      "path": "9641a1ed7963ce5ca734cff3e6ccea3dfa8bcb0b0a3ff78f65d32a080de2d71e/nerfstudio/images_8/frame_00190.png"
+    },
+    {
+      "type": "file",
+      "oid": "3bbbe2e4315c6e9fe9c166f717e1f36d6398ab5d",
+      "size": 250183,
+      "lfs": {
+        "oid": "d187985f1d071b14a35d9464468d8e92f649bf6dc14b87c492fdccd99eefcc4f",
+        "size": 250183,
+        "pointerSize": 131
+      },
+      "xetHash": "b4e73e6b35c8e6f96cf9e3cb1031beca95444ed7a4625e3daafcea1e97287f36",
+      "path": "9641a1ed7963ce5ca734cff3e6ccea3dfa8bcb0b0a3ff78f65d32a080de2d71e/nerfstudio/images_8/frame_00191.png"
+    },
+    {
+      "type": "file",
+      "oid": "7343033657f27357b7f893a6ef8c8d5dee46815f",
+      "size": 245929,
+      "lfs": {
+        "oid": "f5e5e9a61ea9d5aef3dd48430ae700b59310550e447218374804315ed0264f37",
+        "size": 245929,
+        "pointerSize": 131
+      },
+      "xetHash": "f42321736c88a15d474d045903b57c6cd24b39f97743033a373aaf3249ab3811",
+      "path": "9641a1ed7963ce5ca734cff3e6ccea3dfa8bcb0b0a3ff78f65d32a080de2d71e/nerfstudio/images_8/frame_00192.png"
+    },
+    {
+      "type": "file",
+      "oid": "d7f5be381c8d6fe1a724bf1aef8f918d3f877ae6",
+      "size": 249272,
+      "lfs": {
+        "oid": "ab88495c1f60b9b8efcfeb927837f266a16a5592b9e4b5ab8ee84aa9dabcbed4",
+        "size": 249272,
+        "pointerSize": 131
+      },
+      "xetHash": "b2ce40f9eff87976f21aa9b1d61a0cc8c2b3f309daba1b68f0c14cec9c8be770",
+      "path": "9641a1ed7963ce5ca734cff3e6ccea3dfa8bcb0b0a3ff78f65d32a080de2d71e/nerfstudio/images_8/frame_00193.png"
+    },
+    {
+      "type": "file",
+      "oid": "84e53c35e4052aefd577ac9d406ecb869622ec25",
+      "size": 243595,
+      "lfs": {
+        "oid": "83066d8b06cbd4d818bba7fc46fd2c79bb18404433577eb5927d3d9d45b05ecb",
+        "size": 243595,
+        "pointerSize": 131
+      },
+      "xetHash": "45dcdafba96f56c532b981394ee4cf6dadf00874aed2bc4e1812bfa90941a81f",
+      "path": "9641a1ed7963ce5ca734cff3e6ccea3dfa8bcb0b0a3ff78f65d32a080de2d71e/nerfstudio/images_8/frame_00194.png"
+    },
+    {
+      "type": "file",
+      "oid": "1e8d3ed60b60c7faeac0095fd768c1a500b6c78c",
+      "size": 263671,
+      "lfs": {
+        "oid": "351fdf6599477a07799562abe5745eefc499be8354b75e0b790fdce361b67bb0",
+        "size": 263671,
+        "pointerSize": 131
+      },
+      "xetHash": "f6bca913347695448e7d65f08f0ad53b179e502c1bac8b830ea2d53b7f2bd441",
+      "path": "9641a1ed7963ce5ca734cff3e6ccea3dfa8bcb0b0a3ff78f65d32a080de2d71e/nerfstudio/images_8/frame_00195.png"
+    },
+    {
+      "type": "file",
+      "oid": "14b87a3171efab9c6d7dc552ab84fa0ee60d33a1",
+      "size": 247553,
+      "lfs": {
+        "oid": "f3e67a16aae978ba6eeaa3a6861dce214a051fd7757417232be10bcdcad5ec0b",
+        "size": 247553,
+        "pointerSize": 131
+      },
+      "xetHash": "c7e8ddb14c7b8af7fe1f34d0ba5cf07507cf2fdcb1790474d0828af860a96217",
+      "path": "9641a1ed7963ce5ca734cff3e6ccea3dfa8bcb0b0a3ff78f65d32a080de2d71e/nerfstudio/images_8/frame_00196.png"
+    },
+    {
+      "type": "file",
+      "oid": "87b258b1dd825dbc1cb945d42312ea3a68c1ea0e",
+      "size": 240093,
+      "lfs": {
+        "oid": "c641cb7da81e1207860ea45d8368a9c50424f6a137cd81c07742b525beef1b6d",
+        "size": 240093,
+        "pointerSize": 131
+      },
+      "xetHash": "25165629b5f2581f3e3eb54af1031349dff920bb574698a208cd1be6095200fd",
+      "path": "9641a1ed7963ce5ca734cff3e6ccea3dfa8bcb0b0a3ff78f65d32a080de2d71e/nerfstudio/images_8/frame_00197.png"
+    },
+    {
+      "type": "file",
+      "oid": "32a4fb3cdfa26ac7a5c999e79cd83af0fb4c15a0",
+      "size": 238562,
+      "lfs": {
+        "oid": "cbcf7d0c69c96aaba05ba73fd96af1aa4bafcfab440eac7d777bbb8940377dad",
+        "size": 238562,
+        "pointerSize": 131
+      },
+      "xetHash": "e003afccffe0d55a70bdb7f3f8d76add634eb0920b2d30c4547f89508239bf6b",
+      "path": "9641a1ed7963ce5ca734cff3e6ccea3dfa8bcb0b0a3ff78f65d32a080de2d71e/nerfstudio/images_8/frame_00198.png"
+    },
+    {
+      "type": "file",
+      "oid": "e4d2ec36302eb8e05bad727c575ab99263036f39",
+      "size": 238121,
+      "lfs": {
+        "oid": "80502dd3eddea695e2c9024ac469c85ca187e6e02d04f7189d1c02f9bd837558",
+        "size": 238121,
+        "pointerSize": 131
+      },
+      "xetHash": "6b89b8c963d4862912fddf02865537877dddc06d4c593cd43d7806319242316c",
+      "path": "9641a1ed7963ce5ca734cff3e6ccea3dfa8bcb0b0a3ff78f65d32a080de2d71e/nerfstudio/images_8/frame_00199.png"
+    },
+    {
+      "type": "file",
+      "oid": "7c3a7c13c5a8b7b205d63305d08c2e372468145c",
+      "size": 237581,
+      "lfs": {
+        "oid": "5c1c4bb3f4cad39613bdb671a51b898a333bee1d6a7c145a110563a35463de2f",
+        "size": 237581,
+        "pointerSize": 131
+      },
+      "xetHash": "e5e2a93e82db870d5902c6115073a11785eea7da9a02f69b44d9dbaaba25f9e7",
+      "path": "9641a1ed7963ce5ca734cff3e6ccea3dfa8bcb0b0a3ff78f65d32a080de2d71e/nerfstudio/images_8/frame_00200.png"
+    },
+    {
+      "type": "file",
+      "oid": "93669636ab3809904daa058a4c2e5308ed24b088",
+      "size": 237623,
+      "lfs": {
+        "oid": "e47170331a1ff8655c0f9d916beaa35db4e9732ca8111f04371b4e6aa0272614",
+        "size": 237623,
+        "pointerSize": 131
+      },
+      "xetHash": "6b042bd6e2f99f3cb763ee3e97c2f980240f86379b3e76a38c0711138c7994af",
+      "path": "9641a1ed7963ce5ca734cff3e6ccea3dfa8bcb0b0a3ff78f65d32a080de2d71e/nerfstudio/images_8/frame_00201.png"
+    },
+    {
+      "type": "file",
+      "oid": "6d75bf0c9f19d24b0917b63e25d036baddcdf023",
+      "size": 237052,
+      "lfs": {
+        "oid": "de7bdcdb0cd92589eae628c120a5deefe4a49107636363c6b86659ec5694b83f",
+        "size": 237052,
+        "pointerSize": 131
+      },
+      "xetHash": "e7dabbcacc63ccb37a978e2737fbe617c59ff602122612bdcd8824807031f5a0",
+      "path": "9641a1ed7963ce5ca734cff3e6ccea3dfa8bcb0b0a3ff78f65d32a080de2d71e/nerfstudio/images_8/frame_00202.png"
+    },
+    {
+      "type": "file",
+      "oid": "3c42af6919d731c9ff56e089e712e3a290b21a88",
+      "size": 239642,
+      "lfs": {
+        "oid": "7982cbb2b3e1cbcfff2f74f19d7dde63013d3e5a589519ea338de3abca72802f",
+        "size": 239642,
+        "pointerSize": 131
+      },
+      "xetHash": "0110102e953a42e119d57e7f2de2529be6e3f939c73278454114ed3f05373c55",
+      "path": "9641a1ed7963ce5ca734cff3e6ccea3dfa8bcb0b0a3ff78f65d32a080de2d71e/nerfstudio/images_8/frame_00203.png"
+    },
+    {
+      "type": "file",
+      "oid": "56cb90ff7b69545435ba3283ed9e4e2165dcdbcd",
+      "size": 242081,
+      "lfs": {
+        "oid": "577ba149a063ed203849f66e8556d730d2de5249e99ee6f879f5ffba1905fd95",
+        "size": 242081,
+        "pointerSize": 131
+      },
+      "xetHash": "0db40e997bca5ae6feea8ba81a0e73b055b70a1f0e06745f596b40681c39c075",
+      "path": "9641a1ed7963ce5ca734cff3e6ccea3dfa8bcb0b0a3ff78f65d32a080de2d71e/nerfstudio/images_8/frame_00204.png"
+    },
+    {
+      "type": "file",
+      "oid": "36f0d6389341a85e2e4f53876b69969e1c7eb9bd",
+      "size": 245274,
+      "lfs": {
+        "oid": "a4ef0346575ff5646e019820a1ca8e962a2b8e11822717e6cbf15f4ab417e9d1",
+        "size": 245274,
+        "pointerSize": 131
+      },
+      "xetHash": "7b9af1629a505cb5e0c6849aae6d0eb2fdb9a709aa08276fdace68624d591c2c",
+      "path": "9641a1ed7963ce5ca734cff3e6ccea3dfa8bcb0b0a3ff78f65d32a080de2d71e/nerfstudio/images_8/frame_00205.png"
+    },
+    {
+      "type": "file",
+      "oid": "a87d5c6402d39786387041512c740218ccd20c5d",
+      "size": 246596,
+      "lfs": {
+        "oid": "3688ea49a823d66343bdce5c3c7c9cc877d022e056fccfcc5d51ae6e5a55f713",
+        "size": 246596,
+        "pointerSize": 131
+      },
+      "xetHash": "0135b214d0b625f359c9afd44419a08ab81a2287b08ef932c0d960c54f82417d",
+      "path": "9641a1ed7963ce5ca734cff3e6ccea3dfa8bcb0b0a3ff78f65d32a080de2d71e/nerfstudio/images_8/frame_00206.png"
+    },
+    {
+      "type": "file",
+      "oid": "276ccbd1aea43ee960639062a74259bd54e37f72",
+      "size": 246468,
+      "lfs": {
+        "oid": "91b7685c25cee102b45523270c84d3c2087f1c11a442a2c847b48906f1499bb6",
+        "size": 246468,
+        "pointerSize": 131
+      },
+      "xetHash": "1f2c5a737e20268e65674bfe25352b05ce3d4e4b4566733a25da7fa2188069b2",
+      "path": "9641a1ed7963ce5ca734cff3e6ccea3dfa8bcb0b0a3ff78f65d32a080de2d71e/nerfstudio/images_8/frame_00207.png"
+    },
+    {
+      "type": "file",
+      "oid": "a26125b5ad4a4f7d65c1db8b38a6bdc9086d49d4",
+      "size": 246064,
+      "lfs": {
+        "oid": "135de8a83cb8fd5f41368cf9a966c17c5e96f794cc4fdc903488b74061c787f7",
+        "size": 246064,
+        "pointerSize": 131
+      },
+      "xetHash": "8309634f06777ff2b9b7aa7e0677fa5728a67b43547c65d6e451b3e9653308cf",
+      "path": "9641a1ed7963ce5ca734cff3e6ccea3dfa8bcb0b0a3ff78f65d32a080de2d71e/nerfstudio/images_8/frame_00208.png"
+    },
+    {
+      "type": "file",
+      "oid": "dfa75994a4a458544ba8052f677adf71bc8e1f81",
+      "size": 246749,
+      "lfs": {
+        "oid": "632e70ffcd002b36b0cdbbc7756ff6be752035bb3741c44b2bd24b45c5cd63a0",
+        "size": 246749,
+        "pointerSize": 131
+      },
+      "xetHash": "9ebbb13233c5aa4e61495bddd8051b9d6e38b6f3b29e6452e24a5a6cb9383494",
+      "path": "9641a1ed7963ce5ca734cff3e6ccea3dfa8bcb0b0a3ff78f65d32a080de2d71e/nerfstudio/images_8/frame_00209.png"
+    },
+    {
+      "type": "file",
+      "oid": "7b2f905e1f92ca9c3ce8b9feafd5912355b20a8b",
+      "size": 248203,
+      "lfs": {
+        "oid": "bbb037772bb2766e26561a2d9dc79136ef269769f95c8f0c9dbeb56699709c83",
+        "size": 248203,
+        "pointerSize": 131
+      },
+      "xetHash": "67aab54ccc749d370b84b43ecb2390c219c9b946156b4278e2f26aecef53134f",
+      "path": "9641a1ed7963ce5ca734cff3e6ccea3dfa8bcb0b0a3ff78f65d32a080de2d71e/nerfstudio/images_8/frame_00210.png"
+    },
+    {
+      "type": "file",
+      "oid": "30f6726dc53a125c9c8d33995cb41e8225fc7b73",
+      "size": 246315,
+      "lfs": {
+        "oid": "14c2be2482082cf982e6498d55c4abc927713882a87045e38e818852a81510f4",
+        "size": 246315,
+        "pointerSize": 131
+      },
+      "xetHash": "53436c7f7a210826ae05f1f6a91e0c776fd30a76ad3a2080fe7b257967d7c40b",
+      "path": "9641a1ed7963ce5ca734cff3e6ccea3dfa8bcb0b0a3ff78f65d32a080de2d71e/nerfstudio/images_8/frame_00211.png"
+    },
+    {
+      "type": "file",
+      "oid": "d631d65ba1472d1aa9f62d89030d7ac939ca5c1c",
+      "size": 248917,
+      "lfs": {
+        "oid": "e95d80e75c72e5b59fadc3ed38c99e152abab1683d46a818172e0ac022ad375e",
+        "size": 248917,
+        "pointerSize": 131
+      },
+      "xetHash": "8af1bfc9fb630ce07f9509bba622940c7c2a803e1a05b126914bd61a2c491cea",
+      "path": "9641a1ed7963ce5ca734cff3e6ccea3dfa8bcb0b0a3ff78f65d32a080de2d71e/nerfstudio/images_8/frame_00212.png"
+    },
+    {
+      "type": "file",
+      "oid": "7e826cbffb1bad5d3a8cfe9dd8c5ffa40563eff2",
+      "size": 250748,
+      "lfs": {
+        "oid": "913f92067543f7273fb28644c485ce5cf2f8ce22863f099eb0e538c13ba2ab22",
+        "size": 250748,
+        "pointerSize": 131
+      },
+      "xetHash": "8bfedbecf98d67c8f4a67a2be688823e948296f1c2edc814f745555d1d6fd226",
+      "path": "9641a1ed7963ce5ca734cff3e6ccea3dfa8bcb0b0a3ff78f65d32a080de2d71e/nerfstudio/images_8/frame_00213.png"
+    },
+    {
+      "type": "file",
+      "oid": "861cc9f40a64f94eb439dac16281010dc348da95",
+      "size": 249207,
+      "lfs": {
+        "oid": "9a2340398139073efd2eed9eed0551a14e12ffa0e02553d1b17b20de60b650ce",
+        "size": 249207,
+        "pointerSize": 131
+      },
+      "xetHash": "ac20d2e7d8afc7f74eb75cb4bc07f39b31bc8d58ae15973f123200359a09cc5d",
+      "path": "9641a1ed7963ce5ca734cff3e6ccea3dfa8bcb0b0a3ff78f65d32a080de2d71e/nerfstudio/images_8/frame_00214.png"
+    },
+    {
+      "type": "file",
+      "oid": "ebf49757461738201455af63071bc4c37cb05eef",
+      "size": 251628,
+      "lfs": {
+        "oid": "0cc8fdc59862dc697a07f2db748f33b7145ad143906c2d8ab2350b247f33f393",
+        "size": 251628,
+        "pointerSize": 131
+      },
+      "xetHash": "7f7f7feabdd0b2b8c79a204cc5b80e07b8f8d94ebf653827ee582b575a3d4171",
+      "path": "9641a1ed7963ce5ca734cff3e6ccea3dfa8bcb0b0a3ff78f65d32a080de2d71e/nerfstudio/images_8/frame_00215.png"
+    },
+    {
+      "type": "file",
+      "oid": "19837f993d4ac4b4ef14980bbff168508e7d3407",
+      "size": 254565,
+      "lfs": {
+        "oid": "bd0e976119df720f50b8307f84e96600bc7f5c895d03a9a4d5339850aa2691d5",
+        "size": 254565,
+        "pointerSize": 131
+      },
+      "xetHash": "658668376072474f75bdb96f338a39a9618d8b579e73ee7ff292142bd2db465b",
+      "path": "9641a1ed7963ce5ca734cff3e6ccea3dfa8bcb0b0a3ff78f65d32a080de2d71e/nerfstudio/images_8/frame_00216.png"
+    },
+    {
+      "type": "file",
+      "oid": "baab0b9e8da3265d9f09269014682ef85cce5d9a",
+      "size": 258696,
+      "lfs": {
+        "oid": "dd47e45e0f08cf7de0c04f798bda017124e71781f3ce3e8d8d825df3e2019a31",
+        "size": 258696,
+        "pointerSize": 131
+      },
+      "xetHash": "7eafb4888b428a5ded7a33ff409c5d07703f70cd54363fda710afd8507b10b50",
+      "path": "9641a1ed7963ce5ca734cff3e6ccea3dfa8bcb0b0a3ff78f65d32a080de2d71e/nerfstudio/images_8/frame_00217.png"
+    },
+    {
+      "type": "file",
+      "oid": "cb71980bce169a8e35b62603a2645095493ffdd4",
+      "size": 260451,
+      "lfs": {
+        "oid": "880454b9571f7d9ad3e7a944ba68494a8ec1f0e9e2adc135775a6b71d8eccd91",
+        "size": 260451,
+        "pointerSize": 131
+      },
+      "xetHash": "38013e6b86310a4604d66c7d3330b5c44d01694a4e85fcecdb5aae4d508587ba",
+      "path": "9641a1ed7963ce5ca734cff3e6ccea3dfa8bcb0b0a3ff78f65d32a080de2d71e/nerfstudio/images_8/frame_00218.png"
+    },
+    {
+      "type": "file",
+      "oid": "c6b16ea306fe5622955ba9ef5aa96e7ab449d54e",
+      "size": 259902,
+      "lfs": {
+        "oid": "34ab1f3f4a248668cd89e9f1704420789ec7c223bb705d76c3b8057ae3e7da2b",
+        "size": 259902,
+        "pointerSize": 131
+      },
+      "xetHash": "b08128273db271c93c5540e3c54a73fcd76d850c682fde7811aafcafcfe54a65",
+      "path": "9641a1ed7963ce5ca734cff3e6ccea3dfa8bcb0b0a3ff78f65d32a080de2d71e/nerfstudio/images_8/frame_00219.png"
+    },
+    {
+      "type": "file",
+      "oid": "839236c5ef679f2c22b2016db553c9582b098370",
+      "size": 262312,
+      "lfs": {
+        "oid": "6ef9d5dec2a289ed2645be521d1bfb9e313fa9ff8df233d26c5e33ffa44d8825",
+        "size": 262312,
+        "pointerSize": 131
+      },
+      "xetHash": "7d5b0d418cf8720ee73c1b607d36fdc6184c5b33481ff49b0d6fe0c514993617",
+      "path": "9641a1ed7963ce5ca734cff3e6ccea3dfa8bcb0b0a3ff78f65d32a080de2d71e/nerfstudio/images_8/frame_00220.png"
+    },
+    {
+      "type": "file",
+      "oid": "cdca3c756f38d7a48403e5b0a8b353add77431cb",
+      "size": 263063,
+      "lfs": {
+        "oid": "0c1b8d8bb6b001dfa371d6061e1e278959b26a99c4aa30141324d71894968d0b",
+        "size": 263063,
+        "pointerSize": 131
+      },
+      "xetHash": "a7097dfdad36c21ba3cef61b02215185e3e6c94877dd1246847ef0bf91698d9e",
+      "path": "9641a1ed7963ce5ca734cff3e6ccea3dfa8bcb0b0a3ff78f65d32a080de2d71e/nerfstudio/images_8/frame_00221.png"
+    },
+    {
+      "type": "file",
+      "oid": "c362940a606e82a52a05f22b77258eb07a7e3478",
+      "size": 255707,
+      "lfs": {
+        "oid": "f790b8752e0fb99009ddc9e0419670d37ad17f790ff28c6c09bb1f8c845b3d27",
+        "size": 255707,
+        "pointerSize": 131
+      },
+      "xetHash": "92d20e7880a506c3bdd7ea8b067608df1504d43a9f6db55be45f209cb9c9b378",
+      "path": "9641a1ed7963ce5ca734cff3e6ccea3dfa8bcb0b0a3ff78f65d32a080de2d71e/nerfstudio/images_8/frame_00222.png"
+    },
+    {
+      "type": "file",
+      "oid": "593f12a50053819ce11034702e32e90a0c75513b",
+      "size": 256224,
+      "lfs": {
+        "oid": "18c99d6c4c91ee9e7a667a70a90f75bcc22a9fe6dafa6f49116fb67a75ddaf05",
+        "size": 256224,
+        "pointerSize": 131
+      },
+      "xetHash": "ff663d60afb617eb31c70e104347081e2a2b08f35e5ec27e6aa676c051f132e1",
+      "path": "9641a1ed7963ce5ca734cff3e6ccea3dfa8bcb0b0a3ff78f65d32a080de2d71e/nerfstudio/images_8/frame_00223.png"
+    },
+    {
+      "type": "file",
+      "oid": "486ddca9d9f58753615b00ddeda66ab50d49e57d",
+      "size": 254680,
+      "lfs": {
+        "oid": "c74f02b4a2e2325164d63c53168ce216b79f71e128fc7217f49f92e248f19814",
+        "size": 254680,
+        "pointerSize": 131
+      },
+      "xetHash": "a1489a7c9cabaf86dc899bce1f976a0ba1d88f3403dccbe988414ed4df5f1607",
+      "path": "9641a1ed7963ce5ca734cff3e6ccea3dfa8bcb0b0a3ff78f65d32a080de2d71e/nerfstudio/images_8/frame_00224.png"
+    },
+    {
+      "type": "file",
+      "oid": "1453b82cec49cd8e7b1499f723d3ff68bd9d4686",
+      "size": 256604,
+      "lfs": {
+        "oid": "2539216ded528d817e139b2b20a825d21fd87547fa84899eed9a8d95a31c3bb6",
+        "size": 256604,
+        "pointerSize": 131
+      },
+      "xetHash": "c4b425c18cf9746a00ce7def1d31b98c83bf3c3dc3bca58720051579c06e906f",
+      "path": "9641a1ed7963ce5ca734cff3e6ccea3dfa8bcb0b0a3ff78f65d32a080de2d71e/nerfstudio/images_8/frame_00225.png"
+    },
+    {
+      "type": "file",
+      "oid": "cba5cf30cde6825b16c6178149e69ab42db7498e",
+      "size": 260612,
+      "lfs": {
+        "oid": "fea6708548d063036f64dc31bc2c26a00ea33d9d439a7471b86f88cd7c081e33",
+        "size": 260612,
+        "pointerSize": 131
+      },
+      "xetHash": "3b78465c1592fd6e0aaf6069935e94f171af8284f9d0274b411c802ccc1f4548",
+      "path": "9641a1ed7963ce5ca734cff3e6ccea3dfa8bcb0b0a3ff78f65d32a080de2d71e/nerfstudio/images_8/frame_00226.png"
+    },
+    {
+      "type": "file",
+      "oid": "4d94e9d617c5dc9f3babbc260570417176bff8de",
+      "size": 262826,
+      "lfs": {
+        "oid": "018a3bec24774814117d462155604f47be9047b4619376512501003f3e5ac710",
+        "size": 262826,
+        "pointerSize": 131
+      },
+      "xetHash": "867c888963550abb48722639028d340cd89c6b0d2b5d886b677de1ad65cd995f",
+      "path": "9641a1ed7963ce5ca734cff3e6ccea3dfa8bcb0b0a3ff78f65d32a080de2d71e/nerfstudio/images_8/frame_00227.png"
+    },
+    {
+      "type": "file",
+      "oid": "76c36b9894cb18c727a02669a839712939afe588",
+      "size": 261817,
+      "lfs": {
+        "oid": "95835b7ed78c5147e02c1d524db1eab54b804fc3e67696104671f9c019e74893",
+        "size": 261817,
+        "pointerSize": 131
+      },
+      "xetHash": "ab9e3f71c832f14ea1ac5473d6910537091359e0172d0d4ed5f91a46de744c3a",
+      "path": "9641a1ed7963ce5ca734cff3e6ccea3dfa8bcb0b0a3ff78f65d32a080de2d71e/nerfstudio/images_8/frame_00228.png"
+    },
+    {
+      "type": "file",
+      "oid": "496ed824f9f11a223d4d51062536fb5284799456",
+      "size": 264162,
+      "lfs": {
+        "oid": "7ce8422dee0f65fb880b9f2600bcd9490844021498f282f41146a1b436b9c3e5",
+        "size": 264162,
+        "pointerSize": 131
+      },
+      "xetHash": "df28c92fd435ab6b3ad6df8d6e8cdf1682b7e076b7b5cfc461a5cfeb419bff90",
+      "path": "9641a1ed7963ce5ca734cff3e6ccea3dfa8bcb0b0a3ff78f65d32a080de2d71e/nerfstudio/images_8/frame_00229.png"
+    },
+    {
+      "type": "file",
+      "oid": "acd1c0dfe9d0cef4b4783edf35b772cb2b81cbe4",
+      "size": 265177,
+      "lfs": {
+        "oid": "3163b780f371dbb2727aad64292dddcdcff715d8abb15cbb17fe609f9c6172cb",
+        "size": 265177,
+        "pointerSize": 131
+      },
+      "xetHash": "a37f1fa41511507ce0ec3639f6f023e7e5eaac70f7fc89391677ec4b7e4e7674",
+      "path": "9641a1ed7963ce5ca734cff3e6ccea3dfa8bcb0b0a3ff78f65d32a080de2d71e/nerfstudio/images_8/frame_00230.png"
+    },
+    {
+      "type": "file",
+      "oid": "d7c1c75dfe110b5c91fcc0bf6212a259d46fa90d",
+      "size": 268703,
+      "lfs": {
+        "oid": "da1c4e90f09964d49b44ca93871df671884a0d2ea86184d5f9ae5d6b3ce7401d",
+        "size": 268703,
+        "pointerSize": 131
+      },
+      "xetHash": "acad18a54327ee21b3652b35e21283147fd2839eac0bf82279d9710f95b22b72",
+      "path": "9641a1ed7963ce5ca734cff3e6ccea3dfa8bcb0b0a3ff78f65d32a080de2d71e/nerfstudio/images_8/frame_00231.png"
+    },
+    {
+      "type": "file",
+      "oid": "aa25bc2591fd87739de5be773129370825ea14da",
+      "size": 266488,
+      "lfs": {
+        "oid": "64096a67d4db7f0c394bf9c69d28a1f0e3fc11f3f466c2496fbe6917d7f27183",
+        "size": 266488,
+        "pointerSize": 131
+      },
+      "xetHash": "b33f7ba363c47c9f628f7db43bdf221e3caa78e430b73f7aedbec2a2e0d8513b",
+      "path": "9641a1ed7963ce5ca734cff3e6ccea3dfa8bcb0b0a3ff78f65d32a080de2d71e/nerfstudio/images_8/frame_00232.png"
+    },
+    {
+      "type": "file",
+      "oid": "d0a0e366cf02ba0d260e53f603405294939198e4",
+      "size": 267187,
+      "lfs": {
+        "oid": "08ab14b3ef6623f9e75df6b1acd3e249270fa1508414e6d0b050df9beae257ed",
+        "size": 267187,
+        "pointerSize": 131
+      },
+      "xetHash": "4d2974032d928750d8a4776748af9f27aec8aa7b872c70a7d532ed3acd96bda9",
+      "path": "9641a1ed7963ce5ca734cff3e6ccea3dfa8bcb0b0a3ff78f65d32a080de2d71e/nerfstudio/images_8/frame_00233.png"
+    },
+    {
+      "type": "file",
+      "oid": "24d6d1c8e0aee18bc79da3b17029683d94ab4cde",
+      "size": 270397,
+      "lfs": {
+        "oid": "6985ddbdf24d4873109377f573631a452cd4a5031eb706fd9e070a9a20f79857",
+        "size": 270397,
+        "pointerSize": 131
+      },
+      "xetHash": "937b3ce14506c6febd81336cbd5cfc6da6617c06dde40f4ad0849406744321ae",
+      "path": "9641a1ed7963ce5ca734cff3e6ccea3dfa8bcb0b0a3ff78f65d32a080de2d71e/nerfstudio/images_8/frame_00234.png"
+    },
+    {
+      "type": "file",
+      "oid": "e539fc9408dae9da3777ea65f87fe8fe1856adbc",
+      "size": 273340,
+      "lfs": {
+        "oid": "bc5b5742693a9060b38d2a3daf7e0786ed86a7a7d90c2218e7761164036e2446",
+        "size": 273340,
+        "pointerSize": 131
+      },
+      "xetHash": "cf228d79fb4260208acfb9ac76c3580730c843ba3694d67557917f70e238e89c",
+      "path": "9641a1ed7963ce5ca734cff3e6ccea3dfa8bcb0b0a3ff78f65d32a080de2d71e/nerfstudio/images_8/frame_00235.png"
+    },
+    {
+      "type": "file",
+      "oid": "cb1263a6de02624474cb436ab090e1cfd4c9a86e",
+      "size": 273325,
+      "lfs": {
+        "oid": "44d3870de0f23858cde3c6f50816da75d18916539e2426619d4d4a29d109923f",
+        "size": 273325,
+        "pointerSize": 131
+      },
+      "xetHash": "1c8c62266c29f6e68061490e2bf32e4530724190a1c3cac3e8ef4cb505d9c999",
+      "path": "9641a1ed7963ce5ca734cff3e6ccea3dfa8bcb0b0a3ff78f65d32a080de2d71e/nerfstudio/images_8/frame_00236.png"
+    },
+    {
+      "type": "file",
+      "oid": "13d7e1390fd0508581f40927ae84628ad40d6e7a",
+      "size": 268517,
+      "lfs": {
+        "oid": "6ede626ef385a856a163ab670c032b499fd5e330ed0929c841a420b184097100",
+        "size": 268517,
+        "pointerSize": 131
+      },
+      "xetHash": "d797cc2738dc6fe090c1f9e237882e7c974a52bee6c588697667fef1bf798f3c",
+      "path": "9641a1ed7963ce5ca734cff3e6ccea3dfa8bcb0b0a3ff78f65d32a080de2d71e/nerfstudio/images_8/frame_00237.png"
+    },
+    {
+      "type": "file",
+      "oid": "8f584ad969fe677ca300577e8aa7faf54f493846",
+      "size": 268829,
+      "lfs": {
+        "oid": "d5d151660411ac944bfe772127608a135dd5d755de08397566ce220553cc101e",
+        "size": 268829,
+        "pointerSize": 131
+      },
+      "xetHash": "94a9b488f68536dc66ea3cf8a6bec10a270391f1bf2fe24027a4b9558b71d27c",
+      "path": "9641a1ed7963ce5ca734cff3e6ccea3dfa8bcb0b0a3ff78f65d32a080de2d71e/nerfstudio/images_8/frame_00238.png"
+    },
+    {
+      "type": "file",
+      "oid": "e47d316eb13d342be4bb053a00fb27695cfd88b6",
+      "size": 270991,
+      "lfs": {
+        "oid": "1aa13f2ffc47f4f3462e225a1ea4c342166cbfddef4378bb3a9f33454d6286bb",
+        "size": 270991,
+        "pointerSize": 131
+      },
+      "xetHash": "8b1849194d4b2aaa80c2e133c6c4a3bc68212ec4bf5a941ddde36ce86a6776f4",
+      "path": "9641a1ed7963ce5ca734cff3e6ccea3dfa8bcb0b0a3ff78f65d32a080de2d71e/nerfstudio/images_8/frame_00239.png"
+    },
+    {
+      "type": "file",
+      "oid": "b8ca197e5a070c4aa612ce7e1cbdf317a7fc2e65",
+      "size": 269496,
+      "lfs": {
+        "oid": "1d2b0b38429a0f7277890b46e6bd48426f912b97c8c030bb5cf7fd6c8641a33a",
+        "size": 269496,
+        "pointerSize": 131
+      },
+      "xetHash": "45bd85aca50990ba02b7a7b11be92f2efbd0b489b8d6106c9b7d020548947d66",
+      "path": "9641a1ed7963ce5ca734cff3e6ccea3dfa8bcb0b0a3ff78f65d32a080de2d71e/nerfstudio/images_8/frame_00240.png"
+    },
+    {
+      "type": "file",
+      "oid": "48c8de5b590a537995e02815b2ee6172c616e2a9",
+      "size": 268275,
+      "lfs": {
+        "oid": "265789e1f56542802bd379af7eceead63664fadd366a0b57c07e8f9f499d84ef",
+        "size": 268275,
+        "pointerSize": 131
+      },
+      "xetHash": "50459f4567c4c77ba2f60121d8e3d833e460570115f4d04014e0f70b20ee52b9",
+      "path": "9641a1ed7963ce5ca734cff3e6ccea3dfa8bcb0b0a3ff78f65d32a080de2d71e/nerfstudio/images_8/frame_00241.png"
+    },
+    {
+      "type": "file",
+      "oid": "d96f6bc4e501b10c3150df65cc730e15767002b8",
+      "size": 268224,
+      "lfs": {
+        "oid": "044c9a14b2a8f9fdb96924e3946e79e44576714da34cc6b3dab7e9548ffa44a8",
+        "size": 268224,
+        "pointerSize": 131
+      },
+      "xetHash": "96a9baae031a244c9ab40aa94cd07edea42a76ccc0a010d2f242808446bfb14c",
+      "path": "9641a1ed7963ce5ca734cff3e6ccea3dfa8bcb0b0a3ff78f65d32a080de2d71e/nerfstudio/images_8/frame_00242.png"
+    },
+    {
+      "type": "file",
+      "oid": "0c37c83c6ad3631968a8ea33d2e48da2f9f19def",
+      "size": 270578,
+      "lfs": {
+        "oid": "7d78c719bc4c2b85d0004e07efd12ed289769cf9c46cc00a131219a02bf91ccd",
+        "size": 270578,
+        "pointerSize": 131
+      },
+      "xetHash": "5a348ad2259f7c91f060e83c1743522a4c3684b8a7b5dc15128847280f4a4cf0",
+      "path": "9641a1ed7963ce5ca734cff3e6ccea3dfa8bcb0b0a3ff78f65d32a080de2d71e/nerfstudio/images_8/frame_00243.png"
+    },
+    {
+      "type": "file",
+      "oid": "ec6b822914f8f6030df9ef4a939da2f167ec2568",
+      "size": 269120,
+      "lfs": {
+        "oid": "535241e7a4489af6be81a13c2c2042ae192749b3ae992b43ea1fd7ed5423da2d",
+        "size": 269120,
+        "pointerSize": 131
+      },
+      "xetHash": "bf2accfb726cb79d4450c9875735afaf9e51f96e84bccd183624ed73c867043e",
+      "path": "9641a1ed7963ce5ca734cff3e6ccea3dfa8bcb0b0a3ff78f65d32a080de2d71e/nerfstudio/images_8/frame_00244.png"
+    },
+    {
+      "type": "file",
+      "oid": "3277d970c5af7144c7f07b78eddd28e80baf94f9",
+      "size": 268552,
+      "lfs": {
+        "oid": "e84514b058b0b74a2846eb588fc2b6c72eba1b9daa346d5870901471f44035d2",
+        "size": 268552,
+        "pointerSize": 131
+      },
+      "xetHash": "53076f5b33cc928a22dc2c5114773a8a429fa030a08a88f055521de1ce4010ae",
+      "path": "9641a1ed7963ce5ca734cff3e6ccea3dfa8bcb0b0a3ff78f65d32a080de2d71e/nerfstudio/images_8/frame_00245.png"
+    },
+    {
+      "type": "file",
+      "oid": "5f270a4816a38b2ecdee230c6b1e0a15a867deac",
+      "size": 268762,
+      "lfs": {
+        "oid": "cb50dec03bffd8f720082ba0dd81d38a82c46c43e122cbc152a239c1fcf2014c",
+        "size": 268762,
+        "pointerSize": 131
+      },
+      "xetHash": "f4f8bcdf6867028d9cb90ff5f6e87c94c13694124819bc43d9e4e7fd24f79674",
+      "path": "9641a1ed7963ce5ca734cff3e6ccea3dfa8bcb0b0a3ff78f65d32a080de2d71e/nerfstudio/images_8/frame_00246.png"
+    },
+    {
+      "type": "file",
+      "oid": "ce3a4a2f0064d1b5ac38fe77856078c679d923fb",
+      "size": 270211,
+      "lfs": {
+        "oid": "099c94ae82f765b27d6550abb9d0ef09f8793f0212f7a1c739baaa0a5d7f7225",
+        "size": 270211,
+        "pointerSize": 131
+      },
+      "xetHash": "98f39f27577588c1f25cddb0e8903f1add77585e582b36448c454df5b8bc2296",
+      "path": "9641a1ed7963ce5ca734cff3e6ccea3dfa8bcb0b0a3ff78f65d32a080de2d71e/nerfstudio/images_8/frame_00247.png"
+    },
+    {
+      "type": "file",
+      "oid": "895f2f898e3803dd86cf73ac28a2af3ed4e4ae93",
+      "size": 267235,
+      "lfs": {
+        "oid": "79a5af5ef0894c8290f6bc7f8c242552ae6be290b9cdb552d00bfab449f8fae7",
+        "size": 267235,
+        "pointerSize": 131
+      },
+      "xetHash": "2d3ca7958f893e05543131e04ef6944c25b5cbb93ab4f7829c9328083231f7cb",
+      "path": "9641a1ed7963ce5ca734cff3e6ccea3dfa8bcb0b0a3ff78f65d32a080de2d71e/nerfstudio/images_8/frame_00248.png"
+    },
+    {
+      "type": "file",
+      "oid": "58a90abeb07f2b8adab5f0a8198623c201a2fe43",
+      "size": 269462,
+      "lfs": {
+        "oid": "6bfc84f55f5519932cab64d6036bbccec12c8f5c7b215a5c9de9f7e419c7d69f",
+        "size": 269462,
+        "pointerSize": 131
+      },
+      "xetHash": "19184f6d13539ae80d2e5be409b3a140748dd67e054174a3fca63926c4ea0ecf",
+      "path": "9641a1ed7963ce5ca734cff3e6ccea3dfa8bcb0b0a3ff78f65d32a080de2d71e/nerfstudio/images_8/frame_00249.png"
+    },
+    {
+      "type": "file",
+      "oid": "35949d6a036f81d161fc68e20a5a25697ebec08d",
+      "size": 266994,
+      "lfs": {
+        "oid": "9a67671ea80be9084108a41f5cf1ef7a62a8817f221da6fdd707b8d21bb0029c",
+        "size": 266994,
+        "pointerSize": 131
+      },
+      "xetHash": "fdc6411d0937b56aa70d56bd2e22037862ed46c19243754cc61e0cf5dff07c6a",
+      "path": "9641a1ed7963ce5ca734cff3e6ccea3dfa8bcb0b0a3ff78f65d32a080de2d71e/nerfstudio/images_8/frame_00250.png"
+    },
+    {
+      "type": "file",
+      "oid": "d51891353d079c87b4714208e4334918f7b0a922",
+      "size": 268919,
+      "lfs": {
+        "oid": "d9ecf58ef68acd69304e4a45a9e9c0f929bb24e2767996bef3f04b1bcc06e72e",
+        "size": 268919,
+        "pointerSize": 131
+      },
+      "xetHash": "fcb79a51369b03f4a3752e22f66e4703d7d884c5dc3a9b74659df44d859243e5",
+      "path": "9641a1ed7963ce5ca734cff3e6ccea3dfa8bcb0b0a3ff78f65d32a080de2d71e/nerfstudio/images_8/frame_00251.png"
+    },
+    {
+      "type": "file",
+      "oid": "df325740128801fdf89e0dd3fd636d8da4f1492e",
+      "size": 263638,
+      "lfs": {
+        "oid": "9bfc2be38d0e4af1605c2cee707df4d17775b7aa49cc8268c60fac5227277084",
+        "size": 263638,
+        "pointerSize": 131
+      },
+      "xetHash": "d1e61840aa52d673403b436b8485f459c747746668e68e04c6a8f5ccbe47b5db",
+      "path": "9641a1ed7963ce5ca734cff3e6ccea3dfa8bcb0b0a3ff78f65d32a080de2d71e/nerfstudio/images_8/frame_00252.png"
+    },
+    {
+      "type": "file",
+      "oid": "e7072eb6845c9b1a8f32ca3cfeb31bdc4dd7c15b",
+      "size": 261278,
+      "lfs": {
+        "oid": "3a5069f207fd8f6d9dd2920862982b4172b010f8c73e244a98250314b3155d28",
+        "size": 261278,
+        "pointerSize": 131
+      },
+      "xetHash": "98d0627f8394e98be93523b155c18632960c9f70c6abbdfd4b601e74907583d6",
+      "path": "9641a1ed7963ce5ca734cff3e6ccea3dfa8bcb0b0a3ff78f65d32a080de2d71e/nerfstudio/images_8/frame_00253.png"
+    },
+    {
+      "type": "file",
+      "oid": "b72e5b2f520130bb5a5dbd901a4c739204d7b5f2",
+      "size": 258539,
+      "lfs": {
+        "oid": "52f736240736cc4793630f935bfa88c54104835515e28aa5f23ea9c835121969",
+        "size": 258539,
+        "pointerSize": 131
+      },
+      "xetHash": "4e79f936219aa40dd094b9969f148a73294ad0fccf547c2077a80c37848930b0",
+      "path": "9641a1ed7963ce5ca734cff3e6ccea3dfa8bcb0b0a3ff78f65d32a080de2d71e/nerfstudio/images_8/frame_00254.png"
+    },
+    {
+      "type": "file",
+      "oid": "4a679ba121fa301b25eb25a850956f9d9c2010c2",
+      "size": 256159,
+      "lfs": {
+        "oid": "850a27f464f2c5fd4e5a06fd9f7424f96fffbb15bd52c5424db65948647cb7f8",
+        "size": 256159,
+        "pointerSize": 131
+      },
+      "xetHash": "4dcf9a17a7902c82c604413af2c3e90aac53f9857ebb4e7cc4ec483713d7f70e",
+      "path": "9641a1ed7963ce5ca734cff3e6ccea3dfa8bcb0b0a3ff78f65d32a080de2d71e/nerfstudio/images_8/frame_00255.png"
+    },
+    {
+      "type": "file",
+      "oid": "407a65430468d38eec4ca95a61e2f984789b562c",
+      "size": 250893,
+      "lfs": {
+        "oid": "cdce9c3627978e0b514aba6ea0d39730bb386f6212bf265e1f4a20f95fb4481e",
+        "size": 250893,
+        "pointerSize": 131
+      },
+      "xetHash": "92d56400a273c695ab7b0d6c2756473fac08334eb672374d58ea541d9eb38a1a",
+      "path": "9641a1ed7963ce5ca734cff3e6ccea3dfa8bcb0b0a3ff78f65d32a080de2d71e/nerfstudio/images_8/frame_00256.png"
+    },
+    {
+      "type": "file",
+      "oid": "2c622322013474817976857f9c002d01ae5c8451",
+      "size": 251332,
+      "lfs": {
+        "oid": "3a00c2093c34eddd896b9b6fdca588c237d84f03c2f204018fafd817aab46df2",
+        "size": 251332,
+        "pointerSize": 131
+      },
+      "xetHash": "509e758aa216cbe7d7e534c3a37c013cd4b52db91f8d2ae947067f0d6d79568a",
+      "path": "9641a1ed7963ce5ca734cff3e6ccea3dfa8bcb0b0a3ff78f65d32a080de2d71e/nerfstudio/images_8/frame_00257.png"
+    },
+    {
+      "type": "file",
+      "oid": "ee6efd1f729876204d4def99cb48e9fc046509af",
+      "size": 254240,
+      "lfs": {
+        "oid": "428f0cc26e0bb0e4bc170770bbf6d03cedc04bfa27c8f0e9bea6b39ad1f2c5e1",
+        "size": 254240,
+        "pointerSize": 131
+      },
+      "xetHash": "f5b64b8c3a3157b13ad25244c48645ccfdee7b76e0ee18d8d4ed972b07985369",
+      "path": "9641a1ed7963ce5ca734cff3e6ccea3dfa8bcb0b0a3ff78f65d32a080de2d71e/nerfstudio/images_8/frame_00258.png"
+    },
+    {
+      "type": "file",
+      "oid": "3a3d59bc7ca43b7be2d8087d3dbc1f62af6c241e",
+      "size": 255770,
+      "lfs": {
+        "oid": "9c282705105e97d864530377bf6398254527d388b45306ec2d721d2302d5f53f",
+        "size": 255770,
+        "pointerSize": 131
+      },
+      "xetHash": "793459b56a9a41625d2e79483199b30a38e8ad9dff8cd5333cb88c44aab95c41",
+      "path": "9641a1ed7963ce5ca734cff3e6ccea3dfa8bcb0b0a3ff78f65d32a080de2d71e/nerfstudio/images_8/frame_00259.png"
+    },
+    {
+      "type": "file",
+      "oid": "9f3c9d4ead4e8a3fe9296c5732dd715e09909f98",
+      "size": 251856,
+      "lfs": {
+        "oid": "547226f194d2601d65bdca14fadbd38a473e5194a6823a33f09e4bbdfe19b668",
+        "size": 251856,
+        "pointerSize": 131
+      },
+      "xetHash": "c5cc29fad03b8b695f48bd1e4ebfd3e04293f29f833e62dda6fb1da04d222df7",
+      "path": "9641a1ed7963ce5ca734cff3e6ccea3dfa8bcb0b0a3ff78f65d32a080de2d71e/nerfstudio/images_8/frame_00260.png"
+    },
+    {
+      "type": "file",
+      "oid": "d034655d99f87724530920f57e9b18bc73b8eae3",
+      "size": 252473,
+      "lfs": {
+        "oid": "09398d787bec0295629596f91b4fbdd70b979cdb753103ab0c187e984464f382",
+        "size": 252473,
+        "pointerSize": 131
+      },
+      "xetHash": "9f83dbce6fb93dd217f6548fdfe34a4273c95f21cbab2267ba8a903eb66c8dd8",
+      "path": "9641a1ed7963ce5ca734cff3e6ccea3dfa8bcb0b0a3ff78f65d32a080de2d71e/nerfstudio/images_8/frame_00261.png"
+    },
+    {
+      "type": "file",
+      "oid": "10aa72da67403d8ccf2f47c4e73d99eecfa6ff19",
+      "size": 253884,
+      "lfs": {
+        "oid": "31561092e36052d3dd9e21a722ab0c11988c41701bb91febb37184f0793f7dbc",
+        "size": 253884,
+        "pointerSize": 131
+      },
+      "xetHash": "3aee95925efd3ee6d768c992c9cfb30e1143a9f8a6daebe2288f0fd93f57959b",
+      "path": "9641a1ed7963ce5ca734cff3e6ccea3dfa8bcb0b0a3ff78f65d32a080de2d71e/nerfstudio/images_8/frame_00262.png"
+    },
+    {
+      "type": "file",
+      "oid": "9dbe7535de50ca1ae7f7005de5324ab601692044",
+      "size": 249033,
+      "lfs": {
+        "oid": "15f54818440b1972bd85a576951c04b6617097a702bad668900c67e032d41c12",
+        "size": 249033,
+        "pointerSize": 131
+      },
+      "xetHash": "38b02b033e83440e58e9212bb3fc98c9ac4ecf42e2329d5cf6f170fe86158c12",
+      "path": "9641a1ed7963ce5ca734cff3e6ccea3dfa8bcb0b0a3ff78f65d32a080de2d71e/nerfstudio/images_8/frame_00263.png"
+    },
+    {
+      "type": "file",
+      "oid": "3fc43742c372fff8b50d6c07c76d79125e5b3bff",
+      "size": 255263,
+      "lfs": {
+        "oid": "f95c6611f24180fb502ee5712a91a55f7c65d7090d897cd2dd5a6a174e3d22ec",
+        "size": 255263,
+        "pointerSize": 131
+      },
+      "xetHash": "f9cac4a6cc9470ff0ec04f631acc14c0c9bb1d8d1e51c004c1f5e2b36ca4c7f5",
+      "path": "9641a1ed7963ce5ca734cff3e6ccea3dfa8bcb0b0a3ff78f65d32a080de2d71e/nerfstudio/images_8/frame_00264.png"
+    },
+    {
+      "type": "file",
+      "oid": "ee3416d145d9722a3228090e3fe9b1e077d4ba68",
+      "size": 252292,
+      "lfs": {
+        "oid": "8ede346f122cee4ba6c7e6784d0dd838b67c98f4355b992c104ed8c3a3100e66",
+        "size": 252292,
+        "pointerSize": 131
+      },
+      "xetHash": "a27f28588a35c9b48e20f019ccb4a5da663694fcbbed12bf2997653d3492532b",
+      "path": "9641a1ed7963ce5ca734cff3e6ccea3dfa8bcb0b0a3ff78f65d32a080de2d71e/nerfstudio/images_8/frame_00265.png"
+    },
+    {
+      "type": "file",
+      "oid": "ca8a32f680818b3e4855ade4b967347bd5c6b6ae",
+      "size": 252004,
+      "lfs": {
+        "oid": "b22c26338995cbd184d187ee2a090ceac6f3de7c55779f62815f293c789d89a5",
+        "size": 252004,
+        "pointerSize": 131
+      },
+      "xetHash": "b20845806cdf40bdfc73c47ef0b91a5d03eb2773bd41cc068e43106c9375bab0",
+      "path": "9641a1ed7963ce5ca734cff3e6ccea3dfa8bcb0b0a3ff78f65d32a080de2d71e/nerfstudio/images_8/frame_00266.png"
+    },
+    {
+      "type": "file",
+      "oid": "248cf197914c2d901405fffd3899b726624a40c8",
+      "size": 248015,
+      "lfs": {
+        "oid": "106f9fde28e3d445d09eef75e575977c91fbc31f70ae2cd0796fec72382ab7d2",
+        "size": 248015,
+        "pointerSize": 131
+      },
+      "xetHash": "5b83ca0770032587c5da61dec7da45fb1153fefd6b04da6fdb29cdcad3f698c6",
+      "path": "9641a1ed7963ce5ca734cff3e6ccea3dfa8bcb0b0a3ff78f65d32a080de2d71e/nerfstudio/images_8/frame_00267.png"
+    },
+    {
+      "type": "file",
+      "oid": "fa2fe0763cdb0d4d262c653a93accebf056e5097",
+      "size": 252384,
+      "lfs": {
+        "oid": "4ccf90f065a7d416e66d387ead8d14676e810c9d09d05efe0e45999654a69cdc",
+        "size": 252384,
+        "pointerSize": 131
+      },
+      "xetHash": "a47d6ca04e1b41b5d0ffdc82a3cc81c3bb20e591f4975c491283a07fee5b6a82",
+      "path": "9641a1ed7963ce5ca734cff3e6ccea3dfa8bcb0b0a3ff78f65d32a080de2d71e/nerfstudio/images_8/frame_00268.png"
+    },
+    {
+      "type": "file",
+      "oid": "95104853b921516040b06b5a52de878414ee0369",
+      "size": 243197,
+      "lfs": {
+        "oid": "a3ef5bed4f422f7af2d7ee110e3c31f4b9f1ac34b783a575f52f5f93724ceed9",
+        "size": 243197,
+        "pointerSize": 131
+      },
+      "xetHash": "215158058841b098cdd0b3b31c7f4e8ce97e3040a60ce9552f87dce169b26aed",
+      "path": "9641a1ed7963ce5ca734cff3e6ccea3dfa8bcb0b0a3ff78f65d32a080de2d71e/nerfstudio/images_8/frame_00269.png"
+    },
+    {
+      "type": "file",
+      "oid": "694f85765eb93a39c22dc51c85b49010ddd5d0aa",
+      "size": 239397,
+      "lfs": {
+        "oid": "878d34060aa4ad225f997652f526b53c8241a1e5ce58cfae26def026ea0b140c",
+        "size": 239397,
+        "pointerSize": 131
+      },
+      "xetHash": "3718344127eaf47eff93e7ef8a05fa7d558dbbc68fe28c9dcdae54019a9639c4",
+      "path": "9641a1ed7963ce5ca734cff3e6ccea3dfa8bcb0b0a3ff78f65d32a080de2d71e/nerfstudio/images_8/frame_00270.png"
+    },
+    {
+      "type": "file",
+      "oid": "c2bcf409f1d72149d29cbaca701a9f74cee37902",
+      "size": 233393,
+      "lfs": {
+        "oid": "587302b14ec285609fea0b50c9ae2c2c1e178d8536b41eedf5228ce1f11846dc",
+        "size": 233393,
+        "pointerSize": 131
+      },
+      "xetHash": "1c044c127760ed0354daaf12c6d189f68ae65b34a28cc8e47c92bfda2062951c",
+      "path": "9641a1ed7963ce5ca734cff3e6ccea3dfa8bcb0b0a3ff78f65d32a080de2d71e/nerfstudio/images_8/frame_00271.png"
+    },
+    {
+      "type": "file",
+      "oid": "e5cd492a86bd5035179254ad79357e2c8ecbf380",
+      "size": 243545,
+      "lfs": {
+        "oid": "ed6182bc1592e560e55a6841b1aa346af2d8f41968bc34287c84c23f41f0b043",
+        "size": 243545,
+        "pointerSize": 131
+      },
+      "xetHash": "19db7d2ee62bd17a95f852a8a21324efb787521aa019787c6747672930abcd2b",
+      "path": "9641a1ed7963ce5ca734cff3e6ccea3dfa8bcb0b0a3ff78f65d32a080de2d71e/nerfstudio/images_8/frame_00272.png"
+    },
+    {
+      "type": "file",
+      "oid": "322727ac16f5e499c40c849902eafbe05545bc12",
+      "size": 247163,
+      "lfs": {
+        "oid": "c7740d5e5ae0edf40a1e62c73e02a8eb6aad453b3ca152c2d0dd946192686466",
+        "size": 247163,
+        "pointerSize": 131
+      },
+      "xetHash": "f748a89e11eaf65c1cdfca0b991934b310b47e733d98dbd9d1da9a778fdfb9ac",
+      "path": "9641a1ed7963ce5ca734cff3e6ccea3dfa8bcb0b0a3ff78f65d32a080de2d71e/nerfstudio/images_8/frame_00273.png"
+    },
+    {
+      "type": "file",
+      "oid": "954b2fb6eca018ba21ac30652eb091a1cb3c0dc4",
+      "size": 245248,
+      "lfs": {
+        "oid": "2088bca8b3253044b186fcdf5686018fb92b0a1bee65ef8950ca74e6bcb770c3",
+        "size": 245248,
+        "pointerSize": 131
+      },
+      "xetHash": "c1df7b4a6a0ba7f9eeab7bc1107af1b5965ac6167fac786cefda2f3746a3550f",
+      "path": "9641a1ed7963ce5ca734cff3e6ccea3dfa8bcb0b0a3ff78f65d32a080de2d71e/nerfstudio/images_8/frame_00274.png"
+    },
+    {
+      "type": "file",
+      "oid": "0e150cc0298e9582e86ef69921b03aa1f6904d7b",
+      "size": 243336,
+      "lfs": {
+        "oid": "a138686d90659b0e02e28071525a1e131f2e7940bcf0227d90a6e513cc3dd94d",
+        "size": 243336,
+        "pointerSize": 131
+      },
+      "xetHash": "0b543a5b855d523abe54cce48347c456d4f86bc65b6deec660c64b6dc02cfa5b",
+      "path": "9641a1ed7963ce5ca734cff3e6ccea3dfa8bcb0b0a3ff78f65d32a080de2d71e/nerfstudio/images_8/frame_00275.png"
+    },
+    {
+      "type": "file",
+      "oid": "5f60304ecb42603cf6323d8b30ef48baefb00d85",
+      "size": 246137,
+      "lfs": {
+        "oid": "0870d240caa01a5bcce1e4b9081a9bd548e45cc97ef058208b8dcb7a46de5b28",
+        "size": 246137,
+        "pointerSize": 131
+      },
+      "xetHash": "2aefe086116dcf11905a94b6473af78eb8911165aa99c55277ace46515ac423f",
+      "path": "9641a1ed7963ce5ca734cff3e6ccea3dfa8bcb0b0a3ff78f65d32a080de2d71e/nerfstudio/images_8/frame_00276.png"
+    },
+    {
+      "type": "file",
+      "oid": "b3c673c065bc13f002bb7f90f97765378768b029",
+      "size": 247749,
+      "lfs": {
+        "oid": "fe17d64ab696cf0c0e111d6eff817a810a4fb41b9f1ef89be1ea4b28a12d0667",
+        "size": 247749,
+        "pointerSize": 131
+      },
+      "xetHash": "01b3fe6cf39aadc648263c63f6263c871b2517a06a7913b181688e1f3ac78afc",
+      "path": "9641a1ed7963ce5ca734cff3e6ccea3dfa8bcb0b0a3ff78f65d32a080de2d71e/nerfstudio/images_8/frame_00277.png"
+    },
+    {
+      "type": "file",
+      "oid": "21d55c5959d6506225b44982d66f2e282d602b42",
+      "size": 250416,
+      "lfs": {
+        "oid": "f17a84d4326884ad5146de343906b3522f3192fa0e3334fe53d6654fa75296b7",
+        "size": 250416,
+        "pointerSize": 131
+      },
+      "xetHash": "e68a7483af7a7757994beed646d031f71552b0a87dfe297744f8eb648b6fc48d",
+      "path": "9641a1ed7963ce5ca734cff3e6ccea3dfa8bcb0b0a3ff78f65d32a080de2d71e/nerfstudio/images_8/frame_00278.png"
+    },
+    {
+      "type": "file",
+      "oid": "e32c28aedfa9a9ddca2e1c45558610c8a4af6833",
+      "size": 254512,
+      "lfs": {
+        "oid": "19fb129ed258f11c6edb3d3b3c43d68022f1e5b20ef3f17883b0432f59c63855",
+        "size": 254512,
+        "pointerSize": 131
+      },
+      "xetHash": "473113cbae366e012e1b46187d6efda951ce396abed0af910026f0fca8f599da",
+      "path": "9641a1ed7963ce5ca734cff3e6ccea3dfa8bcb0b0a3ff78f65d32a080de2d71e/nerfstudio/images_8/frame_00279.png"
+    },
+    {
+      "type": "file",
+      "oid": "3682dbd02412063cabff0106121d37f1df63ab92",
+      "size": 256871,
+      "lfs": {
+        "oid": "0f67c5b8cf08029d9bea148e7aa5225fa5c6444b7ce1583b6575208f62c3804a",
+        "size": 256871,
+        "pointerSize": 131
+      },
+      "xetHash": "b3fee7c2325793700e0dd3c1feacecf1aa0fa79c474eaab4c4dbec4257843ae7",
+      "path": "9641a1ed7963ce5ca734cff3e6ccea3dfa8bcb0b0a3ff78f65d32a080de2d71e/nerfstudio/images_8/frame_00280.png"
+    },
+    {
+      "type": "file",
+      "oid": "6ce4a57ef7152f09bf00febe62596d8eed3b5ad9",
+      "size": 256738,
+      "lfs": {
+        "oid": "cc87af9e10fd3e1ca1fa50ff6c9e12285e327d65929c7947f1b09899bc8a11da",
+        "size": 256738,
+        "pointerSize": 131
+      },
+      "xetHash": "453899ffb9db53474e247e5d3c8068c32521f42b10dfaff5fcf210433b8dd9c9",
+      "path": "9641a1ed7963ce5ca734cff3e6ccea3dfa8bcb0b0a3ff78f65d32a080de2d71e/nerfstudio/images_8/frame_00281.png"
+    },
+    {
+      "type": "file",
+      "oid": "bbaef0908f784a88da76865ee7064ba6283fa489",
+      "size": 250827,
+      "lfs": {
+        "oid": "0a376aae0d3042f145b99d9eee0c1b5aa3e5ac2b10fc46afe9914d697ffa2fba",
+        "size": 250827,
+        "pointerSize": 131
+      },
+      "xetHash": "026587cb03a7fa62a45b1116c75acd36df322934613581588487b45a6cfa4563",
+      "path": "9641a1ed7963ce5ca734cff3e6ccea3dfa8bcb0b0a3ff78f65d32a080de2d71e/nerfstudio/images_8/frame_00282.png"
+    },
+    {
+      "type": "file",
+      "oid": "c325b327f12a8c0cc2e41991d16b190ef25f0204",
+      "size": 254843,
+      "lfs": {
+        "oid": "23e13d602324831df8cb1e8bc6d337091a701fe3af8659fb7271fcdfc6fada38",
+        "size": 254843,
+        "pointerSize": 131
+      },
+      "xetHash": "568dec0bafc17500b9cec927e220e2e875076c8efa031d7d6e8eefe68813f312",
+      "path": "9641a1ed7963ce5ca734cff3e6ccea3dfa8bcb0b0a3ff78f65d32a080de2d71e/nerfstudio/images_8/frame_00283.png"
+    },
+    {
+      "type": "file",
+      "oid": "d8cf34fbf594cc4426056c59ff30804aaf40a2d7",
+      "size": 254859,
+      "lfs": {
+        "oid": "d61bc795386c10160bfd13f8bde67a9e8cebb238a2bf92f9bd1875b4f8aa7c2b",
+        "size": 254859,
+        "pointerSize": 131
+      },
+      "xetHash": "29f14265bab766ec669d9af40996fef9825c7e010056ee3c8dd432beea3e3182",
+      "path": "9641a1ed7963ce5ca734cff3e6ccea3dfa8bcb0b0a3ff78f65d32a080de2d71e/nerfstudio/images_8/frame_00284.png"
+    },
+    {
+      "type": "file",
+      "oid": "bf5a26bb401685f48d2f03ca501fa1f67183ef1c",
+      "size": 253292,
+      "lfs": {
+        "oid": "599bb2cd807e9d27e9394fd5dc95f8de731183ea4480ea10b14aa114043404c8",
+        "size": 253292,
+        "pointerSize": 131
+      },
+      "xetHash": "15f9a446f337e25c234ab112031ccf5676009703b58d9021765ced3e40923e4c",
+      "path": "9641a1ed7963ce5ca734cff3e6ccea3dfa8bcb0b0a3ff78f65d32a080de2d71e/nerfstudio/images_8/frame_00285.png"
+    },
+    {
+      "type": "file",
+      "oid": "da55344c4d19104944352319df81f988c19ded32",
+      "size": 253345,
+      "lfs": {
+        "oid": "49a212a3455dccf41c9a6684770fe528b353ef9742913e62c74f11b9245b0447",
+        "size": 253345,
+        "pointerSize": 131
+      },
+      "xetHash": "f53f90d5ffa907cb42e44e609bc69544680ce73ae948d070a255264d97269321",
+      "path": "9641a1ed7963ce5ca734cff3e6ccea3dfa8bcb0b0a3ff78f65d32a080de2d71e/nerfstudio/images_8/frame_00286.png"
+    },
+    {
+      "type": "file",
+      "oid": "e36c542d0753bab1a55e0935d03ca95c87caeec3",
+      "size": 254351,
+      "lfs": {
+        "oid": "a4dd542cff2e74fdd555175f66ffce9dbd56d7ecdc4ef0ec50bac78a5d319cbc",
+        "size": 254351,
+        "pointerSize": 131
+      },
+      "xetHash": "69cf98ea68ab443144741dd073fab89218c96c1e62321a77adf7c51054416a72",
+      "path": "9641a1ed7963ce5ca734cff3e6ccea3dfa8bcb0b0a3ff78f65d32a080de2d71e/nerfstudio/images_8/frame_00287.png"
+    },
+    {
+      "type": "file",
+      "oid": "edc7884c41d353833398deefa1cec6c9f4beebf4",
+      "size": 256374,
+      "lfs": {
+        "oid": "1c6a9009dee91fc8f0ba5a6524844183855e40097655c7c6fc66a5d9e6257a6f",
+        "size": 256374,
+        "pointerSize": 131
+      },
+      "xetHash": "94bed2affe8edca1a4dd7901bdada2c34742310714f9a5547e448ff4a0b5a78d",
+      "path": "9641a1ed7963ce5ca734cff3e6ccea3dfa8bcb0b0a3ff78f65d32a080de2d71e/nerfstudio/images_8/frame_00288.png"
+    },
+    {
+      "type": "file",
+      "oid": "a601f9e3967627f1178d96d74f25d7b47f30c9e2",
+      "size": 257368,
+      "lfs": {
+        "oid": "4db33dcf6e01b97afc224539263d16687582704003f8bbf9d527ce13d5918cc6",
+        "size": 257368,
+        "pointerSize": 131
+      },
+      "xetHash": "10e8447cdbc448e352866eb6b9758e314cc6e47c88eebb6e477d115f1ac37bfc",
+      "path": "9641a1ed7963ce5ca734cff3e6ccea3dfa8bcb0b0a3ff78f65d32a080de2d71e/nerfstudio/images_8/frame_00289.png"
+    },
+    {
+      "type": "file",
+      "oid": "7d8984d8b1b456a38f0bacf849288b559cf05be0",
+      "size": 254204,
+      "lfs": {
+        "oid": "fb25ac499d6d4c047a3244f56a24ea230e79aae144a15398b30a77ab7d40fcbb",
+        "size": 254204,
+        "pointerSize": 131
+      },
+      "xetHash": "4f0bc095fe6ded2772119d1571ce7cec92b6203607775be9ab3e9122839ba5f7",
+      "path": "9641a1ed7963ce5ca734cff3e6ccea3dfa8bcb0b0a3ff78f65d32a080de2d71e/nerfstudio/images_8/frame_00290.png"
+    },
+    {
+      "type": "file",
+      "oid": "85f6fa36bf4c7f541362e9289d872e32b634e541",
+      "size": 261808,
+      "lfs": {
+        "oid": "9d17d62b76279ee7fc92c9b13a56438d7132fe9104b02ba4a1d8baba40ab6b7a",
+        "size": 261808,
+        "pointerSize": 131
+      },
+      "xetHash": "d08dd653add04f6ade229aa426890b9d7b0399e5db2c7f3675191279e72d5feb",
+      "path": "9641a1ed7963ce5ca734cff3e6ccea3dfa8bcb0b0a3ff78f65d32a080de2d71e/nerfstudio/images_8/frame_00291.png"
+    },
+    {
+      "type": "file",
+      "oid": "269d8b1810c3d5c2aedc3d3428ddb3c203be4486",
+      "size": 264171,
+      "lfs": {
+        "oid": "c61e1d0e3e639349de4d982e6b8888fc27015a9b0b4be851513d636f18a11490",
+        "size": 264171,
+        "pointerSize": 131
+      },
+      "xetHash": "f587233b4b69b9ecad405e5ee2d7d20b3fe8310eda2f52c68799cb0033a905c9",
+      "path": "9641a1ed7963ce5ca734cff3e6ccea3dfa8bcb0b0a3ff78f65d32a080de2d71e/nerfstudio/images_8/frame_00292.png"
+    },
+    {
+      "type": "file",
+      "oid": "ca0d199b5f17a123184381360f1b3c3486824df7",
+      "size": 266025,
+      "lfs": {
+        "oid": "eb2675641b29481e4bed92ad8877d814fb90016e1b0daa84468aeb8c6b50902f",
+        "size": 266025,
+        "pointerSize": 131
+      },
+      "xetHash": "8f2b2b9b07897198fd99116277febaf8883ee7a0bfdc322887b8e92a74963370",
+      "path": "9641a1ed7963ce5ca734cff3e6ccea3dfa8bcb0b0a3ff78f65d32a080de2d71e/nerfstudio/images_8/frame_00293.png"
+    },
+    {
+      "type": "file",
+      "oid": "1359c4b7b9981be93b131fa2c9ca75f3066e7a14",
+      "size": 267751,
+      "lfs": {
+        "oid": "e243cc02fe950609616284889ecc886603b0bf40d4fccee15b988952839055ca",
+        "size": 267751,
+        "pointerSize": 131
+      },
+      "xetHash": "fcfe24f484575e2f6753b03e4d5c914061f418a9b3abcdf9db91c56094705b1e",
+      "path": "9641a1ed7963ce5ca734cff3e6ccea3dfa8bcb0b0a3ff78f65d32a080de2d71e/nerfstudio/images_8/frame_00294.png"
+    },
+    {
+      "type": "file",
+      "oid": "75b3355dd2b3f63a306770c3f2fe60e723f060a0",
+      "size": 268805,
+      "lfs": {
+        "oid": "03dff238c75dc8cdb1227ef6dbc8f18f0ff006c9dc5d8a0385de02786d9292a3",
+        "size": 268805,
+        "pointerSize": 131
+      },
+      "xetHash": "758d6b70d9aecf0d3a227152cfe9aababefae50f8ad43bf3e184ac36e3967fa7",
+      "path": "9641a1ed7963ce5ca734cff3e6ccea3dfa8bcb0b0a3ff78f65d32a080de2d71e/nerfstudio/images_8/frame_00295.png"
+    },
+    {
+      "type": "file",
+      "oid": "1551cb73de270f117a83c72ddcf26e3d972e4353",
+      "size": 267917,
+      "lfs": {
+        "oid": "f0f9adffcc180c9725236d32d561b2b51c9b77197c57e8cc64052e5f83f34347",
+        "size": 267917,
+        "pointerSize": 131
+      },
+      "xetHash": "d807efb5a6638708d83eb410a21928d895828d00aec9bea830d5c94ef04d0c31",
+      "path": "9641a1ed7963ce5ca734cff3e6ccea3dfa8bcb0b0a3ff78f65d32a080de2d71e/nerfstudio/images_8/frame_00296.png"
+    },
+    {
+      "type": "file",
+      "oid": "764b7882281f2c75000d6d4cb2e4b18a6db9d3fc",
+      "size": 259864,
+      "lfs": {
+        "oid": "d0fd3fb586ca3c85121eea3a3c871ed0e54f5dc63b810f29d765dd1346afc832",
+        "size": 259864,
+        "pointerSize": 131
+      },
+      "xetHash": "d2cabc20b231747e64a43e1f855988d84baa6ee7019823bf44c9cc9f9a06b5d7",
+      "path": "9641a1ed7963ce5ca734cff3e6ccea3dfa8bcb0b0a3ff78f65d32a080de2d71e/nerfstudio/images_8/frame_00297.png"
+    },
+    {
+      "type": "file",
+      "oid": "190e01f7294b159196c472129344c3e9c31179dc",
+      "size": 267322,
+      "lfs": {
+        "oid": "30fc7d04ae3902c562f465d3b63db6c75d54d6ee1ce3f56d1d566a1f33e1a862",
+        "size": 267322,
+        "pointerSize": 131
+      },
+      "xetHash": "9723b4e23219a90a14c8cf034229fbdabd43938a73b56793773a53e529800d99",
+      "path": "9641a1ed7963ce5ca734cff3e6ccea3dfa8bcb0b0a3ff78f65d32a080de2d71e/nerfstudio/images_8/frame_00298.png"
+    },
+    {
+      "type": "file",
+      "oid": "82745faf8f2d8f18cac1770d32fce9315d3c620c",
+      "size": 269792,
+      "lfs": {
+        "oid": "75a90bdab72077be4b9f50d2c1a516577f2306770643c2ce15546f060facedfa",
+        "size": 269792,
+        "pointerSize": 131
+      },
+      "xetHash": "8087686bf7c1873a3d5e6ee701bf29479c80fc0af4b97471fd80b496b18bb5b9",
+      "path": "9641a1ed7963ce5ca734cff3e6ccea3dfa8bcb0b0a3ff78f65d32a080de2d71e/nerfstudio/images_8/frame_00299.png"
+    },
+    {
+      "type": "file",
+      "oid": "83f00dddafec84cb704428511e53c908ba1cda9b",
+      "size": 274526,
+      "lfs": {
+        "oid": "636e4b0e8c3322df073d533e934ccc82c6df9524a516d12cff87e417ef2ad650",
+        "size": 274526,
+        "pointerSize": 131
+      },
+      "xetHash": "28079a8d0f98e306b917b40ea5f5221704bd5d041d5ecaae7a3a5b4ef5b7ef42",
+      "path": "9641a1ed7963ce5ca734cff3e6ccea3dfa8bcb0b0a3ff78f65d32a080de2d71e/nerfstudio/images_8/frame_00300.png"
+    },
+    {
+      "type": "file",
+      "oid": "b4d0f763c4c0ff06ce24154f13fea360c320fa73",
+      "size": 276198,
+      "lfs": {
+        "oid": "64bf3a581eeb9cd70527bc5781ba4f56d7e3d86188f397d66795dce5cd4a713c",
+        "size": 276198,
+        "pointerSize": 131
+      },
+      "xetHash": "05951d294d9a972b710bb028701e8ea5e57ea9d769a54e648e2b2d536fa8a836",
+      "path": "9641a1ed7963ce5ca734cff3e6ccea3dfa8bcb0b0a3ff78f65d32a080de2d71e/nerfstudio/images_8/frame_00301.png"
+    },
+    {
+      "type": "file",
+      "oid": "7ad76c589ece09d4c65f8a2a2e4e4c8b342a492a",
+      "size": 280354,
+      "lfs": {
+        "oid": "66f467209ff9961c7ca27f1fb688fe3563a540b8f73683e9d31e210a5dbc0d6b",
+        "size": 280354,
+        "pointerSize": 131
+      },
+      "xetHash": "0daef70ea65466427ad9efed3e20e5a2a57a8a670d65ff683b4227cd3d0cf48b",
+      "path": "9641a1ed7963ce5ca734cff3e6ccea3dfa8bcb0b0a3ff78f65d32a080de2d71e/nerfstudio/images_8/frame_00302.png"
+    },
+    {
+      "type": "file",
+      "oid": "d1770d85298a0302e5d8bcd80e95d3cd6ba95973",
+      "size": 281945,
+      "lfs": {
+        "oid": "99ce537e1f5db574dfcf3ebd67f31bf406c2a880af9a6f1f5c7c0f6c47c48711",
+        "size": 281945,
+        "pointerSize": 131
+      },
+      "xetHash": "27356a54e61c6477efbaca2de7812d975b826d80af2456d3f11b4224e903c91f",
+      "path": "9641a1ed7963ce5ca734cff3e6ccea3dfa8bcb0b0a3ff78f65d32a080de2d71e/nerfstudio/images_8/frame_00303.png"
+    },
+    {
+      "type": "file",
+      "oid": "a15e1695a3929815b931e6fb95b8231212ddfeb8",
+      "size": 283322,
+      "lfs": {
+        "oid": "625f3362e8b13f29d10217b593ff048a6b7aa1edff6784d976eaa710184dfdb4",
+        "size": 283322,
+        "pointerSize": 131
+      },
+      "xetHash": "f6bc09f1037744168d7e486cd3fed41e76822d0d7b0e517fb7ce8e1ea7067861",
+      "path": "9641a1ed7963ce5ca734cff3e6ccea3dfa8bcb0b0a3ff78f65d32a080de2d71e/nerfstudio/images_8/frame_00304.png"
+    },
+    {
+      "type": "file",
+      "oid": "b68e85319c8f0b8ea44d5368d09984911fdf6567",
+      "size": 281576,
+      "lfs": {
+        "oid": "30b549abcbf2a87d7a03a7146a0693d4b30a72198e65041660a066657c07d0d5",
+        "size": 281576,
+        "pointerSize": 131
+      },
+      "xetHash": "21a0f434d4d96a9675b055105ee0ed038e8dce606b539de1c155aa52d836bf67",
+      "path": "9641a1ed7963ce5ca734cff3e6ccea3dfa8bcb0b0a3ff78f65d32a080de2d71e/nerfstudio/images_8/frame_00305.png"
+    },
+    {
+      "type": "file",
+      "oid": "86e07e9d0f88d9698c0d10c2690a372719268f92",
+      "size": 280448,
+      "lfs": {
+        "oid": "8fa3c5e6769ef9df3502e0e3c96d52fbd9ac7681f6aae2ccc1814c762cc07727",
+        "size": 280448,
+        "pointerSize": 131
+      },
+      "xetHash": "6470a5bb9a60918a2be4eff3b2fe2f48887b5c53f120f4c035d2232665dc8671",
+      "path": "9641a1ed7963ce5ca734cff3e6ccea3dfa8bcb0b0a3ff78f65d32a080de2d71e/nerfstudio/images_8/frame_00306.png"
+    },
+    {
+      "type": "file",
+      "oid": "c0a45956b2ec92e6d3a03e773d3adf8975811db6",
+      "size": 281368,
+      "lfs": {
+        "oid": "32215c4d870f1e482187dd22efc9f2b0d005921bc6326035e69cfd518cdfa34a",
+        "size": 281368,
+        "pointerSize": 131
+      },
+      "xetHash": "d29b9aa94f4165de81ba46218f795ba6918caad040fa4eeb16a9207a4711254d",
+      "path": "9641a1ed7963ce5ca734cff3e6ccea3dfa8bcb0b0a3ff78f65d32a080de2d71e/nerfstudio/images_8/frame_00307.png"
+    },
+    {
+      "type": "file",
+      "oid": "f61ef3103a9ccdf1ed1adea5d2752fb368b68be0",
+      "size": 285669,
+      "lfs": {
+        "oid": "a9957143e0aef138b1368591154e3299bc6a3d676ad1f64ad70f3f69de1ba60d",
+        "size": 285669,
+        "pointerSize": 131
+      },
+      "xetHash": "fc7af556a7868d87053f54a5163e2be9fed89b113c6255ebd6e5d096e158d57c",
+      "path": "9641a1ed7963ce5ca734cff3e6ccea3dfa8bcb0b0a3ff78f65d32a080de2d71e/nerfstudio/images_8/frame_00308.png"
+    },
+    {
+      "type": "file",
+      "oid": "91b679861efd3f586d94cc71152c4908e24c6c87",
+      "size": 289373,
+      "lfs": {
+        "oid": "bdb27c3334257f9638ab95807f2bca18fab6047307be3f4fbe7d2ad895acfd0e",
+        "size": 289373,
+        "pointerSize": 131
+      },
+      "xetHash": "ab15c6ce7d8d7dd9f1fd0da4a6a4c53d6ae57fe46ea8c56c824aa6efd26e5f7b",
+      "path": "9641a1ed7963ce5ca734cff3e6ccea3dfa8bcb0b0a3ff78f65d32a080de2d71e/nerfstudio/images_8/frame_00309.png"
+    },
+    {
+      "type": "file",
+      "oid": "5be0b9ce7aa6cd7b2348b82b8e6618e37258d458",
+      "size": 289153,
+      "lfs": {
+        "oid": "b6f5f7677cb111b79fc797301720a48ed6614099079107f1f50491c430e73879",
+        "size": 289153,
+        "pointerSize": 131
+      },
+      "xetHash": "4636bbb751e40c929b958b18f83b58fa3e06f833374a2bf908636395fe79f719",
+      "path": "9641a1ed7963ce5ca734cff3e6ccea3dfa8bcb0b0a3ff78f65d32a080de2d71e/nerfstudio/images_8/frame_00310.png"
+    },
+    {
+      "type": "file",
+      "oid": "964e4874243d89d0f5e12aee02c136242bbb278b",
+      "size": 289534,
+      "lfs": {
+        "oid": "be7313e833134f95bbce94ea7e27b14ad217f9c84cb799612f278fc5e1684378",
+        "size": 289534,
+        "pointerSize": 131
+      },
+      "xetHash": "71e2fb29a4cfe2433e58744b2a5af14e891af0ab4bdd1717dca72ad629f43428",
+      "path": "9641a1ed7963ce5ca734cff3e6ccea3dfa8bcb0b0a3ff78f65d32a080de2d71e/nerfstudio/images_8/frame_00311.png"
+    },
+    {
+      "type": "file",
+      "oid": "bb1c7cf6c16729b4f542bc4b75b7260d24c0197e",
+      "size": 283888,
+      "lfs": {
+        "oid": "9aa31f32d30bd894146ad969bde955f89e3ca2c20b3578055c701bde21155fd9",
+        "size": 283888,
+        "pointerSize": 131
+      },
+      "xetHash": "003e2e260f336217ddee48c37bd9bc7efed3ee370d4dee18a12151ec770bbb6a",
+      "path": "9641a1ed7963ce5ca734cff3e6ccea3dfa8bcb0b0a3ff78f65d32a080de2d71e/nerfstudio/images_8/frame_00312.png"
+    },
+    {
+      "type": "file",
+      "oid": "2296e6b8e63eb2922b007f77fc868f0103c757b4",
+      "size": 283440,
+      "lfs": {
+        "oid": "ed4010dd895e7dca7809fa50a880d29c81b5f2e4dda393b6dc1047c15feff80b",
+        "size": 283440,
+        "pointerSize": 131
+      },
+      "xetHash": "301a2f2c095f7bff24ae7ee9fd874b5e4b9fe403aa80095ab4a4b168802cd49b",
+      "path": "9641a1ed7963ce5ca734cff3e6ccea3dfa8bcb0b0a3ff78f65d32a080de2d71e/nerfstudio/images_8/frame_00313.png"
+    },
+    {
+      "type": "file",
+      "oid": "afda0ebf90053eb8567df7a0d6d411077695e24e",
+      "size": 282332,
+      "lfs": {
+        "oid": "4e3ec6e40282b3728a304e5cc6c42480e52c3568802ebeb502388b7b45d797bb",
+        "size": 282332,
+        "pointerSize": 131
+      },
+      "xetHash": "059c45f235ca12b99d167bb93fae9ca37d694b76b2403e8efa069dc633be4a4e",
+      "path": "9641a1ed7963ce5ca734cff3e6ccea3dfa8bcb0b0a3ff78f65d32a080de2d71e/nerfstudio/images_8/frame_00314.png"
+    },
+    {
+      "type": "file",
+      "oid": "206532b5ea9675b0db1c2bce7fbcc4d980398e25",
+      "size": 278436,
+      "lfs": {
+        "oid": "3219f6bd50926396e28dd85012bbe17d8a724e83b61f1dc44c80c7796f2b814f",
+        "size": 278436,
+        "pointerSize": 131
+      },
+      "xetHash": "a140f5be1f6d4617c1d6e2d7c28c72eed7149241dd9ce3aa83314222ab043daf",
+      "path": "9641a1ed7963ce5ca734cff3e6ccea3dfa8bcb0b0a3ff78f65d32a080de2d71e/nerfstudio/images_8/frame_00315.png"
+    },
+    {
+      "type": "file",
+      "oid": "5c587e822fb4bae1e69f3438cb4dcd6b5ab6d8e7",
+      "size": 270748,
+      "lfs": {
+        "oid": "21e4a24f898cad682cf114b82a30f98f4e588dc7a73bd925f43f068cc00f1d72",
+        "size": 270748,
+        "pointerSize": 131
+      },
+      "xetHash": "07b266fc02165255ae23dc62fb6903682ed4025de813260723e981889c4fc968",
+      "path": "9641a1ed7963ce5ca734cff3e6ccea3dfa8bcb0b0a3ff78f65d32a080de2d71e/nerfstudio/images_8/frame_00316.png"
+    },
+    {
+      "type": "file",
+      "oid": "e32cc4872d7f08c676a016aae20befe041342687",
+      "size": 273091,
+      "lfs": {
+        "oid": "4c4c074bec5a78a1db31deda57553e0cdc92bbcc8bb929d551dd0017d7292a95",
+        "size": 273091,
+        "pointerSize": 131
+      },
+      "xetHash": "84143bd5ed23003d9c74d11fc5b0fc502c151fafcf9df8b5ddcefb97ce81af3a",
+      "path": "9641a1ed7963ce5ca734cff3e6ccea3dfa8bcb0b0a3ff78f65d32a080de2d71e/nerfstudio/images_8/frame_00317.png"
+    },
+    {
+      "type": "file",
+      "oid": "47cc8fd41b3332d72c9db4a3e9aee16dd3ff9dd5",
+      "size": 273817,
+      "lfs": {
+        "oid": "dac4f9775b32d886b0f8dcd676a56811ca3b9efc620cb1512d8cd8d13af141e5",
+        "size": 273817,
+        "pointerSize": 131
+      },
+      "xetHash": "b6efd75c999f4cd25e01ba0c17a162c718a2bb86651a8f0c0e1e30ee1f05fc04",
+      "path": "9641a1ed7963ce5ca734cff3e6ccea3dfa8bcb0b0a3ff78f65d32a080de2d71e/nerfstudio/images_8/frame_00318.png"
+    },
+    {
+      "type": "file",
+      "oid": "e52b07d60f9aaa396386553ed48a0205c8c855fb",
+      "size": 274725,
+      "lfs": {
+        "oid": "e9d5aa1e6b2cda63668a4350f2e7ad83bfef666f55214508c958530cfacf3935",
+        "size": 274725,
+        "pointerSize": 131
+      },
+      "xetHash": "b152401fd60be0174ff4429d2f7cde143e23c40a3f60c6e6e8b3719b6a8e88c0",
+      "path": "9641a1ed7963ce5ca734cff3e6ccea3dfa8bcb0b0a3ff78f65d32a080de2d71e/nerfstudio/images_8/frame_00319.png"
+    },
+    {
+      "type": "file",
+      "oid": "ee822e4b0eab3bacbfa0c9765345212dfa4283b3",
+      "size": 270821,
+      "lfs": {
+        "oid": "f77de6805c73ed8f392e4b862fc09cee82ebb38ff207c9f02600c2aa669c0380",
+        "size": 270821,
+        "pointerSize": 131
+      },
+      "xetHash": "c2ef30b095270b6128c997fba9b8aa388e54d9f317a46e5f166970dd69e09d8a",
+      "path": "9641a1ed7963ce5ca734cff3e6ccea3dfa8bcb0b0a3ff78f65d32a080de2d71e/nerfstudio/images_8/frame_00320.png"
+    },
+    {
+      "type": "file",
+      "oid": "d3830cb2ac0b046f099d268094b68dbad5efd9f2",
+      "size": 274033,
+      "lfs": {
+        "oid": "d748cc267d0bc2e9545af2416b52956d84a936d26a0d4142aa8875264c7ae45f",
+        "size": 274033,
+        "pointerSize": 131
+      },
+      "xetHash": "d06818264b702f7688a3552b0ed8f8ec7e9270fdac59b0fe56f05fe8b04df239",
+      "path": "9641a1ed7963ce5ca734cff3e6ccea3dfa8bcb0b0a3ff78f65d32a080de2d71e/nerfstudio/images_8/frame_00321.png"
+    },
+    {
+      "type": "file",
+      "oid": "500f0e4ce5a032aa9bed894f39bafbcc8b913ea8",
+      "size": 264941,
+      "lfs": {
+        "oid": "2d825e70ba10667041e637a85f605deedc40449f0a646159cb27bda3d40f6e5d",
+        "size": 264941,
+        "pointerSize": 131
+      },
+      "xetHash": "d7f765363bd0fb7a608737657cc98709c9fd39e83ff3ca7275f3363b35082432",
+      "path": "9641a1ed7963ce5ca734cff3e6ccea3dfa8bcb0b0a3ff78f65d32a080de2d71e/nerfstudio/images_8/frame_00322.png"
+    },
+    {
+      "type": "file",
+      "oid": "8cc4a42695c011ffb92070c322c52d12a6208a54",
+      "size": 259929,
+      "lfs": {
+        "oid": "ec2eb78bd11389565d187ae86e50420f7da549e196c9d56594de01fd154e1dad",
+        "size": 259929,
+        "pointerSize": 131
+      },
+      "xetHash": "2cd0bfca8bca897e9468b50169f2c8a5127d0948b3a23c680b87fade7c70c50c",
+      "path": "9641a1ed7963ce5ca734cff3e6ccea3dfa8bcb0b0a3ff78f65d32a080de2d71e/nerfstudio/images_8/frame_00323.png"
+    },
+    {
+      "type": "file",
+      "oid": "8c8350d87f3e38e2ee2070ec973ef7e74d6351b4",
+      "size": 265355,
+      "lfs": {
+        "oid": "4a52f5a6e03dfbd76c239f9a95907b2c0a8d38e6bffc4d240c407073d9bfd81f",
+        "size": 265355,
+        "pointerSize": 131
+      },
+      "xetHash": "a6c7bcfb88bfb0109ee35f82012ded956d652a4a7ba5254556b1c509e1c12c45",
+      "path": "9641a1ed7963ce5ca734cff3e6ccea3dfa8bcb0b0a3ff78f65d32a080de2d71e/nerfstudio/images_8/frame_00324.png"
+    },
+    {
+      "type": "file",
+      "oid": "d8063ba820a94f563cfc93592fda6d5606be521b",
+      "size": 265813,
+      "lfs": {
+        "oid": "c53f0ed972ac15f99fbde52d70398e3976b8eddf3c5ac77d2a95c50220b8ca17",
+        "size": 265813,
+        "pointerSize": 131
+      },
+      "xetHash": "2310edfd9079bf5427e06c62d57b2e48d581864faacbf355f1325186de79a46f",
+      "path": "9641a1ed7963ce5ca734cff3e6ccea3dfa8bcb0b0a3ff78f65d32a080de2d71e/nerfstudio/images_8/frame_00325.png"
+    },
+    {
+      "type": "file",
+      "oid": "b39f1442f66dc698ded9d86b60194789022d8d5d",
+      "size": 261857,
+      "lfs": {
+        "oid": "49ae95915aa045294348aa2f3a6028367247d0740aec8bbc514fd821912e20aa",
+        "size": 261857,
+        "pointerSize": 131
+      },
+      "xetHash": "f348a8b01d3a2a097dfa2c73c1f84e5ad4d856c587ceaba19ee2f370040353e1",
+      "path": "9641a1ed7963ce5ca734cff3e6ccea3dfa8bcb0b0a3ff78f65d32a080de2d71e/nerfstudio/images_8/frame_00326.png"
+    },
+    {
+      "type": "file",
+      "oid": "4d84b9efed1cb72860040955802cf88a11d0e2fc",
+      "size": 244929,
+      "lfs": {
+        "oid": "cf1f89cc928b8d25d0e9cf7ea5e3fae7bfce333f5f984c9521a6fc6723f62209",
+        "size": 244929,
+        "pointerSize": 131
+      },
+      "xetHash": "1d502c349f239ff2a6c999e1ee623f04887646544aef7f8f93a76c4cae213c61",
+      "path": "9641a1ed7963ce5ca734cff3e6ccea3dfa8bcb0b0a3ff78f65d32a080de2d71e/nerfstudio/images_8/frame_00327.png"
+    },
+    {
+      "type": "file",
+      "oid": "a2bb5c6157b8c4c569528ced5757e50677cbf850",
+      "size": 238541,
+      "lfs": {
+        "oid": "b8529a23fcc94d0137556afb978f17c46621b28c2c2245ed7bbf54ecd32e37e5",
+        "size": 238541,
+        "pointerSize": 131
+      },
+      "xetHash": "09632e3af13369a6253fa44f5f3499ef0e7dc96fc3219e51b49b5dc2bd439bd7",
+      "path": "9641a1ed7963ce5ca734cff3e6ccea3dfa8bcb0b0a3ff78f65d32a080de2d71e/nerfstudio/images_8/frame_00328.png"
+    },
+    {
+      "type": "file",
+      "oid": "7cd2dbeeb51956c029be07fe58943d151b2af972",
+      "size": 236910,
+      "lfs": {
+        "oid": "f4ff8939e7431ddb11911704db54dd93ea413456a6b39f3bef048e61a439aa30",
+        "size": 236910,
+        "pointerSize": 131
+      },
+      "xetHash": "881714a86f7d30775a0289cfdd23482b8d034b0ef75cb3547c395904bdfad1dc",
+      "path": "9641a1ed7963ce5ca734cff3e6ccea3dfa8bcb0b0a3ff78f65d32a080de2d71e/nerfstudio/images_8/frame_00329.png"
+    },
+    {
+      "type": "file",
+      "oid": "222bb8b6c75a87eaa06faa7413949db14d8a68e5",
+      "size": 235084,
+      "lfs": {
+        "oid": "29b2e57a92d866e3120f9a7d7d2f4e45599ab15fd505901a87c987bab7c6e2e9",
+        "size": 235084,
+        "pointerSize": 131
+      },
+      "xetHash": "ecd8b444aa112f590ea382929d55f1b40a3e6aaaadf4371f246604586c6b1e4f",
+      "path": "9641a1ed7963ce5ca734cff3e6ccea3dfa8bcb0b0a3ff78f65d32a080de2d71e/nerfstudio/images_8/frame_00330.png"
+    },
+    {
+      "type": "file",
+      "oid": "433ba24b51773b8b8ee2ce41011395a372f9a8d8",
+      "size": 235160,
+      "lfs": {
+        "oid": "944bc4006f97643491f48fad5f689d1a3954c0bbf34421b44b4bb2bff42778c3",
+        "size": 235160,
+        "pointerSize": 131
+      },
+      "xetHash": "d02762264ad20f9d2dda5bda1dec7b1000ac34f0fd07642dcfebe851f3dfe43c",
+      "path": "9641a1ed7963ce5ca734cff3e6ccea3dfa8bcb0b0a3ff78f65d32a080de2d71e/nerfstudio/images_8/frame_00331.png"
+    },
+    {
+      "type": "file",
+      "oid": "d5afa1e2bc5620b7dddc2fe08351c2726ab0ed30",
+      "size": 235680,
+      "lfs": {
+        "oid": "4cfbb34177e5329a1a115c7e69eb58de6a626ee73d9c5480a519120b0f081cab",
+        "size": 235680,
+        "pointerSize": 131
+      },
+      "xetHash": "59e9d33e52975ab2df59a18461f716a0a520346d08ea78a0790824781092cef3",
+      "path": "9641a1ed7963ce5ca734cff3e6ccea3dfa8bcb0b0a3ff78f65d32a080de2d71e/nerfstudio/images_8/frame_00332.png"
+    },
+    {
+      "type": "file",
+      "oid": "48aa0d5d1f5fd6dde9758a751c3fdd55d9e30e2e",
+      "size": 234785,
+      "lfs": {
+        "oid": "3f4478eb861062f4e70f146d160a4937a8a93d24ba3ab6959318e77022976d23",
+        "size": 234785,
+        "pointerSize": 131
+      },
+      "xetHash": "7950dfebccf48ac74c90a7bc7c1d5484818a4edbf847be00b9776e141d5dc4c6",
+      "path": "9641a1ed7963ce5ca734cff3e6ccea3dfa8bcb0b0a3ff78f65d32a080de2d71e/nerfstudio/images_8/frame_00333.png"
+    },
+    {
+      "type": "file",
+      "oid": "1ecb613beb0cb1f2b9b336683ece21a9f51a2343",
+      "size": 256438,
+      "lfs": {
+        "oid": "4d3b8053c35a05e4c72b7b008d977e355ea7b244bd4104368707bc0eadc2c82e",
+        "size": 256438,
+        "pointerSize": 131
+      },
+      "xetHash": "8241971f133fd3f900267b78306eb1233f0d9ba031ac50a1b55d54bfa16fc7b6",
+      "path": "9641a1ed7963ce5ca734cff3e6ccea3dfa8bcb0b0a3ff78f65d32a080de2d71e/nerfstudio/images_8/frame_00334.png"
+    },
+    {
+      "type": "file",
+      "oid": "d78a7480ea51962068eae74c4ccb08a8b67129cf",
+      "size": 243908,
+      "lfs": {
+        "oid": "58508f1a49898616f493ff83e71d4e3018c716595f4ed32fcbba9b29ceaeb567",
+        "size": 243908,
+        "pointerSize": 131
+      },
+      "xetHash": "a9ef7ae39f85b25d83e5b7b1e554e891339b273e1ebda78a28dc7f7b5e4fd408",
+      "path": "9641a1ed7963ce5ca734cff3e6ccea3dfa8bcb0b0a3ff78f65d32a080de2d71e/nerfstudio/images_8/frame_00335.png"
+    },
+    {
+      "type": "file",
+      "oid": "4ce1b669e8e534acd34bce42bfecdfaaf8f01fd7",
+      "size": 236286,
+      "lfs": {
+        "oid": "fd3f47065b0a77ec3bc2b4cdaf7b2a22f05c63768873f99dd9528db177184403",
+        "size": 236286,
+        "pointerSize": 131
+      },
+      "xetHash": "3739051d0e194118044bdca60e6ad3fbac0cc22c8ca3c9a3cf5a63667ab0de20",
+      "path": "9641a1ed7963ce5ca734cff3e6ccea3dfa8bcb0b0a3ff78f65d32a080de2d71e/nerfstudio/images_8/frame_00336.png"
+    },
+    {
+      "type": "file",
+      "oid": "785b33a5e6da201ef70d686d1917d948913d41fd",
+      "size": 232247,
+      "lfs": {
+        "oid": "96513ad28bad120fd3ec974bf26f9a8016d853893ebe8ab223a5537738b26317",
+        "size": 232247,
+        "pointerSize": 131
+      },
+      "xetHash": "022108ed4c6f9c9b69121a6e67e7bf630b5dfc168b8bfafa0869798b2d7684f3",
+      "path": "9641a1ed7963ce5ca734cff3e6ccea3dfa8bcb0b0a3ff78f65d32a080de2d71e/nerfstudio/images_8/frame_00337.png"
+    },
+    {
+      "type": "file",
+      "oid": "6ec9f47f3f7432e4ef0b63840321304f36c05f2c",
+      "size": 250420,
+      "lfs": {
+        "oid": "19c18e20842924baa23dcbc20cdad6fd89e8a25347d81aa174d005bb1338242d",
+        "size": 250420,
+        "pointerSize": 131
+      },
+      "xetHash": "fda866dada7ae35c872c8e371989867118cec8cb6d01f38c4501773d7e30aa08",
+      "path": "9641a1ed7963ce5ca734cff3e6ccea3dfa8bcb0b0a3ff78f65d32a080de2d71e/nerfstudio/images_8/frame_00338.png"
+    },
+    {
+      "type": "file",
+      "oid": "24baad5a0994586a76efb36f77b3def34cfcee4a",
+      "size": 254575,
+      "lfs": {
+        "oid": "edd61a4146dcfb2b97db71d77266f58db5741ff7837a4243c66bf2454adc4ad3",
+        "size": 254575,
+        "pointerSize": 131
+      },
+      "xetHash": "72903cf693774ed49ce9d0ad7cdf9da9b8d789911255f9bef7e0b4de6daaec10",
+      "path": "9641a1ed7963ce5ca734cff3e6ccea3dfa8bcb0b0a3ff78f65d32a080de2d71e/nerfstudio/images_8/frame_00339.png"
+    },
+    {
+      "type": "file",
+      "oid": "98c46b314949db84054163a8b0146fe2c418dd7a",
+      "size": 261424,
+      "lfs": {
+        "oid": "d12c0e05d3f3f98b99eabfa2340a75aec825abb5892b93c95bf975b0a7213d2e",
+        "size": 261424,
+        "pointerSize": 131
+      },
+      "xetHash": "503ca0abb3dd33deafc9d0b0abd95d4979c5cfd6fe91b657cd6ba07578b2f624",
+      "path": "9641a1ed7963ce5ca734cff3e6ccea3dfa8bcb0b0a3ff78f65d32a080de2d71e/nerfstudio/images_8/frame_00340.png"
+    },
+    {
+      "type": "file",
+      "oid": "6e22c1aa4e945ce872e50aa983ad33b1e10ca822",
+      "size": 261731,
+      "lfs": {
+        "oid": "7c05321c94ef31544daa5044aa88faf4a62168ea766a9a762c15c84ccda43058",
+        "size": 261731,
+        "pointerSize": 131
+      },
+      "xetHash": "0551145df31034be15813f6bbe8e9ee2432e001487d6b1be2f68ac10d609a6f6",
+      "path": "9641a1ed7963ce5ca734cff3e6ccea3dfa8bcb0b0a3ff78f65d32a080de2d71e/nerfstudio/images_8/frame_00341.png"
+    },
+    {
+      "type": "file",
+      "oid": "89b67294a8a7f68a84c817db8bbabe7a2a136bf7",
+      "size": 244650,
+      "lfs": {
+        "oid": "2028c67bb00b99c12097d021719b848541c91962de07961cbf3add23210ae60a",
+        "size": 244650,
+        "pointerSize": 131
+      },
+      "xetHash": "a76567cce3c2c98a1419bac69aaaca7f6f430acc15ab45f6c1fef493bc2d275e",
+      "path": "9641a1ed7963ce5ca734cff3e6ccea3dfa8bcb0b0a3ff78f65d32a080de2d71e/nerfstudio/images_8/frame_00342.png"
+    },
+    {
+      "type": "file",
+      "oid": "219277b1267a0fde49f210f51cb5f63f38ee0f5e",
+      "size": 255696,
+      "lfs": {
+        "oid": "c3415e4fae9898ea28e4d703a73560e40dcfa8f3664e0132257f9e5f65a6aa94",
+        "size": 255696,
+        "pointerSize": 131
+      },
+      "xetHash": "cfdc3b7c3cdf0385c9d078add9462a02bd8e6e5322ae5a0e4f59945d7f3be43e",
+      "path": "9641a1ed7963ce5ca734cff3e6ccea3dfa8bcb0b0a3ff78f65d32a080de2d71e/nerfstudio/images_8/frame_00343.png"
+    },
+    {
+      "type": "file",
+      "oid": "b69d650b8f3d9c6eca908a2e24aad7e936fe6f8e",
+      "size": 253855,
+      "lfs": {
+        "oid": "5bd005608c301fcb5a49c59468567101a3b0199e0f6bc8431d485de9ad70e665",
+        "size": 253855,
+        "pointerSize": 131
+      },
+      "xetHash": "ea7018eac9fefc591b826a00d5633e14d1cd5ae611a25687895adfa66c7ec7fd",
+      "path": "9641a1ed7963ce5ca734cff3e6ccea3dfa8bcb0b0a3ff78f65d32a080de2d71e/nerfstudio/images_8/frame_00344.png"
+    },
+    {
+      "type": "file",
+      "oid": "e9e75abd10e25485c2ebb2ae82f35e0b8e9855a3",
+      "size": 262318,
+      "lfs": {
+        "oid": "f7bf6162a5c7800edcc8b298691fb0e5ebc3c58991242ae160f7bf22191b7d15",
+        "size": 262318,
+        "pointerSize": 131
+      },
+      "xetHash": "4f8648fb1a1027fce701ed1b2f898c3b898ca25546edd8762659b8541f143223",
+      "path": "9641a1ed7963ce5ca734cff3e6ccea3dfa8bcb0b0a3ff78f65d32a080de2d71e/nerfstudio/images_8/frame_00345.png"
+    },
+    {
+      "type": "file",
+      "oid": "4b5ea75cadad4f23b22bdbb7e6be52ff38e80054",
+      "size": 263199,
+      "lfs": {
+        "oid": "f4821c6f832e0437dcf418548ae87736ae0315bced2ff013f1b48dd99f5d5285",
+        "size": 263199,
+        "pointerSize": 131
+      },
+      "xetHash": "506d6c4eea18edcff3c4fbf3ed7ea452d1c96821fa4a6d4461150edbe83d9cb2",
+      "path": "9641a1ed7963ce5ca734cff3e6ccea3dfa8bcb0b0a3ff78f65d32a080de2d71e/nerfstudio/images_8/frame_00346.png"
+    },
+    {
+      "type": "file",
+      "oid": "27ed259c18d20ab3e9333cf1765bb34d52ca19a0",
+      "size": 265303,
+      "lfs": {
+        "oid": "fe94c7f6160daba3c01bfd26293a2f442ec8e2be15be3c4cd1f618f59a41d977",
+        "size": 265303,
+        "pointerSize": 131
+      },
+      "xetHash": "533adf60c12be257f84502506c8047aadf32bf6d76f6c077afcf939efae0f5ce",
+      "path": "9641a1ed7963ce5ca734cff3e6ccea3dfa8bcb0b0a3ff78f65d32a080de2d71e/nerfstudio/images_8/frame_00347.png"
+    },
+    {
+      "type": "file",
+      "oid": "59285c13fe7a44abc1576212368c37152889b067",
+      "size": 269677,
+      "lfs": {
+        "oid": "b079e73be6fb0f797e4ebbe923e7bee9a4165dfe79909bad430f17ecedf7743a",
+        "size": 269677,
+        "pointerSize": 131
+      },
+      "xetHash": "d04f6dabdccebd70e48a6315121d42e75c746b3501bc671c97d69a786d1c6f4a",
+      "path": "9641a1ed7963ce5ca734cff3e6ccea3dfa8bcb0b0a3ff78f65d32a080de2d71e/nerfstudio/images_8/frame_00348.png"
+    },
+    {
+      "type": "file",
+      "oid": "4fe7f2c968f69accd5fe4544ac26cecdd3eff8ad",
+      "size": 276768,
+      "lfs": {
+        "oid": "b4bfdb1bf1a36aebef7e292d143d5fb6095cb1fa983c14ba63dbf16a93f744d4",
+        "size": 276768,
+        "pointerSize": 131
+      },
+      "xetHash": "f8fe9b70788d0cfb2a2cbc063ab8aa57b8361cf2e95d345efb2094cbea4a2a2f",
+      "path": "9641a1ed7963ce5ca734cff3e6ccea3dfa8bcb0b0a3ff78f65d32a080de2d71e/nerfstudio/images_8/frame_00349.png"
+    },
+    {
+      "type": "file",
+      "oid": "f7d49f04a3b4e217b2b2cda0826862a540fb67d3",
+      "size": 277914,
+      "lfs": {
+        "oid": "451376074cddde38f5a5543269bbb979a1729ee1d156d587b5109d8ebdf77a4f",
+        "size": 277914,
+        "pointerSize": 131
+      },
+      "xetHash": "09d98d5c07343b252392f4ff092976c3b6a8e0ec425771aea6360a6597631b89",
+      "path": "9641a1ed7963ce5ca734cff3e6ccea3dfa8bcb0b0a3ff78f65d32a080de2d71e/nerfstudio/images_8/frame_00350.png"
+    },
+    {
+      "type": "file",
+      "oid": "a5575663c521ec012afd056ae8880358feecd16b",
+      "size": 279069,
+      "lfs": {
+        "oid": "076cf034bdfa04b1f8ee1010195bf5ef44e9aa421de34e6fe6928ee5bf9a8d0c",
+        "size": 279069,
+        "pointerSize": 131
+      },
+      "xetHash": "b761f4b863792a280540dfc8e5861e73d29209d57a6efa8fec42825934b417cc",
+      "path": "9641a1ed7963ce5ca734cff3e6ccea3dfa8bcb0b0a3ff78f65d32a080de2d71e/nerfstudio/images_8/frame_00351.png"
+    },
+    {
+      "type": "file",
+      "oid": "3cbd8312b926a2d169f725e9e351684c07d5d7d5",
+      "size": 279890,
+      "lfs": {
+        "oid": "46c35229ceb8910db7922f777d86280ce7709bb78d1af658e7d6760396e75a60",
+        "size": 279890,
+        "pointerSize": 131
+      },
+      "xetHash": "4cc1cb6a155db04ab59186a8ddd5e43c260b3eabea4ecad40f8c1c5f6d990575",
+      "path": "9641a1ed7963ce5ca734cff3e6ccea3dfa8bcb0b0a3ff78f65d32a080de2d71e/nerfstudio/images_8/frame_00352.png"
+    },
+    {
+      "type": "file",
+      "oid": "8cafb313d0b0e5e2cbc3416f9508bf2cd2f5e3be",
+      "size": 283437,
+      "lfs": {
+        "oid": "932a9a7decce1663637c1de4c2528df2db0da745be74886375c1b49407b23a6b",
+        "size": 283437,
+        "pointerSize": 131
+      },
+      "xetHash": "2d370bbf55ba1544aa3fb8f443307e0e08ccbd6c3dec3eafb7da2bf17655d928",
+      "path": "9641a1ed7963ce5ca734cff3e6ccea3dfa8bcb0b0a3ff78f65d32a080de2d71e/nerfstudio/images_8/frame_00353.png"
+    },
+    {
+      "type": "file",
+      "oid": "45f403115042a7d5788b34e0364dcbf2384c6d18",
+      "size": 283236,
+      "lfs": {
+        "oid": "8b4fb3f2084a84aeb6ad4cf8f22ecd0abac51d71c9d9c3d17c346b6c109c131a",
+        "size": 283236,
+        "pointerSize": 131
+      },
+      "xetHash": "e704b161f390e41ae2cb8da143167ead5c36b4569b7eba9bdd050e4c22330ad0",
+      "path": "9641a1ed7963ce5ca734cff3e6ccea3dfa8bcb0b0a3ff78f65d32a080de2d71e/nerfstudio/images_8/frame_00354.png"
+    },
+    {
+      "type": "file",
+      "oid": "d529f211c040e7a161b93cd75b447c5025ee66d8",
+      "size": 285052,
+      "lfs": {
+        "oid": "983a2928af1575f4131e5079a4483f5fd749ceb92c1064b15929a6ee339c1f6b",
+        "size": 285052,
+        "pointerSize": 131
+      },
+      "xetHash": "0ca1560f27fdb8ea4bc42c079532eea2ad09ce01c632725be73e2e92180c25ca",
+      "path": "9641a1ed7963ce5ca734cff3e6ccea3dfa8bcb0b0a3ff78f65d32a080de2d71e/nerfstudio/images_8/frame_00355.png"
+    },
+    {
+      "type": "file",
+      "oid": "25ed573bbf830a8703b7f3fcb61b0fda974e6e07",
+      "size": 285160,
+      "lfs": {
+        "oid": "edc9664c01f38c8f4a851f0aee790ca7a8bd00d972def0bd9985581619da87de",
+        "size": 285160,
+        "pointerSize": 131
+      },
+      "xetHash": "e8baa02cc0fbc59de98cf7dcf0e0cd2cc1fbc793c3def54afac4baad87ef52b3",
+      "path": "9641a1ed7963ce5ca734cff3e6ccea3dfa8bcb0b0a3ff78f65d32a080de2d71e/nerfstudio/images_8/frame_00356.png"
+    },
+    {
+      "type": "file",
+      "oid": "3e65d142259c2e4f53af1cb92f06d4d1e6ff3bd8",
+      "size": 285677,
+      "lfs": {
+        "oid": "666747765f7205b24b1d330c87864329908eb11dde12b115f97573295aa6bff6",
+        "size": 285677,
+        "pointerSize": 131
+      },
+      "xetHash": "8e3be7a00b29635b3d801c18c50d92f3d39c9825ba55c107ef395579e6401df3",
+      "path": "9641a1ed7963ce5ca734cff3e6ccea3dfa8bcb0b0a3ff78f65d32a080de2d71e/nerfstudio/images_8/frame_00357.png"
+    },
+    {
+      "type": "file",
+      "oid": "470d4b51f3535d071cd2c8c3c0a153afb25f2163",
+      "size": 289075,
+      "lfs": {
+        "oid": "e959fafa8e41e4fbfb3bd1bc235274e5fb07f2838397ce77311fd53b7bce5e37",
+        "size": 289075,
+        "pointerSize": 131
+      },
+      "xetHash": "408a9434f6d11ae18181dc4e30eef69077ee8e62ea9ca422cf29ae1538f2685a",
+      "path": "9641a1ed7963ce5ca734cff3e6ccea3dfa8bcb0b0a3ff78f65d32a080de2d71e/nerfstudio/images_8/frame_00358.png"
+    },
+    {
+      "type": "file",
+      "oid": "cbc0fd67e56801f264fa29c2c65d3e51fb72a13a",
+      "size": 287874,
+      "lfs": {
+        "oid": "b2822f0fd676f99ff5b0fba76777a3ae20dd48f2711a6fae97fa473cf5f9dd67",
+        "size": 287874,
+        "pointerSize": 131
+      },
+      "xetHash": "d9c23ef0d3381cbfea39159ed9b87f78c6a35b3b09d3d25aee00b880d925304c",
+      "path": "9641a1ed7963ce5ca734cff3e6ccea3dfa8bcb0b0a3ff78f65d32a080de2d71e/nerfstudio/images_8/frame_00359.png"
+    },
+    {
+      "type": "file",
+      "oid": "57eab40695235bc43766fa5e2142422b9e579ae8",
+      "size": 289847,
+      "lfs": {
+        "oid": "05d1453ed7c2c0d26d5fac40f4377080ddd6d6c105508f3c9cdd1c84ab96b1a1",
+        "size": 289847,
+        "pointerSize": 131
+      },
+      "xetHash": "72914c87d3e2f4c4f210c9250cff38fc1c84ea5f7f2ff32f6f2ef4e5db517c75",
+      "path": "9641a1ed7963ce5ca734cff3e6ccea3dfa8bcb0b0a3ff78f65d32a080de2d71e/nerfstudio/images_8/frame_00360.png"
+    },
+    {
+      "type": "file",
+      "oid": "c667a550136094d2263531b001f6e5d97741147f",
+      "size": 290060,
+      "lfs": {
+        "oid": "b8a59ae8727fbcd0a343a1ec9fc60b2ff492051087cc4840dfc5ef31ef598bdd",
+        "size": 290060,
+        "pointerSize": 131
+      },
+      "xetHash": "9c8310ffd0056d2bfbd9ec37cb51f730c972008d667f8998eee41ed3477565f8",
+      "path": "9641a1ed7963ce5ca734cff3e6ccea3dfa8bcb0b0a3ff78f65d32a080de2d71e/nerfstudio/images_8/frame_00361.png"
+    },
+    {
+      "type": "file",
+      "oid": "bac1320667ec442f00d26e1d9d09d679b1d411f4",
+      "size": 292370,
+      "lfs": {
+        "oid": "6c476b55822008242492bc60777f66c3a7cf07b40c2462e43f66f2436f5766d9",
+        "size": 292370,
+        "pointerSize": 131
+      },
+      "xetHash": "a857a37a9fc07e2e3a0cbe17e2b6ef8f9f80935b981595a961c05ce5d1a50bfd",
+      "path": "9641a1ed7963ce5ca734cff3e6ccea3dfa8bcb0b0a3ff78f65d32a080de2d71e/nerfstudio/images_8/frame_00362.png"
+    },
+    {
+      "type": "file",
+      "oid": "04ffb6fc4c28e0e95bf5433d6715f6a995b20acc",
+      "size": 291926,
+      "lfs": {
+        "oid": "c5f8675f2fb2b5448bff45c6927f346b67c0fd8233b4feafed0c8ad5a630b3c3",
+        "size": 291926,
+        "pointerSize": 131
+      },
+      "xetHash": "24e123bd289a6ee315635a35aa84044e29f4dba9ad07cbaeeabbd8b9712d3bfa",
+      "path": "9641a1ed7963ce5ca734cff3e6ccea3dfa8bcb0b0a3ff78f65d32a080de2d71e/nerfstudio/images_8/frame_00363.png"
+    },
+    {
+      "type": "file",
+      "oid": "901990482bf12a29824a5045bef6f35a93e8a52a",
+      "size": 292081,
+      "lfs": {
+        "oid": "15a2d560c72e657d56971003ab1ed670a8efab719dd6970eeeacd5a64f90e5e6",
+        "size": 292081,
+        "pointerSize": 131
+      },
+      "xetHash": "9514fb310bb2023ab9f3efae1300f15d2708a521056a4c908569bd004325f534",
+      "path": "9641a1ed7963ce5ca734cff3e6ccea3dfa8bcb0b0a3ff78f65d32a080de2d71e/nerfstudio/images_8/frame_00364.png"
+    },
+    {
+      "type": "file",
+      "oid": "ccb7bfd7103f64f7bb5cc719a96b078d66fbec05",
+      "size": 294113,
+      "lfs": {
+        "oid": "ad378d0347f08e6acbfbb03354b1cfca66160aa4b10bc4ace645f2b61e2d5260",
+        "size": 294113,
+        "pointerSize": 131
+      },
+      "xetHash": "641a97820c37f4e4fa2a78448488743ee94c2e888ddb3b148a22c937ff81ea0b",
+      "path": "9641a1ed7963ce5ca734cff3e6ccea3dfa8bcb0b0a3ff78f65d32a080de2d71e/nerfstudio/images_8/frame_00365.png"
+    },
+    {
+      "type": "file",
+      "oid": "e8ca4ad820271271e9ae599dfaba340f48f069c6",
+      "size": 297609,
+      "lfs": {
+        "oid": "e95b485a44d288e3b65c60f0858d13e22df63830fb80912ae54a5d07c61a5514",
+        "size": 297609,
+        "pointerSize": 131
+      },
+      "xetHash": "bccd3ae5ff3e156fa5f7f134aceb412c9ca085e29e2935b1cf920eb008b60440",
+      "path": "9641a1ed7963ce5ca734cff3e6ccea3dfa8bcb0b0a3ff78f65d32a080de2d71e/nerfstudio/images_8/frame_00366.png"
+    },
+    {
+      "type": "file",
+      "oid": "b4197dd6fc5f47d41c89336d2db0bbbc99aceb9b",
+      "size": 301537,
+      "lfs": {
+        "oid": "5f8d51f4eb2921c7a1820029592f7f1a4d8833644a5958c47a87ce4d5e984d9a",
+        "size": 301537,
+        "pointerSize": 131
+      },
+      "xetHash": "0f0f8505a44e36e61dabd62f7f94ba3e54523818abb181c5662291add0ee1511",
+      "path": "9641a1ed7963ce5ca734cff3e6ccea3dfa8bcb0b0a3ff78f65d32a080de2d71e/nerfstudio/images_8/frame_00367.png"
+    },
+    {
+      "type": "file",
+      "oid": "c68cd7e39043c2a2e068822d2e8bc8c8c4082518",
+      "size": 297269,
+      "lfs": {
+        "oid": "6ea2644b779caff880a440b3dfa448888b83798e5b6d9f546623d99e1a8dca2b",
+        "size": 297269,
+        "pointerSize": 131
+      },
+      "xetHash": "2dcec6c76cc41ad984e1a0d8d2b2a84939da40f25d107d50f0d807bf639e2f8f",
+      "path": "9641a1ed7963ce5ca734cff3e6ccea3dfa8bcb0b0a3ff78f65d32a080de2d71e/nerfstudio/images_8/frame_00368.png"
+    },
+    {
+      "type": "file",
+      "oid": "285214ca6e3d8adcbcc835afbb9448fb2446db3a",
+      "size": 295654,
+      "lfs": {
+        "oid": "42b222268644ec12bbf5c7b077a90ab3ffa44190e2a9a528925b32b4477d9eea",
+        "size": 295654,
+        "pointerSize": 131
+      },
+      "xetHash": "c5548a4bd29d23ff5fe506c6a23b78e9e6ca3c543512b2c5c7368ff2822b0990",
+      "path": "9641a1ed7963ce5ca734cff3e6ccea3dfa8bcb0b0a3ff78f65d32a080de2d71e/nerfstudio/images_8/frame_00369.png"
+    },
+    {
+      "type": "file",
+      "oid": "5727433616ae47dd4250c1d14bef86df791d6228",
+      "size": 296408,
+      "lfs": {
+        "oid": "bf7848f0aa159646f3532241d8b470ecbfc673e9ed23e59babf12539fb50d43e",
+        "size": 296408,
+        "pointerSize": 131
+      },
+      "xetHash": "e0198533706a6d552dda0e5d461903aa696db72eab8981de6cdee22505646fdf",
+      "path": "9641a1ed7963ce5ca734cff3e6ccea3dfa8bcb0b0a3ff78f65d32a080de2d71e/nerfstudio/images_8/frame_00370.png"
+    },
+    {
+      "type": "file",
+      "oid": "4675f7b328961340e6b291173eff39998b1810d3",
+      "size": 296716,
+      "lfs": {
+        "oid": "521330f419514027efd4416adf1c058f6375aad64cc1d11afe88e6d8065343e5",
+        "size": 296716,
+        "pointerSize": 131
+      },
+      "xetHash": "51ccf5f6fdebd9c66a9dabd303d0f476128bc1ecf598f8b3aabe71c48da70cad",
+      "path": "9641a1ed7963ce5ca734cff3e6ccea3dfa8bcb0b0a3ff78f65d32a080de2d71e/nerfstudio/images_8/frame_00371.png"
+    },
+    {
+      "type": "file",
+      "oid": "4f5322bd6c18793d7e1f933eef7c0bd84305d708",
+      "size": 292201,
+      "lfs": {
+        "oid": "a27b745af4ae35862e47d56021d23769aafa1451edbed3369d6455aa108e09aa",
+        "size": 292201,
+        "pointerSize": 131
+      },
+      "xetHash": "c784dea8a8c3558a9b51aebca1ac55012ddd958da994ea293e817c9e5c9f98c2",
+      "path": "9641a1ed7963ce5ca734cff3e6ccea3dfa8bcb0b0a3ff78f65d32a080de2d71e/nerfstudio/images_8/frame_00372.png"
+    },
+    {
+      "type": "file",
+      "oid": "25b0ed74187c93d5ab7d0ca86b215749320f0e77",
+      "size": 297558,
+      "lfs": {
+        "oid": "7985a84e6b6e4b1c01721f31b51e536f2ffa77b34e6922c65df9218adeab3c72",
+        "size": 297558,
+        "pointerSize": 131
+      },
+      "xetHash": "bf4310fb575a7a6817801471bcf08971bafa4fa03fb66289254626759723f7a5",
+      "path": "9641a1ed7963ce5ca734cff3e6ccea3dfa8bcb0b0a3ff78f65d32a080de2d71e/nerfstudio/images_8/frame_00373.png"
+    },
+    {
+      "type": "file",
+      "oid": "6ebcbe1c185873fc5adbc079600849ccf59d59e0",
+      "size": 296123,
+      "lfs": {
+        "oid": "eaff2d8f3376a9e52ded49685a13a9139889741a871123f715186adbb9eff7ac",
+        "size": 296123,
+        "pointerSize": 131
+      },
+      "xetHash": "9bd411df2f27e0dd8db07a0b9bc862135382127e6fb1078c12786f038fd9773b",
+      "path": "9641a1ed7963ce5ca734cff3e6ccea3dfa8bcb0b0a3ff78f65d32a080de2d71e/nerfstudio/images_8/frame_00374.png"
+    },
+    {
+      "type": "file",
+      "oid": "9f429bc5e98e452f08d09dbe129117b35173f667",
+      "size": 298653,
+      "lfs": {
+        "oid": "ac8a6fdde9bbcfae3ccb9a5308f86a624cadcaffd1059fafc25eb1d67eeda809",
+        "size": 298653,
+        "pointerSize": 131
+      },
+      "xetHash": "306d6f4ee057fda60627b1706de2f364b511f00a3371b828aa49fb0eb4d24c96",
+      "path": "9641a1ed7963ce5ca734cff3e6ccea3dfa8bcb0b0a3ff78f65d32a080de2d71e/nerfstudio/images_8/frame_00375.png"
+    },
+    {
+      "type": "file",
+      "oid": "99af31ee9cbc8b69079b19352282b2764c24b4eb",
+      "size": 294746,
+      "lfs": {
+        "oid": "1b30436b87bfd02fba1746af9299f7d013219ca0f5caae303fb0e5cb79bd6327",
+        "size": 294746,
+        "pointerSize": 131
+      },
+      "xetHash": "e7d77c75d58c6e9a53c70ded362f672793f011de0746c602d61871476b40218d",
+      "path": "9641a1ed7963ce5ca734cff3e6ccea3dfa8bcb0b0a3ff78f65d32a080de2d71e/nerfstudio/images_8/frame_00376.png"
+    },
+    {
+      "type": "file",
+      "oid": "b71dc45729bf70ce621b0fa39bc27c635b5073f1",
+      "size": 289352,
+      "lfs": {
+        "oid": "1ee6df25ccdde273db1768e06c0522419020fa07b36cfae773080110abb9baa3",
+        "size": 289352,
+        "pointerSize": 131
+      },
+      "xetHash": "60afeed9303257acc16a0cd5f4a3445c578c92749e726ce74065b7e0f0adcab3",
+      "path": "9641a1ed7963ce5ca734cff3e6ccea3dfa8bcb0b0a3ff78f65d32a080de2d71e/nerfstudio/images_8/frame_00377.png"
+    },
+    {
+      "type": "file",
+      "oid": "a7112b1d459942c70d097687bbc0d51e0447025c",
+      "size": 284786,
+      "lfs": {
+        "oid": "13a7da40f7265ddaa06552ae8634ad05816eb66e77a3b81f009bddd5686b87ad",
+        "size": 284786,
+        "pointerSize": 131
+      },
+      "xetHash": "7a8dee80a3445f60a52621b9cfaea446728e87f06895aeab092e9752a53ff819",
+      "path": "9641a1ed7963ce5ca734cff3e6ccea3dfa8bcb0b0a3ff78f65d32a080de2d71e/nerfstudio/images_8/frame_00378.png"
+    },
+    {
+      "type": "file",
+      "oid": "932cfe7e72f32ee8765c0559338db677d77e9c67",
+      "size": 280908,
+      "lfs": {
+        "oid": "ad3b55c810d6d837294829c71f5a43a826e51102169a4bfaddffb7040d8799df",
+        "size": 280908,
+        "pointerSize": 131
+      },
+      "xetHash": "c93a3ade21fa39b260e712e51d0dcd7df3361a8aea22f7ed96e4f4d8ede7cd76",
+      "path": "9641a1ed7963ce5ca734cff3e6ccea3dfa8bcb0b0a3ff78f65d32a080de2d71e/nerfstudio/images_8/frame_00379.png"
+    },
+    {
+      "type": "file",
+      "oid": "276653047a5d10167455b358928cc6f7bb83c1cd",
+      "size": 277371,
+      "lfs": {
+        "oid": "8d0da674fea91e95e2c3015b5153d4247c9497a31720d34663504cb4f8132a9d",
+        "size": 277371,
+        "pointerSize": 131
+      },
+      "xetHash": "41acdde92c16ced43c940b9e81b4ecc5eda11d23f8d7a991214ce7b7997849ba",
+      "path": "9641a1ed7963ce5ca734cff3e6ccea3dfa8bcb0b0a3ff78f65d32a080de2d71e/nerfstudio/images_8/frame_00380.png"
+    },
+    {
+      "type": "file",
+      "oid": "f235e1595892e46d16d89d2c8ca1c434ce5873a2",
+      "size": 274276,
+      "lfs": {
+        "oid": "7b69bf96ce065f957d62e83faa308f6c4afec4942b95261426b64c18a048d8c6",
+        "size": 274276,
+        "pointerSize": 131
+      },
+      "xetHash": "acd457dc0bbf15d4d92d5ea4d98d28d6ff40eb552ebcce4b763126c18fdd72a8",
+      "path": "9641a1ed7963ce5ca734cff3e6ccea3dfa8bcb0b0a3ff78f65d32a080de2d71e/nerfstudio/images_8/frame_00381.png"
+    }
+  ]
+}

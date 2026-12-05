@@ -1,0 +1,24 @@
+{
+  "dataset": "dl3dv",
+  "population": "all 140 scenes in the pinned DL3DV benchmark metadata",
+  "dataset_revision": "9684e8382278c5e18173c1e72bd246daf2874539",
+  "seed": 2026,
+  "population_count": 140,
+  "scene_ids": [
+    "341b4ff3dfd3d377d7167bd81f443bedafbff003bf04881b99760fc0aeb69510",
+    "9641a1ed7963ce5ca734cff3e6ccea3dfa8bcb0b0a3ff78f65d32a080de2d71e",
+    "eb4cf52988f805e6fce11d1b239fa9de32eb157364cff06ebac0aa50e0a46567",
+    "ed16328235c610f15405ff08711eaf15d88a0503884f3a9ccb5a0ee69cb4acb5",
+    "2beaca318994c25409dcbb6d0bdd96c3620f2f18aec44ea3f20edd302f18ca78",
+    "5f0041e53d59d67c3ca25db97b269db183a532c4566a6bc46ca0e69cfa4234ad",
+    "cd9c981eeb4a9091547af19181b382698e9d9eee0a838c7c9783a8a268af6aee",
+    "e78f8cebd2bd93d960bfaeac18fac0bb2524f15c44288903cd20b73e599e8a81",
+    "d4fbeba0168af8fddb2fc695881787aedcd62f477c7dcec9ebca7b8594bbd95b",
+    "6d221625614d0515fa44d59a8797a49b64f86bc775e66be22f07a66aa0a0cb3a"
+  ],
+  "previously_downloaded_scene_ids": [
+    "eb4cf52988f805e6fce11d1b239fa9de32eb157364cff06ebac0aa50e0a46567",
+    "cd9c981eeb4a9091547af19181b382698e9d9eee0a838c7c9783a8a268af6aee"
+  ],
+  "estimated_selected_download_GiB": 0.85
+}

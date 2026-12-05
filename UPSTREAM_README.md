@@ -1,3 +1,6 @@
+> **Group project branch guide:** [Purpose, commands, checks and limitations](BRANCH_README.md).
+> [Code usage instructions](INSTRUCTIONS.md) · [Poster/results metrics check](results/POSTER_METRICS_CHECK.md)
+
 <p align="center">
   <h1 align="center">DepthSplat: Connecting Gaussian Splatting and Depth</h1>
   <p align="center">
